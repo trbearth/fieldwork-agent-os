@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-11-28",
+    "id": "2026-11-29",
     "mode": "live",
-    "displayDate": "NOV 28, 2026, 02:46 PM EST",
-    "generatedAt": "2026-11-28T19:46:44.192Z",
-    "itemsCollected": 16,
+    "displayDate": "NOV 29, 2026, 03:12 PM EST",
+    "generatedAt": "2026-11-29T20:12:47.350Z",
+    "itemsCollected": 30,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 5
+        "count": 7
       },
       {
         "source": "Hypebeast",
@@ -56,20 +56,14 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 55,
-      "confidence": 60,
-      "youthRelevance": 68,
-      "direction": "flat",
-      "thesis": "Decorated basics is appearing across 3 independent public sources.",
-      "whyNow": "3 mentions this week versus 3 in the prior seven-day window.",
-      "evidence": "3 observations · 3 independent sources · +0% seven-day velocity",
+      "score": 40,
+      "confidence": 42,
+      "youthRelevance": 49,
+      "direction": "down",
+      "thesis": "Decorated basics is appearing across 2 independent public sources.",
+      "whyNow": "2 mentions this week versus 4 in the prior seven-day window.",
+      "evidence": "2 observations · 2 independent sources · -50% seven-day velocity",
       "citations": [
-        {
-          "title": "'Twilight' x Crocs Unveils \"Edward and Bella\" Classic Clog After Robert Pattinson is Named Next James Bond",
-          "source": "Hypebeast",
-          "date": "Nov 22",
-          "url": "https://hypebeast.com/2026/11/twilight-crocs-classic-clog-edward-and-bella-215785-90h-following-robert-pattinson-named-next-james-bond-release-info"
-        },
         {
           "title": "Author Josh Silver’s Brooch Game? It’s Strong",
           "source": "Vogue",
@@ -87,14 +81,14 @@
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "3 mentions this week versus 3 in the prior seven-day window."
+    "reason": "2 mentions this week versus 4 in the prior seven-day window."
   },
   "prediction": {
     "title": "Quiet performance moves outward",
     "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1128",
+    "code": "AUTO 1129",
     "name": "Quiet performance",
     "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
     "objects": [

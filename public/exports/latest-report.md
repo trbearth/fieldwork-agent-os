@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-11-28
+# Fieldwork Daily Signal — 2026-11-29
 
 Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -15,13 +15,12 @@ Quiet performance is appearing across 2 independent public sources.
 
 ## 2. Decorated basics
 
-**emerging · score 55 · confidence 60% · youth 68%**
+**emerging · score 40 · confidence 42% · youth 49%**
 
-Decorated basics is appearing across 3 independent public sources.
+Decorated basics is appearing across 2 independent public sources.
 
-3 observations · 3 independent sources · +0% seven-day velocity
+2 observations · 2 independent sources · -50% seven-day velocity
 
-- ['Twilight' x Crocs Unveils "Edward and Bella" Classic Clog After Robert Pattinson is Named Next James Bond](https://hypebeast.com/2026/11/twilight-crocs-classic-clog-edward-and-bella-215785-90h-following-robert-pattinson-named-next-james-bond-release-info) — Hypebeast, Nov 22
 - [Author Josh Silver’s Brooch Game? It’s Strong](https://www.vogue.com/article/author-josh-silver-celine-national-book-awards) — Vogue, Nov 23
 - [This Charming Retro Runner is the Most JW Anderson Sneaker Ever](https://www.highsnobiety.com/p/jw-andersons-anchor/) — Highsnobiety, Nov 27
 
