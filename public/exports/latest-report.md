@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-11-29
+# Fieldwork Daily Signal — 2026-12-01
 
 Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -15,14 +15,25 @@ Quiet performance is appearing across 2 independent public sources.
 
 ## 2. Decorated basics
 
-**emerging · score 40 · confidence 42% · youth 49%**
+**emerging · score 54 · confidence 61% · youth 68%**
 
-Decorated basics is appearing across 2 independent public sources.
+Decorated basics is appearing across 3 independent public sources.
 
-2 observations · 2 independent sources · -50% seven-day velocity
+3 observations · 3 independent sources · -25% seven-day velocity
 
-- [Author Josh Silver’s Brooch Game? It’s Strong](https://www.vogue.com/article/author-josh-silver-celine-national-book-awards) — Vogue, Nov 23
 - [This Charming Retro Runner is the Most JW Anderson Sneaker Ever](https://www.highsnobiety.com/p/jw-andersons-anchor/) — Highsnobiety, Nov 27
+- [The Sweet Charms of England’s Gingerbread House Festival](https://www.vogue.com/article/gingerbread-house-festival-lake-district-england) — Vogue, Nov 30
+- [BAJOWOO x COMME des GARÇONS "THE M1%RACLE" Is Held Together by Safety Pins](https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info) — Hypebeast, Nov 30
+
+## 3. Archival sportswear
+
+**emerging · score 26 · confidence 20% · youth 54%**
+
+Archival sportswear is appearing across 1 independent public source.
+
+1 observation · 1 independent source · +0% seven-day velocity
+
+- [Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26](https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info) — Hypebeast, Nov 30
 
 ## Method note
 

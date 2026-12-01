@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-11-29",
+    "id": "2026-12-01",
     "mode": "live",
-    "displayDate": "NOV 29, 2026, 03:12 PM EST",
-    "generatedAt": "2026-11-29T20:12:47.350Z",
-    "itemsCollected": 30,
+    "displayDate": "NOV 30, 2026, 08:33 PM EST",
+    "generatedAt": "2026-12-01T01:33:48.246Z",
+    "itemsCollected": 60,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 7
+        "count": 12
       },
       {
         "source": "Hypebeast",
@@ -56,39 +56,65 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 40,
-      "confidence": 42,
-      "youthRelevance": 49,
+      "score": 54,
+      "confidence": 61,
+      "youthRelevance": 68,
       "direction": "down",
-      "thesis": "Decorated basics is appearing across 2 independent public sources.",
-      "whyNow": "2 mentions this week versus 4 in the prior seven-day window.",
-      "evidence": "2 observations · 2 independent sources · -50% seven-day velocity",
+      "thesis": "Decorated basics is appearing across 3 independent public sources.",
+      "whyNow": "3 mentions this week versus 4 in the prior seven-day window.",
+      "evidence": "3 observations · 3 independent sources · -25% seven-day velocity",
       "citations": [
-        {
-          "title": "Author Josh Silver’s Brooch Game? It’s Strong",
-          "source": "Vogue",
-          "date": "Nov 23",
-          "url": "https://www.vogue.com/article/author-josh-silver-celine-national-book-awards"
-        },
         {
           "title": "This Charming Retro Runner is the Most JW Anderson Sneaker Ever",
           "source": "Highsnobiety",
           "date": "Nov 27",
           "url": "https://www.highsnobiety.com/p/jw-andersons-anchor/"
+        },
+        {
+          "title": "The Sweet Charms of England’s Gingerbread House Festival",
+          "source": "Vogue",
+          "date": "Nov 30",
+          "url": "https://www.vogue.com/article/gingerbread-house-festival-lake-district-england"
+        },
+        {
+          "title": "BAJOWOO x COMME des GARÇONS \"THE M1%RACLE\" Is Held Together by Safety Pins",
+          "source": "Hypebeast",
+          "date": "Nov 30",
+          "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info"
+        }
+      ]
+    },
+    {
+      "id": "archival-sportswear",
+      "name": "Archival sportswear",
+      "stage": "emerging",
+      "score": 26,
+      "confidence": 20,
+      "youthRelevance": 54,
+      "direction": "flat",
+      "thesis": "Archival sportswear is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
+      "citations": [
+        {
+          "title": "Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26",
+          "source": "Hypebeast",
+          "date": "Nov 30",
+          "url": "https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info"
         }
       ]
     }
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "2 mentions this week versus 4 in the prior seven-day window."
+    "reason": "3 mentions this week versus 4 in the prior seven-day window."
   },
   "prediction": {
     "title": "Quiet performance moves outward",
     "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1129",
+    "code": "AUTO 1201",
     "name": "Quiet performance",
     "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
     "objects": [
