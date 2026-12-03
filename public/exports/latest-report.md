@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-02
+# Fieldwork Daily Signal — 2026-12-03
 
 Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -27,11 +27,11 @@ Decorated basics is appearing across 3 independent public sources.
 
 ## 3. Archival sportswear
 
-**emerging · score 26 · confidence 20% · youth 54%**
+**emerging · score 43 · confidence 19% · youth 54%**
 
 Archival sportswear is appearing across 1 independent public source.
 
-1 observation · 1 independent source · +0% seven-day velocity
+1 observation · 1 independent source · +100% seven-day velocity
 
 - [Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26](https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info) — Hypebeast, Nov 30
 

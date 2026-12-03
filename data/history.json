@@ -4632,185 +4632,51 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-03",
+      "mode": "live",
+      "displayDate": "DEC 03, 2026, 09:50 AM EST",
+      "generatedAt": "2026-12-03T14:50:01.115Z",
+      "itemsCollected": 56,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 29
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 9
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 19
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "quiet-performance",
+          "score": 79,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 55,
+          "stage": "emerging"
+        },
+        {
+          "id": "archival-sportswear",
+          "score": 43,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "25e536ecf532745c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "“She Represents So Much of What I Am Inspired By”: Thom Browne on Dressing Naomi Osaka at the US Open",
-      "url": "https://www.vogue.com/article/naomi-osaka-custom-thom-browne-at-the-2026-us-open",
-      "publishedAt": "2026-09-03T15:53:15.000Z",
-      "collectedAt": "2026-09-03T16:09:25.745Z",
-      "text": "“She Represents So Much of What I Am Inspired By”: Thom Browne on Dressing Naomi Osaka at the US Open After soaring through first round on Monday evening, Naomi Osaka and image architect Law Roach are back at Arthur Ashe Stadium to serve up even more looks."
-    },
-    {
-      "id": "8e09165da79b60a2",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "PVH Revenues Dip 3% in Q2",
-      "url": "https://www.vogue.com/article/pvh-revenues-dip-3-in-q2",
-      "publishedAt": "2026-09-03T15:45:33.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "PVH Revenues Dip 3% in Q2 The Calvin Klein and Tommy Hilfiger owner reaffirmed its full-year guidance of a slight decrease."
-    },
-    {
-      "id": "7219621e4ce63448",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jennifer Lopez Is Clinging Onto Summer Style With Her Going-Out Dress",
-      "url": "https://www.vogue.com/article/jennifer-lopez-summer-style-going-out-dress",
-      "publishedAt": "2026-09-03T15:28:41.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "Jennifer Lopez Is Clinging Onto Summer Style With Her Going-Out Dress An easy silhouette, but powerful color—J.Lo found the ideal dress for a hot summer night. (Whether that was true of New York’s weather, or not.)"
-    },
-    {
-      "id": "3b28bfdf0bce2fe3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jennifer Aniston and Jim Curtis Take Their Couple Style to Work",
-      "url": "https://www.vogue.com/article/jennifer-aniston-and-jim-curtis-take-their-couple-style-to-work",
-      "publishedAt": "2026-09-03T14:12:49.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "Jennifer Aniston and Jim Curtis Take Their Couple Style to Work The actor triumphed over her fear of public speaking to help promote her boyfriend’s new book, choosing a last-days-of-summer LBD."
-    },
-    {
-      "id": "88eaa42c9063e17e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "What Fashion Looked Like 20 Years Ago: The Best of the Spring 2007 Collections",
-      "url": "https://www.vogue.com/article/what-fashion-looked-like-20-years-ago-the-best-of-the-spring-2007-collections",
-      "publishedAt": "2026-09-03T13:48:11.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "What Fashion Looked Like 20 Years Ago: The Best of the Spring 2007 Collections From robot leggings to bouquet-like dresses, spring 2007 was one for the books."
-    },
-    {
-      "id": "0407785eb4a3b436",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "I Dunked My Face in Ice Water Every Morning for 2 Weeks—Here’s How It Shifted My Nervous System",
-      "url": "https://www.vogue.com/article/face-in-ice-water-benefits-nervous-system-reset",
-      "publishedAt": "2026-09-03T13:34:52.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "I Dunked My Face in Ice Water Every Morning for 2 Weeks—Here’s How It Shifted My Nervous System It didn’t transform me into a picture of zen overnight,” writes Daisy Jones. “But it did move the needle somewhat.”"
-    },
-    {
-      "id": "8101ffdc87a7d8e7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Meet the Michelin Star Chef Now Making New York’s Hardest-to-Get Pies",
-      "url": "https://www.vogue.com/article/michelle-kogan-mishies-sunnyside-pies",
-      "publishedAt": "2026-09-03T13:00:00.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "Meet the Michelin Star Chef Now Making New York’s Hardest-to-Get Pies In Queens, pastry chef Michelle Kogan—formerly of Nobu and Torrisi—is igniting a craze for her elevated, handmade pies. “Anything that creates something heartwarming and joyful is what I’m here to do,” she says."
-    },
-    {
-      "id": "0c1c7b8e5c28c105",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jennifer Lawrence Gets Real About Beauty and Aging",
-      "url": "https://www.vogue.com/article/jennifer-lawrence-beauty-aging-interview",
-      "publishedAt": "2026-09-03T13:00:00.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "Jennifer Lawrence Gets Real About Beauty and Aging From oxygen mist to “baby Botox” and bike helmets, the Oscar winner (and Dior ambassador) gives Vogue a refreshingly unfiltered take on the state of 2026 beauty and wellness."
-    },
-    {
-      "id": "fb090cf472a97e57",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Berkshires Are a Cultural Hotspot—and the Time to Visit Is Now",
-      "url": "https://www.vogue.com/article/things-to-do-in-the-berkshires",
-      "publishedAt": "2026-09-03T12:34:19.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "The Berkshires Are a Cultural Hotspot—and the Time to Visit Is Now Celebrated for its scenery and thriving cultural scene, there’s never been a better time to visit the Berkshires. Here, a curated list of places to visit on your next getaway to the mountains."
-    },
-    {
-      "id": "2d07125a1a26fdbe",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From the Archives: Liz Smith on Gloria Steinem’s Coming of Age in America",
-      "url": "https://www.vogue.com/article/from-the-archives-gloria-steinem-coming-of-age-in-america",
-      "publishedAt": "2026-09-03T12:30:00.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "From the Archives: Liz Smith on Gloria Steinem’s Coming of Age in America Gloria Steineim—the era-defining feminist activist, journalist, author, and organizer—has died at 92. Here, we revisit a profile of Steinem by Liz Smith from Vogue’s June 1971 issue."
-    },
-    {
-      "id": "54f3774ae0f89f02",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "All Wrapped Up: Fall’s Finest Outerwear Takes to the British Countryside",
-      "url": "https://www.vogue.com/article/fall-fashion-2026-outerwear-coats",
-      "publishedAt": "2026-09-03T12:00:00.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "All Wrapped Up: Fall’s Finest Outerwear Takes to the British Countryside Models Joan Smalls, Caroline Trentini, and Jessica Miller step outside in fall’s best coats."
-    },
-    {
-      "id": "49c65fe812d0ec6f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Simone Rocha Has Been Dressing for Her Adidas Collaboration Since She Was a Teenager",
-      "url": "https://www.vogue.com/article/simone-rocha-adidas-fall-winter-2026-interview",
-      "publishedAt": "2026-09-03T12:00:00.000Z",
-      "collectedAt": "2026-09-03T16:09:25.746Z",
-      "text": "Simone Rocha Has Been Dressing for Her Adidas Collaboration Since She Was a Teenager Exclusive: Simone Rocha reveals the “hardcore femininity” that shaped the beginnings of her ongoing partnership with Adidas Originals."
-    },
-    {
-      "id": "294e34652adabbe9",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Leica Revives a Rare 1960s US Navy Spy Lens for the Classic Line",
-      "url": "https://hypebeast.com/2026/9/leica-summicron-m-66-f-2-release-info",
-      "publishedAt": "2026-09-03T13:00:48.000Z",
-      "collectedAt": "2026-09-03T16:09:28.632Z",
-      "text": "Leica Revives a Rare 1960s US Navy Spy Lens for the Classic Line Summary Leica revives the rare Elcan 66 mm f/2 spy lens as the Summicron‑M 66 f/2.Limited to 660 units, it blends historic military design with modern refinements.Launching today via Leica, with a serial #001 example to be auctioned in November. The Leica Summicron-M 66 f/2 is a newly released addition to the brand's Classic Line, serving as a reinterpretation of a highly historic and rare piece of military optics. Originally developed in the late 1960s as the Elcan 66 mm f/2 by optical pioneer Dr. Walter Mandler for the US Navy, the lens was built for covert reconnaissance and was intended to deliver unparalleled resolution in a discreet format.Striking a delicate balance between fine contrast rendition, compact sizing, and an unconventional 66 mm focal length, only about 200 units of the original military specification were ever produced. Modernizing this storied heritage, the new Summicron-M 66 f/2 brings the exact same focal length and optical ethos to the public for the first time. Like all lenses in the Classic Line, the f/2 maximum speed delivers distinctive rendering characterized by high contrast and soft bokeh, while stepping down the aperture unleashes the maximum resolution originally demanded by naval intelligence for capturing minute details.Limited to 660 units worldwide, each lens carries a special serial number and precise focal length engraving. Measuring approximately 60 mm in length and weighing 456 grams, it uses a Leica M bayonet with 6‑bit encoding and an E49 filter thread. The Summicron‑M 66 f/2 is available globally today via Leica, with the first‑numbered lens set to be auctioned at the Leitz Photographica Auction in November 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "b1d8549f0cce0f36",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "MB&F’s M.A.D.Editions Teams up With Horological Maverick Vincent Calabrese on the M.A.D.3",
-      "url": "https://hypebeast.com/2026/9/mbf-m-a-d-editions-m-a-d-3-vincent-calabrese-release-info",
-      "publishedAt": "2026-09-03T11:30:45.000Z",
-      "collectedAt": "2026-09-03T16:09:28.632Z",
-      "text": "MB&F’s M.A.D.Editions Teams up With Horological Maverick Vincent Calabrese on the M.A.D.3 Summary M.A.D.Editions teams up with AHCI co-founder Vincent Calabrese on the M.A.D.3.Powered by a reworked La Joux‑Perret G111 calibre, the watch is redesigned for reliability and fluid hour transitions.Released in raspberry pink (Tribe/Friends) and blue (raffle) editions. MB&F's accessible imprint, M.A.D.Editions, has unveiled its third major milestone: the M.A.D.3 Vincent Calabrese. Conceived through a friendship between MB&F founder Maximilian Büsser and 82-year-old independent horological maverick Vincent Calabrese - co-founder of the AHCI and creator of Corum's Golden Bridge - the project functions like a publishing house bringing a legendary creator's voice into a new era.Instead of a typical vintage reissue, the M.A.D.3 reinterprets Calabrese’s signature \"Baladin\" complication, replacing the abrupt jump of traditional jumping hours with a fluid, slow-wandering hour indicator that moves steadily across the dial while trailing minutes advance alongside it. Translating Calabrese’s highly artisanal display into a reliable, larger-scale production watch required MB&F's technical team to re-engineer the wandering hours module from the ground up.The M.A.D.3 is powered by a specially optimized La Joux‑Perret G111 calibre, reworked to handle the energy demands of the wandering hours module. The complication preserves Calabrese’s hallmark fluid transition of time, while MB&F’s technical team redesigned the system for reliability and larger production volumes. The 40mm stainless steel case, designed by Eric Giroud, features floating lugs, domed sapphire crystals, and layered architecture, balancing elegance with mechanical playfulness.Housed in a 316L stainless steel case designed by Eric Giroud - measuring 40mm in diameter, 12.7mm thick - the watch displays floating lugs, double-domed sapphire crystals, a bombé sapphire minute ring and integrated Super-LumiNova. On the reverse side, the openworked winding rotor exposes a discreetly engraved quote personal to Calabrese: \"Il est assez aisé de plaire aux autres, bien plus ardu d'être fier de soi\" -- which translates to \"It is fairly easy to please others, far more difficult to be proud of oneself\" in English.Staying true to Calabrese and MB&F’s shared ethos of keeping inventive watchmaking accessible, the M.A.D.3 debuts at 2,900 CHF (approx. $3,600 USD.) The timepiece is offered in two distinct colorways: a vibrant \"sunny "
-    },
-    {
-      "id": "2294bc604e24c53f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Merrell Reimagines Outdoor Footwear With a Duo of All-Black “Metro” Sneakers",
-      "url": "https://hypebeast.com/2026/9/merrell-cham-redux-ghost-metro-moab-speed-2k-metro-official-images-release-info",
-      "publishedAt": "2026-09-03T10:54:48.000Z",
-      "collectedAt": "2026-09-03T16:09:28.632Z",
-      "text": "Merrell Reimagines Outdoor Footwear With a Duo of All-Black “Metro” Sneakers Name: Merrell CHAM REDUX GHOST METRO, MOAB SPEED 2K METROColorway: BlackSKU: TBCMSRP: ¥22,000 JPY (approx. $140 USD)Release Date: September 4Where to Buy: MerrellMerrell has introduced two new models under its Metro Collection, designed to merge outdoor performance with urban style: the CHAM REDUX GHOST METRO and the MOAB SPEED 2K METRO.Both silhouettes are unified by an all‑black, stealth‑inspired aesthetic that draws from the rhythms of city life, shifting seamlessly from day to night. The CHAM REDUX GHOST METRO features a synthetic and TPU upper reinforced with 3D print overlays for durability, while its voluminous FloatMax™ foam midsole delivers a smooth, cushioned ride. The design emphasizes a modern silhouette that balances rugged outdoor heritage with sleek metropolitan appeal.As for the MOAB SPEED 2K METRO, the silhouette emphasizes breathability and versatility with a mesh, synthetic and TPU upper, paired with a lightweight underfoot shield for shock absorption. Its FloatPro™ foam midsole ensures responsive comfort, while the Vibram® TC5+ outsole provides reliable traction across varied surfaces. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "6836c3897333d6df",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "‘Dragon Ball Super: Beerus’ Sets October 2026 Premiere",
-      "url": "https://hypebeast.com/2026/9/dragon-ball-super-beerus-new-trailer-release-info",
-      "publishedAt": "2026-09-03T10:52:44.000Z",
-      "collectedAt": "2026-09-03T16:09:28.632Z",
-      "text": "‘Dragon Ball Super: Beerus’ Sets October 2026 Premiere Summary Dragon Ball Super: Beerus premieres October 11, 2026, with the new Super Surge trailer showcasing Beerus, Goku, Frieza and new foes.Enhanced visuals highlight Earth‑shattering battles and expanded storylines.Opening theme “ONOGAMI” by MEGATERA · ZERO; ending “Kan Peki No Peki” by VK Blanka. Toei Animation has officially released the \"Super Surge\" trailer for Dragon Ball Super: Beerus, confirming that the anime will begin broadcasting and streaming on October 11, 2026.Based on the original work, story, and character designs by the late Akira Toriyama, the project serves as an ENHANCED edition that reconstructs the narrative of the Battle of Gods and Resurrection 'F' arcs. Featuring newly added and redrawn cuts alongside upgraded visual effects, the story picks up several years after the battle against Majin Buu. Peace is shattered when Beerus, the God of Destruction, awakens from a deep slumber and targets Earth after hearing rumors of a Saiyan who defeated Frieza, sparking an Earth-shattering cosmic clash alongside the sudden resurrection of Frieza and new threats targeting the planet.The newly unveiled trailer offers a high-powered look at the series' elevated animation quality, featuring intense clashes between Goku and Beerus alongside preview snippets of the show's theme songs. Popular singer-songwriter MEGATERA ZERO performs the rock-infused opening theme \"ONOGAMI\", while VK Blanka provides the ending theme \"Kan Peki No Peki\" Read more at Hypebeast"
-    },
     {
       "id": "f7919d024711a0cb",
       "sourceId": "vogue",
@@ -4823,127 +4689,6 @@
       "text": "Isaac Mizrahi Fall 1994 Ready-to-Wear "
     },
     {
-      "id": "eb226817c6d682d9",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Unzipped: The Oral History",
-      "url": "https://www.vogue.com/article/unzipped-25-year-anniversary-isaac-mizrahi-douglas-keeve-interviews",
-      "publishedAt": "2026-09-04T14:00:22.000Z",
-      "collectedAt": "2026-09-04T16:04:20.047Z",
-      "text": "Unzipped: The Oral History As this beloved documentary heads back to cinemas, Isaac Mizrahi, Douglas Keeve, and Nina Santisi—the film’s star, director, and producer, respectively, tell Vogue how it all came together back in 1995."
-    },
-    {
-      "id": "7f4657d73ee6cdc7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Vogue’s Guide to Palm Beach: Where to Sleep, Eat, and Shop",
-      "url": "https://www.vogue.com/article/vogue-editors-guide-to-palm-beach",
-      "publishedAt": "2026-09-04T14:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.047Z",
-      "text": "Vogue’s Guide to Palm Beach: Where to Sleep, Eat, and Shop All about Palm Beach, where glossy green lawns sit adjacent to sandy beaches and no one waits till cocktail hour to get things shaking."
-    },
-    {
-      "id": "4aff08487b4d8dc7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Where to Stay, Eat, and Play in Florence, Italy",
-      "url": "https://www.vogue.com/article/florence-italy-guide",
-      "publishedAt": "2026-09-04T13:45:29.000Z",
-      "collectedAt": "2026-09-04T16:04:20.047Z",
-      "text": "Where to Stay, Eat, and Play in Florence, Italy Here, find Vogue’s ultimate guide to Italy’s Renaissance city."
-    },
-    {
-      "id": "b09fbc0e328bcf37",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Street Style Photos From the Spring 2027 Shows in Seoul",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-shows-in-seoul",
-      "publishedAt": "2026-09-04T13:45:13.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "The Best Street Style Photos From the Spring 2027 Shows in Seoul Young Chul Kim photographs the best dressed guests at the spring 2027 shows in Seoul."
-    },
-    {
-      "id": "ca40258efabde9ab",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Julie Kegels Wins 2026 LVMH Prize, Lii Wins Karl Lagerfeld and Yoshita 1967 Wins Savoir-Faire",
-      "url": "https://www.vogue.com/article/julie-kegels-wins-2026-lvmh-prize-lii-wins-karl-lagerfeld-and-yoshita-1967-wins-savoir-faire",
-      "publishedAt": "2026-09-04T13:39:05.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "Julie Kegels Wins 2026 LVMH Prize, Lii Wins Karl Lagerfeld and Yoshita 1967 Wins Savoir-Faire Each emerging designer will leave Paris with a cash prize and a long-term mentorship to scale their brand."
-    },
-    {
-      "id": "260ce06606533e0c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Brave New Visions: Creativity as Rebellion. A Global Open Call by PhotoVogue",
-      "url": "https://www.vogue.com/article/brave-new-visions-creativity-as-rebellion-a-global-open-call-by-photovogue",
-      "publishedAt": "2026-09-04T13:38:47.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "Brave New Visions: Creativity as Rebellion. A Global Open Call by PhotoVogue The PhotoVogue Global Open Call 2026 invites artists from all over the world to submit works that are an act of courage resisting against indifference."
-    },
-    {
-      "id": "713ccab58152317e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The DVF Awards Celebrated Extraordinary Women—and Honored the Legacy of Gloria Steinem",
-      "url": "https://www.vogue.com/slideshow/dvf-awards-venice-2026",
-      "publishedAt": "2026-09-04T13:37:56.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "The DVF Awards Celebrated Extraordinary Women—and Honored the Legacy of Gloria Steinem On Thursday evening, Venice's Teatro Goldoni provided the setting for a gathering of women who tend to make things happen rather than wait for them to happen: the 17th edition of the DVF Awards."
-    },
-    {
-      "id": "272b68bfb0f5e084",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "How to Behave Yourself at the US Open",
-      "url": "https://www.vogue.com/article/how-to-behave-at-the-us-open",
-      "publishedAt": "2026-09-04T12:58:40.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "How to Behave Yourself at the US Open Like it or not, there are a few stringent matters of etiquette unique to the game that, as Naomi Osaka noted this week, need to be respected. So, herewith, our nonnegotiable, no-nonsense rules for behavior at the US Open."
-    },
-    {
-      "id": "7270667c86ba2dac",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Spots! Sparkles! Amal Clooney’s Venice Film Festival Fashion Is Party-Ready",
-      "url": "https://www.vogue.com/article/amal-clooney-venice-film-festival-fashion",
-      "publishedAt": "2026-09-04T12:56:15.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "Spots! Sparkles! Amal Clooney’s Venice Film Festival Fashion Is Party-Ready Joining husband George—who picked up a lifetime achievement award at the festival earlier this week—Amal Clooney is making the most of her late summer wardrobe."
-    },
-    {
-      "id": "09b70f1f199ee801",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The 8 Best Lunches for a Healthy Gut",
-      "url": "https://www.vogue.com/article/best-lunches-for-gut-health",
-      "publishedAt": "2026-09-04T11:58:33.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "The 8 Best Lunches for a Healthy Gut Breakfast provides a strong base for keeping your gut health in check, but lunch is just as important. Here, experts break down the best lunch options for a healthy gut."
-    },
-    {
-      "id": "238a4897394e24cf",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Whatever the Season, Zoë Kravitz Backs These It-Girl Staples",
-      "url": "https://www.vogue.com/article/whatever-the-season-zoe-kravitz-backs-these-it-girl-staples",
-      "publishedAt": "2026-09-04T11:56:30.000Z",
-      "collectedAt": "2026-09-04T16:04:20.048Z",
-      "text": "Whatever the Season, Zoë Kravitz Backs These It-Girl Staples Whether it’s Cou Cou Intimates or Saint Laurent, Zoë Kravitz has her transeasonal outfit formula down."
-    },
-    {
       "id": "97662ef5ba4ab1e3",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -4953,61 +4698,6 @@
       "publishedAt": "2026-09-04T15:59:41.000Z",
       "collectedAt": "2026-09-04T16:04:20.049Z",
       "text": "Khoki Tokyo Spring 2027 "
-    },
-    {
-      "id": "dd9b9543ff497752",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "6 Reasons to Eat Sunflower Seeds Daily",
-      "url": "https://www.vogue.com/article/6-reasons-to-eat-sunflower-seeds-daily",
-      "publishedAt": "2026-09-04T11:30:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "6 Reasons to Eat Sunflower Seeds Daily Experts explain how the small-but-mighty sunflower seed makes a great addition to your diet by supporting immune health and helping combat oxidative stress."
-    },
-    {
-      "id": "3e9185b6646d8906",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "“I Don’t Have the Regrets that Are Sometimes Assumed”: An Excerpt from Gloria Steinem’s New Memoir",
-      "url": "https://www.vogue.com/article/gloria-steinems-forthcoming-memoir",
-      "publishedAt": "2026-09-04T11:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "“I Don’t Have the Regrets that Are Sometimes Assumed”: An Excerpt from Gloria Steinem’s New Memoir In this exclusive excerpt from her landmark, forthcoming memoir, Steinem discussed the trajectory of her life and what she hoped to leave behind."
-    },
-    {
-      "id": "d6583d66c36407be",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Beyoncé’s Greatest Fashion Moments, From Destiny’s Child Boy Scout to ‘Cowboy Carter’ Vuitton",
-      "url": "https://www.vogue.com/slideshow/beyonce-iconic-fashion-moments",
-      "publishedAt": "2026-09-04T10:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Beyoncé’s Greatest Fashion Moments, From Destiny’s Child Boy Scout to ‘Cowboy Carter’ Vuitton In honor of Beyoncé's birthday, take a look back at some of our favorite looks from her storied career."
-    },
-    {
-      "id": "6aa428d66b35b093",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Aperitivo Hour: A Birthday Block Party With Jennifer and Nicole Vitagliano",
-      "url": "https://www.vogue.com/article/aperitivo-hour-jennifer-nicole-vitagliano",
-      "publishedAt": "2026-09-04T10:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Aperitivo Hour: A Birthday Block Party With Jennifer and Nicole Vitagliano Restaurateurs (and twin sisters) Jennifer and Nicole Vitagliano take us behind the scenes of their late-summer New York City block party."
-    },
-    {
-      "id": "be980095a1425953",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "10 Fall 2026 Accessory Trends That Stole the Show",
-      "url": "https://www.vogue.com/article/fall-2026-accessory-trends",
-      "publishedAt": "2026-09-04T10:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "10 Fall 2026 Accessory Trends That Stole the Show From printed scarves to floral brooches and weighty charm necklaces, these 10 fall 2026 accessory trends made us take a closer look."
     },
     {
       "id": "34f74bd5898487f7",
@@ -5032,50 +4722,6 @@
       "text": "Sonia Carrasco Tokyo Spring 2027 "
     },
     {
-      "id": "e9ce679729628a02",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The New Luxury Flex? Your Vagina",
-      "url": "https://www.vogue.com/article/the-new-luxury-flex-your-vagina",
-      "publishedAt": "2026-09-04T09:30:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "The New Luxury Flex? Your Vagina From microbiome testing to diagnostic tampons, a new generation of companies is building an emerging market around vaginal health."
-    },
-    {
-      "id": "e21b94560b222c23",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Would You Go on a Glowcation? K-Beauty Is Betting So",
-      "url": "https://www.vogue.com/article/would-you-go-on-a-glowcation-k-beauty-is-betting-so",
-      "publishedAt": "2026-09-04T09:30:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Would You Go on a Glowcation? K-Beauty Is Betting So Seoul has overtaken London and Dubai to become the world’s busiest international airport, with a majority of visitors citing “dermatology” as their reason for travel. From advanced derma to rule-bending makeup and fragrance, here’s what will hit big next in K-beauty."
-    },
-    {
-      "id": "8e06258f7152ae6b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Venice Hit ‘Wild Horse Nine’ Is Galloping Into the Awards Race",
-      "url": "https://www.vogue.com/article/wild-horse-nine-venice-review",
-      "publishedAt": "2026-09-04T09:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Venice Hit ‘Wild Horse Nine’ Is Galloping Into the Awards Race Martin McDonagh’s latest romp, starring John Malkovich, Sam Rockwell, and Parker Posey, just premiered at the Venice Film Festival—and is heading straight for the Oscars."
-    },
-    {
-      "id": "94909d107c6668e4",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Everything You Need to Know About New York Fashion Week, Spring 2027 Edition",
-      "url": "https://www.vogue.com/article/new-york-fashion-week-spring-2027-preview",
-      "publishedAt": "2026-09-04T09:00:00.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Everything You Need to Know About New York Fashion Week, Spring 2027 Edition A list of restaurant openings, anniversaries, debuts and other happenings beyond the runway at New York Fashion Week."
-    },
-    {
       "id": "be059bec2c8345ec",
       "sourceId": "highsnobiety",
       "sourceName": "Highsnobiety",
@@ -5085,347 +4731,6 @@
       "publishedAt": "2026-09-04T14:56:39.000Z",
       "collectedAt": "2026-09-04T16:04:21.416Z",
       "text": "12 Amsterdam Brands We Love Highsnobiety curates the best brands to browse, buy, and know in Amsterdam."
-    },
-    {
-      "id": "908e5621780ac182",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas Put One of Its Slimmest Sneakers on Double-Lace Duty",
-      "url": "https://www.highsnobiety.com/p/adidas-tokyo-brown-laces/",
-      "publishedAt": "2026-09-04T14:29:00.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "adidas Put One of Its Slimmest Sneakers on Double-Lace Duty adidas’ slim Tokyo sneaker gets a playful update with a rich brown colorway and double-lace detailing, adding a fresh twist to the ’70s-inspired silhouette."
-    },
-    {
-      "id": "e88b33edd04b2414",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "lululemon’s Latest Collection Has Plans After Practice",
-      "url": "https://www.highsnobiety.com/p/lululemons-latest-collection-has-plans-after-practice/",
-      "publishedAt": "2026-09-04T14:16:30.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "lululemon’s Latest Collection Has Plans After Practice Activewear brand lululemon launches new 2026 athletic-wear collection on Zalando."
-    },
-    {
-      "id": "2cd4d6ec18785986",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Vans Quilted Slip-On Is a (Patch) Work of Art",
-      "url": "https://www.highsnobiety.com/p/vans-premium-classic-slip-on/",
-      "publishedAt": "2026-09-04T11:14:01.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "Vans Quilted Slip-On Is a (Patch) Work of Art Vans just upgraded its super simple slip-on sneaker with a charming patchwork quilt."
-    },
-    {
-      "id": "eeb1762be737872d",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "The Next Big Thing in Coffee Is Surprisingly Small",
-      "url": "https://www.highsnobiety.com/p/lavazza-tabli-coffee-tab-at-home-espresso/",
-      "publishedAt": "2026-09-04T10:49:08.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "The Next Big Thing in Coffee Is Surprisingly Small Meet Lavazza Tablì, a new 100% coffee tab bringing a fresh take to at-home espresso. Discover the new format debuting in the U.S. this summer."
-    },
-    {
-      "id": "cac967c3ad7957ad",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "The Best adidas Sneaker Releases This Week",
-      "url": "https://www.highsnobiety.com/p/adidas-sneaker-releases-september-week-1/",
-      "publishedAt": "2026-09-04T09:30:55.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "The Best adidas Sneaker Releases This Week The first weekly instalment of release round-up is all about icons, new and old, that are perfect for the streets."
-    },
-    {
-      "id": "dc7c77b1402c680a",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas & Pharrell Want You to Walk on Water",
-      "url": "https://www.highsnobiety.com/p/pharrell-adidas-watermoc-virginia-starfish/",
-      "publishedAt": "2026-09-04T08:34:12.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "adidas & Pharrell Want You to Walk on Water Pharrell is bringing the adidas Watermoc V shoe back from the archives to take over land & sea."
-    },
-    {
-      "id": "096e58d3b045d838",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Amsterdam Fashion Week Is Changing. The Bikes Are Not",
-      "url": "https://www.highsnobiety.com/p/amsterdam-fashion-week-2026-recap/",
-      "publishedAt": "2026-09-03T21:25:51.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "Amsterdam Fashion Week Is Changing. The Bikes Are Not Amsterdam Fashion Week 2026 felt like the event's pinnacle moment. Never has it felt so dynamic while still feeling unbelievably unpretentious."
-    },
-    {
-      "id": "ae463994722fa6ed",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "All These Woven Shoes Are Bottega at Its Best",
-      "url": "https://www.highsnobiety.com/p/bottega-veneta-klog/",
-      "publishedAt": "2026-09-04T08:29:07.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "All These Woven Shoes Are Bottega at Its Best Everything from Nike to Converse may be Botega-fying their shoes, but a new Intrecciato-woven Bottega Veneta Klog Mule proves nobody does it like the OG."
-    },
-    {
-      "id": "f76502351da56a5c",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "\"We Didn’t Design the Store for a Broader Audience\": Satisfy's Store Is for the Heads",
-      "url": "https://www.highsnobiety.com/p/satisfy-store-interview/",
-      "publishedAt": "2026-09-03T18:32:00.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "\"We Didn’t Design the Store for a Broader Audience\": Satisfy's Store Is for the Heads Satisfy's first-ever flagship store is not \"for a broader audience,\" founder Brice Partouche tells us. This is a running store for Satisfy enjoyers."
-    },
-    {
-      "id": "c79118d74f0c7af9",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "COMME des GARÇONS Found the Air Jordan 11's Purest Form",
-      "url": "https://www.highsnobiety.com/p/cdg-homme-plus-aj11/",
-      "publishedAt": "2026-09-03T16:15:52.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "COMME des GARÇONS Found the Air Jordan 11's Purest Form The first-ever collaborative release of the Nike Air Jordan 11 sees COMME des GARÇONS HOMME PLUS cut straight to the soul of the iconic sneaker."
-    },
-    {
-      "id": "e13e96268d68bccc",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Another Glam Grunge Vans Sneaker Enters the Chat",
-      "url": "https://www.highsnobiety.com/p/harris-tweed-vans-old-skool-36/",
-      "publishedAt": "2026-09-04T08:31:15.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "Another Glam Grunge Vans Sneaker Enters the Chat Harris Tweed just inducted another Vans Old Skool sneaker into the punk rock hall of fame."
-    },
-    {
-      "id": "9f855010198aaf89",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: SATISFY",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-satisfy-3",
-      "publishedAt": "2026-09-04T14:08:43.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "New Arrivals From HBX: SATISFY Brand Information: Brice Partouche, founder of SATISFY, drew inspiration from his diverse music, fashion, and sports background to craft a brand that transcends traditional running apparel. His early life, shaped by snowboarding and skateboarding, instilled a rebellious spirit, which later influenced SATISFY's design philosophy. After experiencing the transformative power of running, Partouche was inspired to create apparel that enhances performance and embodies the euphoria of the runner's high. This led to SATISFY, where fashion meets function, using premium European materials and innovative fabrics like Justice and MothTech. His vision combines high design with performance technology, aiming to foster a community that values freedom, style, and the pursuit of personal enlightenment through running.Price Range: $90.00 USD - $410.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "edac49c7a8bacd3c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "PUMA and Hypebeast Hosted “Suede Sessions” in London",
-      "url": "https://hypebeast.com/2026/9/puma-hypebeast-suede-sessions-london-event-recap",
-      "publishedAt": "2026-09-04T14:01:15.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "PUMA and Hypebeast Hosted “Suede Sessions” in London Under the arches of Waterloo in London, Hypebeast hosted “Suede Sessions” in collaboration with PUMA last week. Inspired by generations of music subcultures connected to the iconic Suede silhouette, the event set out to platform the distinct sounds and eclectic genres shaping the local music scene today.As the first event of its kind, Yussef Dayes was enlisted to unite emerging music artists and a handful of established rappers, musicians, and vocalists through a unique two-part format. Comprising an artist workshop, followed by a live performance later in the day, each activation was hosted by the drummer and composer who brought his genre-blending jazz to the forefront.Dayes kicked off the event with the music-making session. Acting as a creative incubator, the workshop saw the drummer offer advice to help the participants elevate their respective sounds. After collaborating, the workshop culminated in a collective jam as the artists showcased their latest material to the group. A few hours later, the venue was prepared for a live performance headlined by Dayes. In keeping with the graffiti-emblazoned tunnels outside, it was lit up in moody orange lights and featured spray-painted branding on the walls around the main stage. Elsewhere, a pop-up studio was erected for guests to take their own Polaroid portraits. For the first performance, Nepali-American singer-songwriter Parijita set the mood with her ballads, layering deeply melodic vocals and gentle piano notes. London-based music duo ZENA then picked up the tempo, playing a mix of Ethiopian-inspired jazz and dub. Riffing on the melting pot of music styles, Saiming, a rapper hailing from South London, followed on with his blend of grime and neo-jazz. In a crescendo to the night, Dayes took the stage for the final performance. Having recently announced a feature in Wyclef Jean’s new album Q, guests crowded around eager to get up close to listen to his latest music. Over the 30-minute set, he opted for a mix of tracks from his albums, including Black Classical Music, while also going freestyle to honor the playful and experimental edge of London’s music scene. View this post on InstagramA post shared by HYPEBEAST UK (@hypebeastuk) If you missed out, check out what went down at “Suede Sessions” in the gallery above. You can also shop the latest colorways of the PUMA Suede on the brand’s website, global stores and partner retailers. Click here to view fu"
-    },
-    {
-      "id": "1462a99a701fe09e",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "A. Lange & Söhne Reimagines the Classic 1815 UP/DOWN With Striking Blue Dials",
-      "url": "https://hypebeast.com/2026/9/a-lange-sohne-1815-up-down-triple-split-release-info",
-      "publishedAt": "2026-09-04T12:00:17.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "A. Lange & Söhne Reimagines the Classic 1815 UP/DOWN With Striking Blue Dials Summary A. Lange & Söhne debuts new 1815 UP/DOWN and TRIPLE SPLIT editions at Concours of Elegance 2026.The 37.5mm 1815 UP/DOWN drops in white and pink gold with blue dials, limited to 300 pieces each.The platinum TRIPLE SPLIT features a rhodié dial and grey subdials, capped at 100 units. A. Lange & Söhne has unveiled its latest watchmaking novelties. Emphasizing the brand’s commitment to combining classic Glashütte aesthetics with complex mechanical engineering, the Saxon manufacture extends two of its most celebrated families. The release brings a fresh interpretation to traditional watchmaking, debuting refined colorways across both an elegant classic dress watch and an unprecedented horological benchmark.The first highlight of the unveiling is the new 1815 UP/DOWN, a model deeply rooted in the heritage of Ferdinand Adolph Lange’s historic pocket watches. Housed in a compact case measuring 37.5 mm in diameter and just 8.7 mm in height, the timepiece focuses entirely on its power-reserve display positioned opposite the subsidiary seconds sub-dial. Driven by the manually wound L051.2 manufacture calibre, the AUF (UP) and AB (DOWN) indicators are integrated directly into the movement via a space-saving planetary gear system rather than an added module. Offered in 750 white gold and 750 pink gold- each strictly limited to 300 pieces - the new iterations pair deep blue dials with argenté-coloured auxiliary sub-dials, railway-track minute scales, and blued hands, creating a contemporary contrast with classic Glashütte aesthetics.Alongside this, the watchmaker also presents a new iteration of the ultimate chronograph benchmark: the TRIPLE SPLIT. Since its debut in 2018, the TRIPLE SPLIT has held a unique title as the world's only mechanical chronograph capable of measuring comparative and intermediate times up to an aggregate duration of 12 hours. By extending split-seconds rattrapante functionality to both the minute and hour counters alongside the central seconds hand, the watch allows complex additive timing for endurance events, complete with a flyback function. This latest version is presented in a 43.2 mm 950 platinum case with a cool rhodié-coloured dial offset by dark grey auxiliary dials, luminous main hands, and blued rattrapante hands. Capped at just 100 pieces, the watch is fitted with a dark brown alligator leather strap secured by a platinum deployant buckle.At the hear"
-    },
-    {
-      "id": "d2bc0a46f78282e5",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Christie's Next Auction is for a New Generation of Design Collectors",
-      "url": "https://hypebeast.com/2026/9/christies-basic-space-auction-news",
-      "publishedAt": "2026-09-04T11:33:44.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "Christie's Next Auction is for a New Generation of Design Collectors Basic.Space is taking over Christie's Beverly Hills with a selling exhibition of 50 chairs, which gathers design classics alongside contemporary pieces.Named \"50 Chairs at Christie's\", the auction has been curated by Basic.Space and will feature works created by, and also owned by, famed designers. For Basic.Space founder Jesse Lee, the event is designed to cater to the \"next generation of collectors\", pairing cult favourites such as Gufram's huge Pratone lounge chair with classics like Charles and Ray Eames' LCW in a rare calfskin edition. \"Discovery has always been at the heart of Basic.Space and our ecosystem of designers, artists and creatives,\" says Lee, who founded the platform in 2020 and has spent recent years making his way into the field through IRL experiences and the acquisition of industry tentpole Design Miami. \"We are redefining luxury for the next generation of collectors. 50 Chairs at Christie’s is an expression of that ethos - showcasing iconic works from the past alongside original pieces from the voices shaping the future of design.\"On the more historical end of the spectrum, a hammered-brass chair by Philippe Hiquily made in the 1970s has been put forwards by Kelly Wearstler, and comedian, filmmaker and design collector Eric Wareheim is parting with Joe Colombo's molded-fiberglass Elda Chair from 1963. Los Angeles furniture designer BASA is contributing Gufram's oversized Pratone lounge chair, and collectors Giampiero Tagliaferri and Adrien Dewulf have supplied a CL9 ribbon chair.The contemporary side leans more on pieces from collectible design galleries. Carpenters Workshop Gallery is bringing Rick Owens' Stag Stool, a limited edition in black plywood and natural moose antler, and The Future Perfect has supplied Seoul-based SeungJin Yang's Lounge Chair 01 – Transparent Blue, formed from balloons and resin. Sam Klemick's Trumpet Dining Chair works the fluidity of textiles into solid wood, while Los Angeles furniture and decorative arts dealer JF Chen is contributing pieces by multidisciplinary artist and audiophile Devon Turnbull, California sculptor Vince Skelly and London-based Max Lamb.50 Chairs at Christie's runs September 25 to 30, 2026, at Christie's Beverly Hills, 336 North Camden Drive, Beverly Hills, CA 90210, with a VIP preview taking place on September 24. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "380256ed8123a880",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "These adidas Originals Handball Spezial Loafers Are Releasing as a BILLY's-Exclusive",
-      "url": "https://hypebeast.com/2026/9/adidas-originals-handball-spezial-loafer-sneakers-billys-exclusive-release-info",
-      "publishedAt": "2026-09-04T11:24:32.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "These adidas Originals Handball Spezial Loafers Are Releasing as a BILLY's-Exclusive Name: adidas Originals Handball Spezial LoaferColorway: Black, Brown/GreenSKU: TBCMSRP: ¥17,600 JPY (approx. $113 USD)Release Date: Available NowWhere to Buy: BILLY’sadidas Originals has unveiled the Handball Spezial Loafer, which is exclusively released in Japan via BILLY'S. Reimagining the classic \"HANDBALL SPEZIAL\" - a beloved silhouette originally introduced in 1979 for indoor sports = this new iteration merges vintage sportswear DNA with elevated, everyday elegance.Available in Black and Brown/Green, the design features smooth leather uppers paired with adidas’ signature Three Stripes branding in tonal execution. The low-profile construction emphasizes a sleek, minimal aesthetic, while subtle stitching and embossed detailing add refinement. A cushioned midsole and tonal rubber outsole ensure comfort and durability, making the sneaker versatile for both casual and elevated styling. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "073ac1b74be698f6",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Fear of God Unifies Three House Sub-Labels for “An Eternal Perspective”",
-      "url": "https://hypebeast.com/2026/9/fear-of-god-an-eternal-perspective-campaign-info",
-      "publishedAt": "2026-09-04T11:09:03.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "Fear of God Unifies Three House Sub-Labels for “An Eternal Perspective” Summary Fear of God unveils “An Eternal Perspective”, uniting Collection Nine, Eternal Order and ESSENTIALS Signature.The campaign emphasizes continuity, transcending seasons and moments with a distinct American luxury vision.Eternal serves as the foundation, guiding the brand’s pursuit of timeless intention. Fear of God has unveiled An Eternal Perspective, a campaign that brings together three distinct pillars of the house - Collection Nine, Eternal Order and ESSENTIALS Signature - under a singular, unified narrative. Rooted in the foundational principles established by founder and creative director Jerry Lorenzo, the initiative frame-shifts away from traditional, isolated seasonal drops. Instead, it presents each sub-label as part of an interconnected design continuum, articulating a refined vision of modern American luxury through quiet elegance, intentional proportion, and meticulous craftsmanship.At its foundation, Eternal serves as the guiding principle from which Fear of God creates and communicates, positioning the brand’s work as an ongoing pursuit of transcendence through intention. “An Eternal Perspective” underscores the idea that fashion is not confined to moments or trends but is instead a lasting expression of identity and vision. Available now through fearofgod.com, the campaign reinforces Jerry Lorenzo’s philosophy of building a cohesive universe where every piece, whether from Collection Nine, Eternal Order, or ESSENTIALS, exists as part of a timeless continuum. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "5f0eddc5e94ba4a8",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "JISOO Pairs Playful Grooves With Dark Fairy-Tale Aesthetics on \"CLICK\"",
-      "url": "https://hypebeast.com/2026/9/jisoo-click-official-single-music-video-stream-info",
-      "publishedAt": "2026-09-04T10:46:40.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "JISOO Pairs Playful Grooves With Dark Fairy-Tale Aesthetics on \"CLICK\" Summary JISOO released her new synth-pop solo single \"CLICK\" alongside an official music video directed by Joseph Kahn.The track explores romantic chemistry, balancing hesitation against an undeniable, magnetic attraction.Set in an overgrown amusement park, the visual blends post-apocalyptic fairy-tale aesthetics with mechanical carnival figures. JISOO has officially unveiled her new solo single \"CLICK\" alongside a captivating official music video directed by Joseph Kahn. Driven by an infectious synth-pop groove and crisp percussion, the track balances a playful, romantic mood with an undercurrent of hesitation. Lyrically, JISOO navigates the delicate boundary between friendship and deeper physical chemistry, weighing her skepticism about a partner who \"flirts with everyone\" against an undeniable magnetic connection. Anchored by a rhythmic, addictive hook - \"Your lips, my lips, click / We were made to fit\" - the song captures the feeling of giving in to romantic attraction despite knowing the potential risks involved.The accompanying music video turns this romantic tension into a whimsical, post-apocalyptic narrative set within an overgrown, abandoned amusement park. Blending dark fairy-tale aesthetics with sci-fi elements, JISOO moves among mechanized carnival mannequins and vintage mechanical attractions alongside a robotic teddy bear companion. Styled in contrasting looks, ranging from corseted ballet dresses to dramatic black lace gowns, she waltzes inside a lit gazebo with a dapper mechanical figure before riding a rusted roller coaster across the dystopian skyline. Read more at Hypebeast"
-    },
-    {
-      "id": "ab0530e0601b0baa",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Maison Margiela's REPLICA Wraps \"Lazy Sunday Morning\" and \"Jazz Club\" Scents in Newspaper Print for Its Second Holiday 2026 Offering",
-      "url": "https://hypebeast.com/2026/9/maison-margiela-replica-holiday-2026-set-lazy-sunday-morning-jazz-club-release-info",
-      "publishedAt": "2026-09-04T10:09:33.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "Maison Margiela's REPLICA Wraps \"Lazy Sunday Morning\" and \"Jazz Club\" Scents in Newspaper Print for Its Second Holiday 2026 Offering Summary Maison Margiela's REPLICA line returns with the second installment of its 2026 holiday collection, led by newspaper-print editions of two signature scentsNew additions include an \"Up At Dawn\" hand cream and a \"By the Fireplace\" candle built around wintry scent storiesTwo mix-and-match coffret sets let shoppers pair a fragrance with their choice of body care Maison Margiela's REPLICA fragrance line is expanding its 2026 holiday offering with a second wave, anchored by limited-edition versions of \"Lazy Sunday Morning\" and \"Jazz Club.\" Both eau de toilettes arrive dressed in a holiday-exclusive newspaper-style print, joined by new body care, a candle, and a pair of customizable gift sets.The two returning scents are the centerpiece, each carried over in its full 100 mL format under the \"PRINT SHOP\" holiday design. \"Lazy Sunday Morning\" builds its story around a sunny Sunday in Florence, spent wrapped in freshly laundered linen sheets, and reads as fresh and clean on the skin. \"Jazz Club\" pulls in the opposite direction, drawing on a private New York jazz club for a warmer, spicier profile that suggests rich cocktails and mellow whiskey for a more intimate, grown-up mood.New to this wave is the \"Up At Dawn\" hand cream, centered on a dawn-rose scent that opens like fresh roses blooming in a mist-covered garden. The formula does functional work alongside the fragrance, using hyaluronic acid to add moisture while shea butter and almond oil guard against dryness, finishing with a light texture meant to leave hands supple rather than heavy.Rounding out the seasonal additions is the \"By the Fireplace\" candle, a natural fit for winter. Its scent sets the scene in midwinter Chamonix, France, capturing the crackle of a fireplace and the faint sweetness of chestnut for a warm, enclosed feel.The collection also leans into personalization through two coffret formats. The larger 30 mL Holiday Set lets shoppers choose one 30 mL fragrance from all 14 REPLICA scents, add a body care item of their choice, and take home a 1.2 mL \"Jazz Club\" mini and a holiday-exclusive shopper. A more compact 10 mL Holiday Set pairs a 10 mL fragrance with a hand cream, with both drawn from a choice of \"Lazy Sunday Morning\" or \"Up At Dawn.\" Standalone holiday gift versions of \"Lazy Sunday Morning\" in eau de toilette, hand cream, and lip balm complete the ra"
-    },
-    {
-      "id": "9c3480b8aac94098",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "McDonald's Japan Supersizes the Tsukimi Burger Into a 27-Inch Plushie",
-      "url": "https://hypebeast.com/2026/9/mcdonalds-japan-tsukimi-burger-plushie-release-info",
-      "publishedAt": "2026-09-04T10:09:14.000Z",
-      "collectedAt": "2026-09-04T16:04:22.753Z",
-      "text": "McDonald's Japan Supersizes the Tsukimi Burger Into a 27-Inch Plushie Summary McDonald's Japan is running a lottery for a giant Tsukimi Burger plushie tied to the sandwich's 35th anniversaryThe soft toy measures 27.6 inches across and faithfully recreates the burger's signature layersEntry is limited to MyMcDonald's Rewards members and closes in late October McDonald's Japan is handing fans a chance to win an oversized Tsukimi Burger plushie, celebrating 35 years of one of the chain's most recognizable seasonal sandwiches. First introduced in 1991 as a nod to Japan's fall moon-viewing custom, the Tsukimi Burger now gets a plush tribute built at a scale that will not fit neatly on a shelf.The plushie is the whole point, and it commits to the bit. It measures 27.6 inches, or roughly 70 cm, and recreates the Tsukimi Burger's full stack in soft form, from its signature round egg to a chunky beef patty, smoked bacon, and a layer of creamy tomato sauce. Its soft, fluffy texture leans into the toy angle, making it as much a huggable living-room object as an anniversary keepsake.Getting one takes some work, since it is a lottery prize rather than an item for sale. The plushie is available only to members of the MyMcDonald's Rewards program in Japan. To qualify, customers first register through the official McDonald's Japan app, then purchase three eligible Tsukimi Family sets and spend 250 reward points to submit an entry.The entry period runs from September 2 through October 21, with lottery applications accepted until October 27. Anyone in Japan during that stretch has a shot at taking home the giant burger, assuming they can find room to carry it back. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "87b38a524cf5299f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Michael Jordan's Ferrari That Inspired the Air Jordan XIV Is Heading to Auction Estimated at Up to $1.3M USD",
-      "url": "https://hypebeast.com/2026/9/michael-jordan-ferrari-550-maranello-heads-to-joopiter-auction",
-      "publishedAt": "2026-09-04T10:09:08.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Michael Jordan's Ferrari That Inspired the Air Jordan XIV Is Heading to Auction Estimated at Up to $1.3M USD Summary Michael Jordan's custom 1997 Ferrari 550 Maranello is heading to auction for the first time after disappearing from public view for 24 yearsThe V-12 grand tourer famously inspired the design of the Air Jordan XIV and appeared onscreen during the Chicago Bulls' historic championship runPharrell Williams' platform Joopiter expects the cultural artifact to fetch up to $1.3 million in its inaugural automotive sale Michael Jordan's exactingly customized 1997 Ferrari 550 Maranello is stepping back into the spotlight, hitting the auction block for an estimated $700,000 USD to $1,300,000 USD. The monumental sale marks a first for JOOPITER, the sports collectibles platform founded by singer Pharrell Williams, which is operating in partnership with automotive specialist Curated to move its first-ever car. By bridging the world of high-end automotive collecting with the cultural weight of elite sports memorabilia, this auction tests a new ceiling for modern classic valuation.Jordan took delivery of the new vehicle in May 1997, specifically tailoring the Italian powerhouse to his exact aesthetic and physical dimensions. The grand tourer is cloaked in Rosso Barchetta paint, riding on chrome Speedline wheels and concealing a naturally aspirated, 485-hp Ferrari V-12 engine mated to a purist-approved gated manual transmission. To accommodate his six-foot-six frame, Ferrari uniquely modified the tan leather interior by installing longer chair rails and equipping the seats with slimmer padding. In a move of calculated understatement, Jordan also ordered the car entirely without the traditional yellow Ferrari fender shields.The coupe's provenance is inextricably tied to peak Chicago Bulls dominance. Jordan famously drove the car out of the United Center with an Illinois vanity plate reading \"MJ 5\" on June 13, 1997, immediately after clinching his fifth NBA Championship. The vehicle was later seen rolling out of a January 1998 practice in the seminal ESPN documentary The Last Dance. Its cultural footprint extends far beyond the pavement, directly shaping sneaker history when the vehicle inspired Nike VP of Design Tinker Hatfield to create the Air Jordan XIV basketball shoe. Hatfield pulled directly from the Italian bodywork, integrating a Ferrari-like yellow-and-black Jumpman shield and a heavy tire-tread sole pattern into the iconic silhouette.Jordan ultimatel"
-    },
-    {
-      "id": "be157a11fca0c57c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Jin Sakai Returns as a Playable Fighter in ‘Ghost of Yōtei: Most Wanted’",
-      "url": "https://hypebeast.com/2026/9/jin-sakai-return-ghost-of-tsushima-ghost-of-yotei-most-wanted-trailer-stream-release-info",
-      "publishedAt": "2026-09-04T10:07:53.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Jin Sakai Returns as a Playable Fighter in ‘Ghost of Yōtei: Most Wanted’ Summary Jin Sakai, the hero of 'Ghost of Tsushima,' has been revealed as a playable character in the new 'Ghost of Yōtei: Most Wanted' modeMost Wanted is a single-player roguelike built around bounty runs, unlockable perks, and four distinct fightersThe mode arrives alongside the narrative expansion 'Echoes of Sekigahara' as part of 'Ghost of Yōtei' Complete Edition Jin Sakai is back. Sucker Punch has revealed that the Ghost of Tsushima protagonist joins Ghost of Yōtei: Most Wanted as a playable character, carrying over all four of his signature combat stances. Shown during the September 3 State of Play, his return anchors a brand-new roguelike mode landing inside Ghost of Yōtei Complete Edition on October 1.Sucker Punch built Jin’s return as a faithful bridge between games. The team took his Ghost of Tsushima model and preserved it while applying upgrades for Ghost of Yōtei, keeping all four of the original stances so players can once again shift between them to exploit enemy weaknesses. He starts with a Sticky Bomb and a hankyu, and his kit leans on returning signatures: his Ultimate is the \"Dance of Wrath\" skill that targets and disarms multiple enemies, while his Kill Streak is, fittingly, Ghost Stance, letting him terrify nearby foes and cut down a limited number in single hits. The nod runs deep, given that Jin headlined Sucker Punch's 2020 predecessor before Atsu took over the Ghost mantle in Ezo.Around him sits the structure of Most Wanted itself, pitched as the studio's spin on the roguelike. Runs begin at a bounty board, where each target is a member of the Yōtei Six, reached only by clearing waves of enemies and minibosses. Finishing waves unlocks perks that shape an increasingly powerful build toward the bounty's final boss, and cleared bounties can be replayed at higher difficulty, culminating in the toughest run against Lord Saito. Between runs, players spend earned Mon on techniques, weapon upgrades, charms, and character unlocks, and any cosmetics earned carry back into the main game. Perks are framed as the real engine of the mode, with frequent choices spanning weapon mastery, gear loadouts, summons, parries, and survivability that reward experimentation.The default fighter is Atsu, who wields dual katana and two Ghost Tools, with a \"Call of the Pack\" Ultimate that summons wolves. Oyuki fights with the kusarigama, kunai, and tanegashima rifle, backed by a \"Shadow Kil"
-    },
-    {
-      "id": "2029f2f7998c9afa",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Square Enix Sets April 2027 Release Date for ‘Final Fantasy VII Revelation’",
-      "url": "https://hypebeast.com/2026/9/square-enix-sets-april-2027-release-date-for-final-fantasy-vii-revelation",
-      "publishedAt": "2026-09-04T10:05:23.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Square Enix Sets April 2027 Release Date for ‘Final Fantasy VII Revelation’ Summary Square Enix has dated 'Final Fantasy VII Revelation,' the conclusion of its Remake project, with a new trailer and gameplay shown during PlayStation's State of PlayThe finale introduces a fully open world traversed by the Highwind airship, alongside new systems and playable charactersThe story sends Cloud and his companions toward a final confrontation with Sephiroth as the planet faces total destruction Square Enix has set Final Fantasy VII Revelation, the closing chapter of its sprawling Remake project, for release on April 8, 2027. Revealed during PlayStation's State of Play with a fresh trailer and an extended gameplay deep dive, the finale arrives across PlayStation 5, Nintendo Switch 2, Xbox Series X|S, and PC via Steam, the Epic Games Store, and Xbox on PC.The headline change is scale. Revelation opens the planet into a genuinely borderless world, letting players roam every corner aboard the series' iconic Highwind airship. Traversal gets its own companion in Piko, a Chocobo that grows alongside the party and picks up new movement and combat abilities over time, while a new grappling gun lets characters scale rooftops and zip through the environment at speed.Combat builds on the hybrid system the trilogy is known for, now reshaped by the new FITS system. FITS grants abilities and higher tiers of power through specialized roles, including Warrior, Knight, Black Mage, and Summoner, with the extended footage showing new playable character Cid in the Knight FITS and returning fan favorite Vincent in the Summoner FITS. Beyond the two additions to the roster, players can freely swap their active character and rework the party at any point during exploration, and can steer the narrative by choosing which members take on specific quests, changing how certain events play out.All of that flexibility feeds into a story pitched as the end of the line. Cloud Strife and his companions face a world on the edge of annihilation, grieving a fallen ally as Sephiroth closes in on godhood. The party takes to the skies aboard the Highwind in a race to stop Meteor, the ultimate destructive magic, before it wipes out the planet entirely.The finale also caps a trilogy that arrived with heavy expectations and largely met them. The first two entries, Final Fantasy VII Remake and Final Fantasy VII Rebirth, drew wide acclaim, together collecting more than 140 perfect review scores along with Gam"
-    },
-    {
-      "id": "910d0506439f654d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Converse Elevates the First String Jack Purcell With Premium Canvas",
-      "url": "https://hypebeast.com/2026/9/converse-first-string-jack-purcell-mountain-view-marshmallow-chestnut-premium-white-marshmallow-black-official-images-release-info",
-      "publishedAt": "2026-09-04T10:02:31.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Converse Elevates the First String Jack Purcell With Premium Canvas Name: Converse First String Jack PurcellColorway: Mountain View/Marshmallow/Chestnut, Premium White/Marshmallow/BlackSKU: TBCMSRP: $250 USDRelease Date: Available NowWhere to Buy: Select RetailersThe Converse First String Jack Purcell returns with a premium update that underscores the franchise’s heritage while introducing elevated material choices. Available in \"Mountain View/Marshmallow/Chestnut\" and \"Premium White/Marshmallow/Black,\" the sneakers feature canvas uppers paired with refined detailing that highlights the Jack Purcell’s iconic low-profile silhouette.Honoring its vintage roots, the sneaker features upper stitching inspired by mid-1970s models, a slightly raised collar top line mirroring its 1980s iterations, and a tonal molded heel license plate complete with the era-accurate JP script and wedge logo. Crucially, the sneaker's defining toe “smile” remains intact, though its rubber inlay has been subtly reshaped for a refined, modern finish.The two new Converse First String Jack Purcell variants are only available through select retailers. The full retailer and stockist list can be found via this dedicated webpage on Converse's website. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "c12005b509fce3fc",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Japanese Supergroup YAO Drops Emotionally Charged Single “FOR OKINAWA”",
-      "url": "https://hypebeast.com/2026/9/yao-for-okinawa-awich-one-ok-rock-chico-carlito-paledusk-single-stream-release-info",
-      "publishedAt": "2026-09-04T09:24:34.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Japanese Supergroup YAO Drops Emotionally Charged Single “FOR OKINAWA” Summary Supergroup YAO - Awich, ONE OK ROCK, Paledusk and CHICO CARLITO - released their second single, \"FOR OKINAWA.\"The track blends heavy riffs and passionate rap, exploring Okinawa's history and advocating for peace.Released ahead of ONE OK ROCK's tour finale, an official music video will follow. Japanese collective YAO - the supergroup formed by Awich, ONE OK ROCK, Paledusk and CHICO CARLITO - has released their second single, \"FOR OKINAWA.\" Following the high-energy, rebellion-driven tone of their debut track \"777,\" this latest offering serves as a deeply emotional and personal reflection on Okinawa's history, cultural heritage and the enduring scars of its past.Born out of candid conversations between Okinawa natives Awich and CHICO CARLITO and their bandmates, the song channels a collective determination to honor their roots and advocate for peace. Frontman Taka (ONE OK ROCK) stepped outside his traditional style to craft a completely unprecedented melody, providing an expansive, soaring sonic foundation where heavy guitar riffs, passionate rap cadences and emotive vocal lines converge around a unified message.The single arrives at a pivotal moment, dropping just ahead of ONE OK ROCK's final DETOX Japan Tour shows this weekend, which mark the grand finale of the band's entire nationwide tour. Adding to the anticipation, Awich recently took to her Instagram story to rally fans attending the upcoming weekend shows, passionately urging the crowd to learn the lyrics and sing along together during the live performance. A music video is set to follow soon, expanding the narrative and visual world behind “FOR OKINAWA.” Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "2a9f094f5ea1ddcb",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Netflix Orders a Live-Action 'Dungeons & Dragons Ravenloft' Series",
-      "url": "https://hypebeast.com/2026/9/netflixs-ravenloft-explores-strahds-dark-origins",
-      "publishedAt": "2026-09-04T08:49:56.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Netflix Orders a Live-Action 'Dungeons & Dragons Ravenloft' Series Summary Netflix is officially developing a live-action series based on the classic Dungeons & Dragons campaign setting RavenloftThe narrative will trace the dark origins and undead transformation of iconic vampire villain Strahd von ZarovichIndustry heavyweights Alfonso Cuarón and John August are steering the adaptation as executive producers Netflix is developing a Ravenloft live-action series to translate a significant corner of the role-playing world to the screen. Alfonso Cuarón joined the production as an executive producer, while John August signed on to serve as both a core writer and an executive producer. Hasbro Entertainment also develops the project alongside these producers to ensure the property carries weight.For decades, the source material has commanded respect in the gaming community as one of the most iconic campaign settings in Dungeons & Dragons, Ravenloft. This atmospheric universe provides a textured canvas for a premium adaptation. The television project specifically adapts the classic tabletop setting to capitalize on a renewed interest in the franchise's darker dimensions. Development of the show aligns with a modern revitalization of the lore following the release of Ravenloft: The Horrors Within. Narrative themes prioritize the psychology of a legendary antagonist over traditional action.The narrative centers strictly on the origins of the most famous vampire in Dungeons & Dragons, Strahd von Zarovich. This character has terrorized campaigns for generations as an enigmatic force. The upcoming series humanizes the backstory of the villain by offering a look at the man before the monster. Intense plot points focus on his pursuit of power, his experiences with love and the blinding obsession that ultimately dictates his fate.The series explores the undead transformation of the protagonist with narrative depth. Its overarching story charts a journey from a tragic antihero into a bloodthirsty vampire Darklord. This evolution ensures the adaptation is steeped in tragedy and complex character dynamics. The Netflix production anchors its central conflict entirely around this dark metamorphosis. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "302e8977f18b0f28",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Buffer Drags ‘Fast Times at Ridgemont High’ Into a Capsule Ruled by \"No Shirts, No Shoes, No Dice\"",
-      "url": "https://hypebeast.com/2026/9/buffer-fast-times-at-ridgemont-high-collaboration-collection-release-info",
-      "publishedAt": "2026-09-04T08:35:46.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Buffer Drags ‘Fast Times at Ridgemont High’ Into a Capsule Ruled by \"No Shirts, No Shoes, No Dice\" Summary Buffer, the label helmed by creative director Tetsu Nishiyama and operated by HUMAN MADE, has teamed with the 1982 American teen movie for a graphics-led collectionThe collaboration runs to three T-shirt styles, each filtering the film through Buffer's own design lensA set of Buffer original pieces rounds out the release, including a long-sleeve T-shirt that reworks the brand's main logo Buffer, the brand led by creative director Tetsu Nishiyama and operated by HUMAN MADE, is releasing a collaboration collection with Fast Times at Ridgemont High, the 1982 American high-school comedy. The capsule reads the film's world through Buffer's graphic sensibility, landing as a tight run of T-shirts rather than a sprawling licensing exercise.The collaboration centers on three T-shirt designs, each taking a different route into the source material. One is handled by illustrator Naoki Shoji, who builds his piece around the movie as a motif. A second prints a run of the film's memorable scenes directly onto the shirt, leaning on recognizable imagery. The third distills the movie down to a single line, translating its emblematic rule \"NO SHIRTS, NO SHOES, NO DICE\" into a standalone graphic.That three-way split is where the technical intent shows. Rather than slapping a single still on a blank, Buffer treats the film as raw material to be reinterpreted, moving from illustration to photographic scene print to text-driven graphic across the set. It is a small collection built to cover distinct graphic registers instead of repeating one idea in different colors.The film crossover also fits a longer pattern for the label. Buffer has built a throughline of movie-referencing capsules, and pairing with a 1982 teen comedy slots neatly into a graphic language rooted in American pop-culture nostalgia. Fast Times at Ridgemont High carries a specific early-80s Americana that maps onto Nishiyama's ongoing interest in vintage US reference points, giving the T-shirts a cultural anchor beyond the artwork itself.Alongside the collaboration, Buffer is offering its own originals in the same drop. Those include a T-shirt drawing on 1990s street culture and a long-sleeve T-shirt that reconstructs the brand's main logo, extending the release past the film tie-in and into Buffer's core graphic identity.The Buffer x Fast Times at Ridgemont High collection releases September 5 at Buffer Sto"
-    },
-    {
-      "id": "85f4739afdd42e44",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The LEGO PlayStation Rebuilds the Original 1994 Console in 1,911 Bricks With Working Buttons",
-      "url": "https://hypebeast.com/2026/9/lego-playstation-1-set-release-info",
-      "publishedAt": "2026-09-04T08:27:45.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "The LEGO PlayStation Rebuilds the Original 1994 Console in 1,911 Bricks With Working Buttons Summary Sony and the LEGO Group have revealed the LEGO PlayStation, a brick replica of the original console and controllerThe 1,911-piece build recreates the hardware at close to 1:1 scale and folds in functional details and hidden nods to PlayStation historyTwo removable game dioramas tied to Ape Escape and Gran Turismo extend the set into a display piece marking 30 years of the platform Sony and the LEGO Group have unveiled the LEGO PlayStation, a buildable replica of the original PlayStation console and controller shown during the September 3 State of Play. It is the first time fans can construct the debut hardware brick by brick, arriving as a tribute to a platform that has been in players' hands for more than three decades.The set runs to 1,911 pieces and lands at a near 1:1 recreation of the console, measuring 10.5 inches, or 26 cm, wide once fully assembled. Rather than a static shelf model, it carries functional mechanisms: the Power and Open buttons work, and the included controller can plug into the console, giving the finished piece a layer of interactivity beyond the display.Working with LEGO designers, PlayStation built the assembly around its own origins, tucking hidden references to the platform's history into the process. Two of those references become their own modules, pulling in a pair of games that launched on the original console. The Gran Turismo diorama includes a miniature track with scaled-down cars, while the Ape Escape diorama sets up a nostalgic island scene with a swappable blue or red light on the monkey's helmet. Both dioramas can be removed and displayed on their own, and each carries customizable elements, so the set functions as three connected pieces rather than one fixed sculpture.By recreating the 1994 hardware and threading in Ape Escape and Gran Turismo, the set reaches back to the era that defined the brand's first generation, aiming squarely at players who have followed PlayStation since launch as much as newer fans. The result positions the LEGO PlayStation less as a toy and more as a physical marker of the platform's 30-plus-year run, built to sit on a shelf as a piece of console history.The LEGO PlayStation goes on sale via the PlayStation webstore and for LEGO Insiders Early Access starting October 1, then reaches the LEGO webstore and LEGO Stores on October 4. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "ccdb645bddba2acb",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Beyoncé Expands ‘B'Day’ Into a 31-Track 20th Anniversary Edition With Unreleased Songs and a Pharrell Collab",
-      "url": "https://hypebeast.com/2026/9/beyonce-b-day-20th-anniversary-deluxe-edition-album-stream",
-      "publishedAt": "2026-09-04T08:27:37.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Beyoncé Expands ‘B'Day’ Into a 31-Track 20th Anniversary Edition With Unreleased Songs and a Pharrell Collab Summary Beyoncé has revealed a 20th-anniversary edition of her 2006 album B'Day, released on her September 4 birthdayThe expanded digital version runs to 31 tracks and folds in four previously unreleased songs alongside the original lineupNew collaborations with Maluma and Selena Quintanilla arrive next to a full remaster of the era's music videos Beyoncé has unveiled a 20th-anniversary edition of B'Day, her sophomore album, timed to her birthday on September 4. The expanded digital reissue stretches the record to 31 tracks, pairing the 2006 originals with a set of previously unreleased material and two high-profile new collaborations.The reissue's biggest draw is the vault material. Four previously unreleased songs join the tracklist: \"Creole,\" \"Back Up,\" \"Lost Yo Mind,\" and \"Can I Watch You,\" the last featuring Pharrell Williams. Those sit alongside a remastered version of the original 2006 album, positioning the edition as both an expansion and a clean-up of the source recordings.Two collaborations anchor the new additions. \"Cuerpo Tumbao (Get Me Bodied)\" marks Beyoncé's first time working with Maluma and builds on a sample of Celia Cruz's \"La Negra Tiene Tumbao.\" A press release ties the choice to Beyoncé's respect for the late artist, noting she has \"long admired Cruz's pride in her African culture; her refusal to bend in the wake of racism, colorism and the narrow definition of beauty.\" The second is \"Irreemplazable (Como La Flor),\" a duet built with the late Selena Quintanilla and cleared through Selena's estate, extending a Latin influence Beyoncé has cited across her Spanish-language work, including her 2007 EP Irreemplazable.The visual side of the era got the same treatment as the audio. Beyoncé remastered the accompanying videos, all originally shot on 35mm, recoloring the footage and finishing it in 4K. Among them is a redone version of \"Déjà Vu,\" featuring JAY-Z and directed by Sophie Muller, which dropped alongside the anniversary release.Beyoncé first teased the anniversary edition on July 4 with \"Morning Dew (Donk),\" starting a 60-day countdown to the reveal. The original B'Day set the bar it now builds on, arriving in summer 2006 as a Number One album, later certified quintuple platinum by the RIAA, and home to hits including \"Irreplaceable,\" \"Déjà Vu,\" and \"Ring the Alarm.\"Stream the 20th anniversary edition of B'Day on Spotify and"
-    },
-    {
-      "id": "13db8f64f8e131c4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "PlayStation Unveils Two ‘Grand Theft Auto VI’ DualSense Controllers That Shimmer Like a Vice City Sunset",
-      "url": "https://hypebeast.com/2026/9/grand-theft-auto-vi-gta-6-sony-playstation-dualsense-wireless-controllers-release-info",
-      "publishedAt": "2026-09-04T08:25:31.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "PlayStation Unveils Two ‘Grand Theft Auto VI’ DualSense Controllers That Shimmer Like a Vice City Sunset Summary Sony revealed two limited-edition 'Grand Theft Auto VI' DualSense controllers at the September 3 State of PlayA Black and a White edition each translate Vice City's coastal days and neon nights into a shifting, color-changing finishBoth arrive alongside the game on November 19, tying the hardware directly to Jason and Lucia's story Sony has revealed two limited-edition Grand Theft Auto VI DualSense wireless controllers, unveiled during the September 3 State of Play. Split into a Black Limited Edition and a White Limited Edition, both pull the look of Vice City, the fictional heart of Leonida, straight onto the hardware ahead of the game's November 19 release.Each controller carries a shimmering, color-shifting finish that blends the warm tones of a Vice City sunset with the glow of neon, so the surface reads differently depending on the light. Custom palm tree details are molded directly into the body, adding a tactile texture that sits alongside official Grand Theft Auto VI branding. It is a finish built to move rather than sit flat, which suits a setting defined equally by sun-soaked coastline and after-dark energy.From there, the two editions pull in opposite directions. The White Limited Edition leans into Vice City at daybreak, drawing on white sand, pastel skies and a laid-back sense of glamour. The Black Limited Edition takes the other half of the day, channeling the charge of the city's nightlife into a darker treatment. Together they function as a matched day-and-night pair rather than two versions of the same idea.Beyond the surface, these remain full-featured DualSense units. In Grand Theft Auto VI, the controller's haptic feedback and adaptive triggers respond to the on-screen action with dynamic resistance, pushing the sights, sounds and physical sensations of the game into the player's hands. That functional layer is central to how Sony has positioned the tie-in, framing the controllers as part of the argument that the game plays best on PS5 when it lands November 19.The White edition will be offered in limited quantities globally through PlayStation and participating retailers, while the Black edition runs exclusively through PlayStation where available, reaching other regions via select retailers.Both limited-edition DualSense controllers launch November 19, with pre-orders opening September 10 at 10:00 a.m. local time via PlaySt"
-    },
-    {
-      "id": "b95f9efd5942bcc4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Ami Paris Celebrates Friendship and Parisian Elegance for FW26 Campaign",
-      "url": "https://hypebeast.com/2026/9/ami-paris-fall-winter-2026-collection-campaign-release-info",
-      "publishedAt": "2026-09-04T07:00:56.000Z",
-      "collectedAt": "2026-09-04T16:04:22.754Z",
-      "text": "Ami Paris Celebrates Friendship and Parisian Elegance for FW26 Campaign Summary Ami Paris debuts FW26 campaign starring brand friends like Saskia de Brauw.Key offerings span versatile outerwear, the Mirage sneaker and the crocodile-embossed Carrousel bag.Available now at Ami Paris boutiques globally and online. For Fall/Winter 2026, Ami Paris honors the real people and longtime friends who inspire creative director Alexandre Mattiussi. Set against a clean studio backdrop to highlight both the individuals and the garments, the series of spontaneous portraits functions as a manifesto of Parisian elegance and effortless ease. The casting brings together familiar faces of the house - including Rebecca Leigh, Saskia de Brauw, George Anderson, Jia Jingwen, Dara Gueye, Mack Karpes, Elliot Belot and Mohamed Benhadda - each bringing their unique personality to showcase how inclusivity and togetherness define the brand's identity.Designed for real-life wearability, the new seasonal wardrobe emphasizes comfortable, protective and versatile silhouettes rendered in a palette of quiet neutrals and earthy tones, punctuated by deep natural colors and bright red accents. Key collection highlights include signature tailoring and seasonal outerwear, rounded out by standout accessories such as the Carrousel bag in burgundy crocodile-embossed leather, the new Mirage sneaker, and graphic baseball caps embroidered with the message: \"Thank you for being a friend.\"The Ami Paris FW26 collection is available now at Ami Paris boutiques worldwide and online via amiparis.com. Click here to view full gallery at Hypebeast"
     },
     {
       "id": "15e9295e8534bab5",
@@ -5822,17 +5127,6 @@
       "publishedAt": "2026-09-04T16:12:16.000Z",
       "collectedAt": "2026-09-05T14:54:20.279Z",
       "text": "A First Look at the Melitta Baumeister x Nike Rift Rocker SummaryMelitta Baumeister officially unveiled her latest Nike collaboration at Seoul Art WeekThe heavily modified tabi-toe sneaker features a crackled upper and extra-chunky rocker solesA special viewing experience will be open to the public on September 5 and 6 in Jongno-guMelitta Baumeister has officially unveiled her latest footwear collaboration with Nike, debuting the Nike Rift Rocker, at Seoul Art Week. Following up on her distinct spins on the Nike Vomero Premium and Nike Pegasus Premium, the NYC designer is now bringing her signature surreal, amorphous aesthetic to the beloved tabi-toe sneaker.Designed to turn heads, the NikeRift Rocker demands immediate attention with its heavily modified, extra-chunky rocker soles, complete with a debossed Nike Swoosh. On the uppers, the silhouette sports a crackled finish that introduces a raw, tactile texture to the split-toe classic. True to Baumeister’s whimsical and avant-garde approach to garment design, the sneaker design is rounded off with a playful pair of eyes staring out directly from the back heels. Further, Melitta Baumeister branding is also emblazoned on the Velcro strap, while both the heel strap and midsole boast cursive Nike wordmarks.The physical debut is anchored by a special NIKELAB SEOUL installation taking place on September 5 and 6, giving attendees a first-hand look at the designer's latest conceptual footwear drop. As of the time of writing, an official release date for the Melitta Baumeister x Nike Rift Rocker hasn’t been announced, so stay tuned to Hypebeast for further updates. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "961bf426ff7dbfec",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Christie's Next Show is for a New Generation of Design Collectors",
-      "url": "https://hypebeast.com/2026/9/christies-basic-space-auction-news",
-      "publishedAt": "2026-09-04T11:33:44.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "Christie's Next Show is for a New Generation of Design Collectors Basic.Space is taking over Christie's Beverly Hills with an exhibition of 50 chairs, which gathers design classics alongside contemporary pieces.Named \"50 Chairs at Christie's\", the pieces have been curated by Basic.Space and will feature works created by, and also owned by, famed designers. For Basic.Space founder Jesse Lee, the event is designed to cater to the \"next generation of collectors\", pairing cult favourites such as Gufram's huge Pratone lounge chair with classics like Charles and Ray Eames' LCW in a rare calfskin edition. \"Discovery has always been at the heart of Basic.Space and our ecosystem of designers, artists and creatives,\" says Lee, who founded the platform in 2020 and has spent recent years making his way into the field through IRL experiences and the acquisition of industry tentpole Design Miami. \"We are redefining luxury for the next generation of collectors. 50 Chairs at Christie’s is an expression of that ethos - showcasing iconic works from the past alongside original pieces from the voices shaping the future of design.\"On the more historical end of the spectrum, a hammered-brass chair by Philippe Hiquily made in the 1970s has been put forwards by Kelly Wearstler, and comedian, filmmaker and design collector Eric Wareheim is parting with Joe Colombo's molded-fiberglass Elda Chair from 1963. Los Angeles furniture designer BASA is contributing Gufram's oversized Pratone lounge chair, and collectors Giampiero Tagliaferri and Adrien Dewulf have supplied a CL9 ribbon chair.The contemporary side leans more on pieces from collectible design galleries. Carpenters Workshop Gallery is bringing Rick Owens' Stag Stool, a limited edition in black plywood and natural moose antler, and The Future Perfect has supplied Seoul-based SeungJin Yang's Lounge Chair 01 – Transparent Blue, formed from balloons and resin. Sam Klemick's Trumpet Dining Chair works the fluidity of textiles into solid wood, while Los Angeles furniture and decorative arts dealer JF Chen is contributing pieces by multidisciplinary artist and audiophile Devon Turnbull, California sculptor Vince Skelly and London-based Max Lamb.50 Chairs at Christie's runs September 25 to 30, 2026, at Christie's Beverly Hills, 336 North Camden Drive, Beverly Hills, CA 90210, with a VIP preview taking place on September 24. The pieces will be sold via the Basic.Space platform throughout. Click here to view full gallery at Hypebeast"
     },
     {
       "id": "3a5a5cacd8c8ebfc",
@@ -50581,6 +49875,622 @@
       "publishedAt": "2026-12-02T01:44:42.000Z",
       "collectedAt": "2026-12-02T10:31:01.837Z",
       "text": "Chanel's Matthieu Blazy Takes Home Designer of the Year at the 2026 Fashion Awards Summary Chanel's Matthieu Blazy claimed the night's top prize, Designer of the Year, at the 2026 Fashion Awards in LondonHosted by Ncuti Gatwa at the Royal Albert Hall, the ceremony also recognized Simone Rocha, Louise Trotter, Awar Odhiang, and Gabriel MosesYohji Yamamoto received the Lifetime Achievement award, while British Fashion Council CEO Laura Weir championed human craft across the UK Chanel and Matthieu Blazy claimed the top prize of the night at the 2026 Fashion Awards, with Blazy officially named Designer of the Year. Hosted by Ncuti Gatwa at London’s Royal Albert Hall on Monday night, the British Fashion Council ceremony celebrated industry craftsmanship and eccentricity alongside a slate of major honorees.Presented by Tilda Swinton and Olivia Dean, Blazy took the stage to Britney Spears’ “Gimme More”—the track from his October Spring 2027 show—to thank the Wertheimer family, his colleagues, mentors, and parents. Addressing the students in the audience, he offered a candid takeaway: “I've learned through the years that I've never seen a collection that was made better because it was made under pressure. Now is the time to bring joy to the industry.” Blazy’s influence echoed earlier in the evening when Awar Odhiang—whose viral Chanel finale walk played behind her—won Model of the Year and thanked the French-Belgian designer.British talent dominated the other headline categories. Simone Rocha took home British Menswear Designer of the Year, while Bottega Veneta’s Louise Trotter won British Womenswear Designer of the Year. Emerging designer Conner Ives secured the Vanguard Award, and British-Nigerian photographer Gabriel Moses claimed the Trailblazer Award, bringing his mother on stage in one of the night’s standout moments.Honorary prizes rounded out the evening. Yohji Yamamoto was awarded the Lifetime Achievement prize—accepted by his son Oshi as Yamamoto remained in Tokyo working on his next collection—accompanied by a piano performance of “Clair de Lune” by Pavel Kolesnikov. Stylist Joe McKenna received the Isabella Blow Award for Fashion Creator from David Sims, while costume designer Ellen Mirojnick was honored for her 5,300-costume work on The Odyssey, alongside tributes to Joan Burstein, Sandra Choi, and George Michael. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "741d5b04735dc2bc",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "PVH Q3 Revenues Dip 1%, Still Beating Expectations",
+      "url": "https://www.vogue.com/article/pvh-q3-revenues-dip-1-still-beating-expectations",
+      "publishedAt": "2026-12-03T14:31:46.000Z",
+      "collectedAt": "2026-12-03T14:49:57.136Z",
+      "text": "PVH Q3 Revenues Dip 1%, Still Beating Expectations America was a bright spot for growth."
+    },
+    {
+      "id": "19c6e90dad39f135",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Lanvin Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/lanvin",
+      "publishedAt": "2026-12-03T14:46:18.000Z",
+      "collectedAt": "2026-12-03T14:49:57.137Z",
+      "text": "Lanvin Pre-Fall 2027 "
+    },
+    {
+      "id": "ebc51308b15ba89e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Etro Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/etro",
+      "publishedAt": "2026-12-03T14:46:18.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "Etro Pre-Fall 2027 "
+    },
+    {
+      "id": "891c7a91ea50fb47",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "This Actor Couple Channeled Old Hollywood and ’90s Nostalgia for Their Intimate Los Angeles Wedding",
+      "url": "https://www.vogue.com/slideshow/katherine-hughes-and-branden-cook-wedding",
+      "publishedAt": "2026-12-03T13:27:26.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "This Actor Couple Channeled Old Hollywood and ’90s Nostalgia for Their Intimate Los Angeles Wedding ‘Tell Me Lies’ co-stars Katherine Hughes and Branden Cook celebrated their wedding in vintage attire on the rooftop of the Roosevelt Hotel in Hollywood."
+    },
+    {
+      "id": "4d242abaadf05946",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How to Buy a Tudor Engagement Ring Like Alexa Chung",
+      "url": "https://www.vogue.com/article/how-to-buy-a-tudor-engagement-ring-like-alexa-chung",
+      "publishedAt": "2026-12-03T13:18:30.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "How to Buy a Tudor Engagement Ring Like Alexa Chung Forget Georgian or Victorian-era rings—Alexa Chung’s engagement ring harks back to the Tudor era. Here, Vogue explains how to buy and source your own."
+    },
+    {
+      "id": "f0b7ef4c4edc127a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How to Get Zendaya’s “Very Natural, Very Glowy” Winter Cover Glam",
+      "url": "https://www.vogue.com/article/zendaya-cover-look-2026",
+      "publishedAt": "2026-12-03T13:03:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "How to Get Zendaya’s “Very Natural, Very Glowy” Winter Cover Glam Celebrity makeup artist Ernesto Casillas breaks down how he created Zendaya’s natural, glowing complexion for Vogue’s winter issue."
+    },
+    {
+      "id": "762253751a6011f7",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A Timeline of Tom Holland and Zendaya’s Relationship",
+      "url": "https://www.vogue.com/article/tom-holland-and-zendaya-relationship-timeline",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "A Timeline of Tom Holland and Zendaya’s Relationship Years of friendship blossomed into an engagement—and eventually, a secret wedding. Here’s a look at Tom Holland and Zendaya’s relationship."
+    },
+    {
+      "id": "5cd44fdd2db2f3c7",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Erdem Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/erdem",
+      "publishedAt": "2026-12-03T14:46:18.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "Erdem Pre-Fall 2027 "
+    },
+    {
+      "id": "9902743905969075",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Zendaya on ‘Dune: Part 3,’ Married Life, Teasing-As-Love-Language, and (Much) More | Read Vogue’s Winter 2027 Cover Story",
+      "url": "https://www.vogue.com/article/zendaya-winter-cover-2027-interview",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "Zendaya on ‘Dune: Part 3,’ Married Life, Teasing-As-Love-Language, and (Much) More | Read Vogue’s Winter 2027 Cover Story See inside Vogue’s cover story on Zendaya for the Winter 2027 issue."
+    },
+    {
+      "id": "dcf8426ed814d2fe",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A Visual History of Zendaya’s Method Dressing",
+      "url": "https://www.vogue.com/article/zendaya-method-dressing-history",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "A Visual History of Zendaya’s Method Dressing In honor of her fourth Vogue cover, take a look back at Zendaya’s long history of method dressing, from ‘The Greatest Showman’ to ‘Dune: Part Three.’"
+    },
+    {
+      "id": "a1c40d80d1f13dc4",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Elle Fanning’s Engagement Ring Revives an Elizabeth Taylor Favorite",
+      "url": "https://www.vogue.com/article/elle-fanning-engagement-ring-asscher-cut",
+      "publishedAt": "2026-12-03T12:07:03.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "Elle Fanning’s Engagement Ring Revives an Elizabeth Taylor Favorite While Taylor Swift and Selena Gomez have opted for old mine- and marquise-cut diamonds, Elle Fanning’s Asscher-cut stone harks back to Art Deco era glamour"
+    },
+    {
+      "id": "f9f27c00c2425cce",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "“You’re Going to Be My Clay”: Drag Performer Joey Arias on Being Thierry Mugler’s Muse",
+      "url": "https://www.vogue.com/article/joey-arias-thierry-mugler-costume-arias-with-a-twist-2026",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "“You’re Going to Be My Clay”: Drag Performer Joey Arias on Being Thierry Mugler’s Muse The legendary drag performer is back with \"Arias With a Twist\" and remembers his longstanding relationship with the designer Thierry Mugler"
+    },
+    {
+      "id": "c08d5ccd986ab8bd",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Alberta Ferretti Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/alberta-ferretti",
+      "publishedAt": "2026-12-03T14:46:18.000Z",
+      "collectedAt": "2026-12-03T14:49:57.138Z",
+      "text": "Alberta Ferretti Pre-Fall 2027 "
+    },
+    {
+      "id": "ecbe88e9553c20c0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Faux fur: Vogue Editors on Their Favorite Fur Alternatives",
+      "url": "https://www.vogue.com/article/vogue-editors-on-their-favorite-fur-alternatives",
+      "publishedAt": "2026-12-03T10:30:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Faux fur: Vogue Editors on Their Favorite Fur Alternatives Faux fur is everywhere this season, but synthetics still dominate, while plant-based innovations struggle to scale. Vogue Business asked Chloe Malle, Nicole Phelps and more to weigh in on what it takes for sustainable materials to win over the fashion crowd."
+    },
+    {
+      "id": "a62dc1fe2d7622e9",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Anya Taylor-Joy Brings Naked Dressing to Arrakis",
+      "url": "https://www.vogue.com/article/anya-taylor-joy-brings-naked-dressing-to-arrakis-2026-12-3",
+      "publishedAt": "2026-12-03T07:57:45.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Anya Taylor-Joy Brings Naked Dressing to Arrakis Anya Taylor-Joy indulged her more gothic sensibilities—as well as her ongoing penchant for all things sheer—at the “Dune: Part Three” premiere in Los Angeles."
+    },
+    {
+      "id": "aa8c091c4f2d3098",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Zendaya and Timothée Chalamet Take the ‘Dune’ Stillsuit to Opposite Extremes",
+      "url": "https://www.vogue.com/article/zendaya-and-timothee-chalamet-dune-stillsuit-la-premiere-2026-12-3",
+      "publishedAt": "2026-12-03T07:38:05.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Zendaya and Timothée Chalamet Take the ‘Dune’ Stillsuit to Opposite Extremes In custom Jean Paul Gaultier and baby pink Gucci, the “Dune: Part Three” stars offered two wildly different interpretations of the franchise’s futuristic utility wear."
+    },
+    {
+      "id": "d75c9e1848028bbd",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Is It Time for Fashion to Revive the Diffusion Line?",
+      "url": "https://www.vogue.com/article/is-it-time-for-fashion-to-revive-the-diffusion-line",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Is It Time for Fashion to Revive the Diffusion Line? As shoppers seek value, quality and cool factor, luxury diffusion lines are poised for a resurgence in 2027."
+    },
+    {
+      "id": "cacbd5f32f4d8a38",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How to Build an American Heritage Brand for Tomorrow With Tory Burch and Pierre-Yves Roussel",
+      "url": "https://www.vogue.com/article/how-to-build-an-american-heritage-brand-for-tomorrow-with-tory-burch-and-pierre-yves-roussel",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "How to Build an American Heritage Brand for Tomorrow With Tory Burch and Pierre-Yves Roussel Burch’s brand is consistent in an industry rife with change. At the Vogue Business Global Summit: New York, she and Roussel spoke about building a lasting fashion legacy."
+    },
+    {
+      "id": "9e4fae494246f724",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "What’s Next for the Bangladesh Garment Industry?",
+      "url": "https://www.vogue.com/article/whats-next-for-the-bangladesh-garment-industry",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "What’s Next for the Bangladesh Garment Industry? Bangladesh’s garment workers got a pay rise, but fears of job losses and factory closures loom."
+    },
+    {
+      "id": "e0c2cdcd143aaf61",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Wear in Case of Emergency: Is Doomsday Prep Fashion’s Next Frontier?",
+      "url": "https://www.vogue.com/article/wear-in-case-of-emergency-is-doomsday-prep-fashions-next-frontier",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Wear in Case of Emergency: Is Doomsday Prep Fashion’s Next Frontier? Fueled by the climate crisis, government appeals and influential preppers, an increasing number of consumers are stashing supplies in case of a catastrophe. Is being prepared for an apocalypse the ultimate luxury?"
+    },
+    {
+      "id": "31c0cfe91cfe530f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "La DoubleJ Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/la-doublej",
+      "publishedAt": "2026-12-03T14:46:18.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "La DoubleJ Pre-Fall 2027 "
+    },
+    {
+      "id": "59318e1a48776d3d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in Rome",
+      "url": "https://www.vogue.com/slideshow/chanel-2027-metiers-dart-front-row-celebrities-rome",
+      "publishedAt": "2026-12-03T02:07:42.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in Rome Lily-Rose Depp! A$AP Rocky! A Chanel show is always stacked with stars—and the label's Italian showcase today was no different."
+    },
+    {
+      "id": "873c53f19107d1f3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Biggest Celebrity Engagements of 2026—So Far",
+      "url": "https://www.vogue.com/article/celebrity-engagements-2026",
+      "publishedAt": "2026-12-02T23:59:24.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "The Biggest Celebrity Engagements of 2026—So Far The latest couple to share their engagement news in 2026? Actress Elle Fanning and her boyfriend, Gus Wenner."
+    },
+    {
+      "id": "b9a2040ca5e0214b",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Before Walking Chanel, Alex Consani Had Her Own Roman Holiday",
+      "url": "https://www.vogue.com/article/alex-consani-rome-chanel-2026-12-2",
+      "publishedAt": "2026-12-02T22:02:59.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Before Walking Chanel, Alex Consani Had Her Own Roman Holiday From vintage shopping to dinner at a beloved Trastevere trattoria, the model knows how to spend her downtime in the Eternal City."
+    },
+    {
+      "id": "6a45473e02c1648a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "10 Best Facial Cleansers for Mature Skin, According to the Pros",
+      "url": "https://www.vogue.com/article/cleanser-for-mature-skin",
+      "publishedAt": "2026-12-02T21:41:55.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "10 Best Facial Cleansers for Mature Skin, According to the Pros The best facial cleansers for mature skin by SkinCeuticals, CeraVe, Tata Harper, and more deliver a gentle, hydrating face wash without stripping natural oils."
+    },
+    {
+      "id": "d9c20a5a6b801fc6",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "At Chanel, Feathered Wigs Pay Homage to the World’s Most Fabulous Nonnas",
+      "url": "https://www.vogue.com/article/chanel-metiers-d-art-2027-hair",
+      "publishedAt": "2026-12-02T21:23:32.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "At Chanel, Feathered Wigs Pay Homage to the World’s Most Fabulous Nonnas Matthieu Blazy brought the Chanel Métiers d’Art 2027 show to Rome, where hairstylist Duffy coiffed textured hair in step with Blazy’s most tactile designs."
+    },
+    {
+      "id": "12f982bf1e3d8b61",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "8 Winter White Outfits to Wear This Holiday Season—And Beyond",
+      "url": "https://www.vogue.com/article/winter-white-outfit-ideas",
+      "publishedAt": "2026-12-02T20:37:33.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "8 Winter White Outfits to Wear This Holiday Season—And Beyond Looking for refreshing ways to wear head-to-toe white? Shop eight winter white outfits for every occasion—from dinner dates and office days to casual weekends."
+    },
+    {
+      "id": "0ce31a1f8b88f446",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Taylor Swift Is in Full Bloom—and the Proof Is in Her LA Manicure",
+      "url": "https://www.vogue.com/article/taylor-swift-daisy-nails",
+      "publishedAt": "2026-12-02T19:58:25.000Z",
+      "collectedAt": "2026-12-03T14:49:57.139Z",
+      "text": "Taylor Swift Is in Full Bloom—and the Proof Is in Her LA Manicure What is Easter egg mastermind Taylor Swift trying to tell us with her latest nail art?"
+    },
+    {
+      "id": "e2982542e88f6355",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "CYBEX Made Clothes That Literally Grow With Your Kids",
+      "url": "https://www.highsnobiety.com/p/cybex-made-clothes-that-literally-grow-with-your-kids/",
+      "publishedAt": "2026-12-03T11:31:36.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "CYBEX Made Clothes That Literally Grow With Your Kids CYBEX’s Spring/Summer 2027 apparel collection features adaptable clothing designed to grow with children, fronted by Dennis Schröder and Sarah Harris."
+    },
+    {
+      "id": "e806148fba50fa00",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The Art of Packing Light (But Dressing Well) This Winter",
+      "url": "https://www.highsnobiety.com/p/holiday-getaway-wardrobe-burberry/",
+      "publishedAt": "2026-12-03T10:19:58.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "The Art of Packing Light (But Dressing Well) This Winter Discover what to pack for a winter getaway with Burberry, from cozy everyday layers to polished outfits for festive dinners and holiday gatherings."
+    },
+    {
+      "id": "f875f04c811a0255",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Luxury Keeps Making More of the Same Flat Shoe",
+      "url": "https://www.highsnobiety.com/p/flat-shoes-new/",
+      "publishedAt": "2026-12-02T20:51:51.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Luxury Keeps Making More of the Same Flat Shoe Lack of arch support is in, apparently. From the Onitsuka Tiger to Celine, every brand and their mothers are releasing practically soleless footwear this season."
+    },
+    {
+      "id": "d96495d88aeee0bb",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "New Balance's Weirdest Winter Boot Is Also Its Most Versatile",
+      "url": "https://www.highsnobiety.com/p/new-balance-tds-niobium-c1/",
+      "publishedAt": "2026-12-03T10:13:09.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "New Balance's Weirdest Winter Boot Is Also Its Most Versatile New Balance Tokyo Design Studio's TDS Niobium C1 is a winter boot, outdoor mule, and indoor slipper rolled into one seriously gorpy shoe."
+    },
+    {
+      "id": "5683bf0b6bf143a0",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Beauty Freak: The Best Gifts for the Self-Care Obsessive",
+      "url": "https://www.highsnobiety.com/p/beauty-freak-gift-guide-2026/",
+      "publishedAt": "2026-12-02T18:50:16.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Beauty Freak: The Best Gifts for the Self-Care Obsessive Highsnobiety beauty columnist Sable Yong shares her gift recommendations for anyone who's serious about self-care."
+    },
+    {
+      "id": "acabe202c29a2529",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Issey Miyake New Snail Clothes Are Gallery-Level Good",
+      "url": "https://www.highsnobiety.com/p/issey-miyake-matisse/",
+      "publishedAt": "2026-12-02T17:37:29.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Issey Miyake New Snail Clothes Are Gallery-Level Good The Japanese designer's Homme Plissé line released new information about its clothing range, inspired by the French artist's 1953 work, The Snail."
+    },
+    {
+      "id": "c93122870689d8ca",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Ariadne is Shaping Hollywood's Next Chapter",
+      "url": "https://www.highsnobiety.com/p/ariadne-is-shaping-hollywoods-next-chapter/",
+      "publishedAt": "2026-12-02T17:35:27.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Ariadne is Shaping Hollywood's Next Chapter Newly formed collective Ariadne made its official debut with an intimate night of music, comedy, and community at The Sun Rose in West Hollywood."
+    },
+    {
+      "id": "0cb442a0a25772a5",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Miami Says Oui with Ami Paris",
+      "url": "https://www.highsnobiety.com/p/miami-says-oui-with-ami-paris-maman-cafe-takeover/",
+      "publishedAt": "2026-12-02T17:01:12.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Miami Says Oui with Ami Paris Ami Paris and maman collaborate to infuse the Design District with a sense of European charm."
+    },
+    {
+      "id": "3c775609bf2e1aa2",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Only Yohji Yamamoto Could Make a Stan Smith This Un-Sneaker-Like",
+      "url": "https://www.highsnobiety.com/p/adidas-y-3-stan-smith-sq-brown/",
+      "publishedAt": "2026-12-03T10:10:38.000Z",
+      "collectedAt": "2026-12-03T14:49:58.457Z",
+      "text": "Only Yohji Yamamoto Could Make a Stan Smith This Un-Sneaker-Like Meet the Y-3 Stan Smith SQ, Yohji Yamamoto's dressed-up take on the adidas classic, complete with a fancy squared-off toe and glossy brown patent leather."
+    },
+    {
+      "id": "2b1aaf0a1290fa35",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Bentley Mulliner Channels Antoni Gaudí and Barcelona in Bespoke Hybrid Grand Tourers",
+      "url": "https://hypebeast.com/2026/12/bentley-mulliner-continental-gt-gtc-azure-info",
+      "publishedAt": "2026-12-03T09:55:52.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "Bentley Mulliner Channels Antoni Gaudí and Barcelona in Bespoke Hybrid Grand Tourers Summary Hybrid V8 powertrains deliver 671 horsepower and 686 lb-ft of torque beneath Aegean Blue paintwork.Cabins pair coastal hides with geometric stitching, trencadís cushions, and skyline displays inspired by Gaudí.Custom presentation suites complete the two-car Barcelona Mediterranean Collection built by Mulliner. Bentley Motors and Bentley Barcelona have unveiled the Barcelona Mediterranean Collection, a duo of bespoke Mulliner commissions celebrating the Catalan capital’s legacy of art and design. The special-edition Continental GT Azure and Continental GTC Azure commemorate Barcelona’s designation as World Capital of Architecture 2026, while marking the centenary of visionary architect Antoni Gaudí’s passing.Beneath the bespoke finishes, both grand tourers utilize Bentley’s High-Performance Hybrid powertrain, pairing a 4.0-liter V8 engine with an electric motor to generate a combined 671 horsepower and 686 lb-ft of torque. Visually, the exteriors pay tribute to the Mediterranean coast in deep Aegean Blue paint, complemented by 22-inch wheels finished in Pale Brodgar Satin with Bright Machined accents.Inside, Mulliner’s artisans in Crewe translated Barcelona’s sunlit limestone facades and coastal palette into a cabin trimmed in Portland, Brunel, and Linen hides with color-matched Aegean Blue detailing. Drawing inspiration from Gaudí landmarks like Casa Batlló and Park Güell, the interior features bespoke quilting, perforation, and delicate blind embroidery modeled after the city’s geometric paving patterns. Custom loose cushions further nod to the architect’s signature trencadís mosaic technique and shifting coastal waves.Finishing touches include a Barcelona skyline graphic integrated into the Bentley Rotating Display and digital gauges, animated geometric welcome lamps, exclusive treadplates, and Wellness Seating with heating, ventilation, and massage. Delivered with a custom presentation suite featuring Barcelona Collection motifs, the two-car collection proves that Gaudí’s obsession with organic form and artisan detail still rings true in the modern age. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "3a017f90ee8d26c9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "G-SHOCK and CLOT Unveil the \"Stay Wild Moon Child\" DW-5600 Timepiece",
+      "url": "https://hypebeast.com/2026/12/g-shock-clot-stay-wild-moon-child-dw-5600-watch-collaboration-release-info",
+      "publishedAt": "2026-12-03T09:54:11.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "G-SHOCK and CLOT Unveil the \"Stay Wild Moon Child\" DW-5600 Timepiece Summary G-SHOCK and CLOT have teamed up for a new collaborative DW-5600 timepiece titled 'Stay Wild Moon Child'The square watch features a pink-to-blue sunrise and sunset gradient dial accented with \"凝結集團\" lettering, a backlight CLOT logo, ancestral patterns, and the Silk Royale motifReleasing worldwide on December 4 at 10 a.m. HKT, the collaboration will be available through JUICE and CASIO G-SHOCK locations G-SHOCK and CLOT have officially unveiled their new collaborative \"Stay Wild Moon Child\" DW-5600 timepiece. Filtering the watchmaker’s iconic square silhouette through the fleeting light of sunrise and sunset, the release translates CLOT’s distinct cultural design language onto a classic digital watch.Anchored by a shifting pink-to-blue gradient inspired by dawn and dusk skies, the dial is detailed with \"凝結集團\" lettering across the face. When the backlight is activated, the signature CLOT logo illuminates directly on the display.Rooted in the broader \"STAY WILD MOON CHILD\" concept, the watch weaves together ancestral patterns, spectral mineral hues, and CLOT’s recognizable Silk Royale motif. The resulting timepiece bridges heritage symbolism with contemporary street language across G-SHOCK’s signature square form.The G-SHOCK x CLOT \"Stay Wild Moon Child\" DW-5600 drops on December 4 from 10 a.m. HKT via JUICE and CASIO G-SHOCK locations worldwide. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "914637867f98bc73",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Apple TV Reveals 'The Studio' Season 2 Premiere Date and Star-Studded Teaser Featuring A$AP Rocky and Emma Stone",
+      "url": "https://hypebeast.com/2026/12/apple-tv-the-studio-season-2-premiere-date-star-studded-teaser-featuring-asap-rocky-emma-stone-release-info",
+      "publishedAt": "2026-12-03T09:21:03.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "Apple TV Reveals 'The Studio' Season 2 Premiere Date and Star-Studded Teaser Featuring A$AP Rocky and Emma Stone Summary Apple TV has released a teaser trailer for 'The Studio' Season 2 alongside a March 17 premiere dateThe upcoming 10-episode season takes the ensemble to the Venice Film Festival and adds guest stars including A$AP Rocky, Emma Stone, Paul Rudd, Madonna, and Donald GloverSeth Rogen returns as Continental Studios boss Matt Remick alongside returning cast members Kathryn Hahn, Ike Barinholtz, and Bryan Cranston Apple TV has officially announced that The Studio Season 2 will premiere on March 17, unveiling a new teaser trailer packed with celebrity cameos. Created by Peter Huyck, Alex Gregory, Seth Rogen, Evan Goldberg, and Frida Perez, the Emmy-winning Hollywood satire returns for a 10-episode run.Season 2 takes the ensemble to the Venice Film Festival, where Madonna and Julia Garner appear to present a fictional Madonna biopic that has yet to break through development in real life. Alongside Madonna and Garner, the announcement confirms a stacked roster of new guest stars throughout the season, including Emma Stone, Paul Rudd, A$AP Rocky, Danny McBride, Donald Glover, Michael Keaton, and Channing Tatum.Rogen reprises his role as Matt Remick, the insecure yet overconfident boss at Continental Studios trying to save cinema while navigating egomaniacal A-listers and craven corporate overlords. Returning alongside him as his studio colleagues are Kathryn Hahn, Ike Barinholtz, Chase Sui Wonders, Bryan Cranston, Keyla Monterroso Mejia, and Dewayne Perkins—following Season 1, for which the late Catherine O’Hara won a posthumous Actor Award for playing Matt’s mentor.Produced by Lionsgate Television, the sophomore installment builds on an acclaimed debut season that featured industry heavyweights like Martin Scorsese, Charlize Theron, Zoë Kravitz, and Netflix co-CEO Ted Sarandos playing themselves, and picked up two Golden Globes in January. Rogen and Goldberg also executive produce alongside Point Grey Pictures’ James Weaver, Alex McAtee, and Josh Fagen.The Studio Season 2 premieres on March 17 via Apple TV. Read more at Hypebeast"
+    },
+    {
+      "id": "d3c92a74750bd4c2",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Start 2027 in the Fast Lane With the LEGO Technic Ferrari F80",
+      "url": "https://hypebeast.com/2026/12/start-2027-in-the-fast-lane-with-the-lego-technic-ferrari-f80",
+      "publishedAt": "2026-12-03T09:19:16.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "Start 2027 in the Fast Lane With the LEGO Technic Ferrari F80 Summary The 1:10 scale Ferrari F80 arrives as an 18+ build.It packs a rear V6, simulated front electric motors, and butterfly doors.The set launches January 1, 2027, on LEGO.com for $269.99 USD. LEGO isn't slowing down its 2027 reveal cycle, officially pulling the cover off its latest addition to the Technic garage: the LEGO Technic 42248 Ferrari F80. Geared toward adult builders with an 18+ rating, the 1:10 scale model packs 2,689 pieces into a technical showcase engineered to mirror the mechanical DNA of Ferrari’s modern flagship.Rather than settling for static shelf appeal, the set leans heavily into functional engineering under the bodywork. At the rear, builders assemble a drivetrain linking the back wheels to a brick-built V6 engine through a working differential, along with an active spoiler. Up front, a separate drivetrain connects the front wheels to simulated electric motors, highlighting the F80’s hybrid architecture in miniature form.The attention to detail extends to the chassis and cabin. All four corners feature individual wheel suspension along with bespoke rims and tires, while the F80’s signature butterfly doors open on a realistic spring mechanism. Once the final brick clicks into place, collectors can keep the build placed on display as a centerpiece, or use the custom-built interior functional steering wheel to take it out for a spin.Priced at $270 USD, the LEGO Technic 42248 Ferrari F80 officially drops on January 1, 2027, via LEGO.com. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "75e23b595655d631",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
+      "url": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
+      "publishedAt": "2026-12-03T09:00:01.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\" Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper designFinished with a small heel Swoosh and a raised tongue logo, the sneaker is scheduled to release on July 31, 2027 Name: Nike Book 3 “WNBA ASW”Colorway: White/Metallic SilverSKU: JV0522-900MSRP: TBDRelease Date: July 31, 2027Where to Buy: NikeNike has previewed a Swooshless version of Devin Booker’s third signature shoe, the Nike Book 3 \"WNBA ASW.\" Spotted during a Nike Basketball product preview in New York, the upcoming pair is currently being prepared for the 2027 WNBA All-Star Weekend and offers a cleaner look compared to previously seen colorways.Arriving as the Nike Book 3 Swooshless \"White/Metallic Silver\" edition, the sneaker comes dressed in a white base complemented by Metallic Silver detailing throughout its sunburst design. Rather than running a large Swoosh across the side panels, this version strips away the oversized lateral branding so the upper's intricate detailing takes center stage.Still, Nike hasn't removed its branding from the silhouette completely. A small Swoosh appears on the outer heel wrap, paired with Booker’s logo on the tongue executed in a raised, bubble-like finish. Compared to other Book 3 colorways revealed so far, the streamlined approach puts far more focus on the shoe's core design.The Nike Book 3 Swooshless \"White/Metallic Silver\" edition is set to release on July 31, 2027, during the WNBA All-Star Weekend, with further launch updates still to come. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a375203562f42d88",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "All 29 Seasons of 'South Park' Return to HBO Max Under Co-Exclusive Streaming Deal",
+      "url": "https://hypebeast.com/2026/12/all-29-seasons-south-park-return-hbo-max-under-co-exclusive-streaming-deal-news",
+      "publishedAt": "2026-12-03T08:48:38.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "All 29 Seasons of 'South Park' Return to HBO Max Under Co-Exclusive Streaming Deal Summary All 29 seasons of 'South Park' and its made-for-streaming specials are returning to HBO Max in the U.S. starting December 2The move follows the Skydance-led merger of Paramount and Warner Bros. Discovery, which plans to launch a discounted HBO Max-Paramount+ bundle in early 2027Approaching its 30th anniversary in 2027, the franchise arrives fresh off winning its sixth Primetime Emmy for Outstanding Animated Program in 2026 HBO Max is welcoming back South Park, with all 29 seasons and its library of made-for-streaming movies set to stream co-exclusively on HBO Max and Paramount+ in the U.S. starting Wednesday, December 2.Created by Trey Parker and Matt Stone, the hit animated comedy was originally available on HBO Max at its 2020 launch before departing in August 2025 under a deal granting Paramount+ exclusive U.S. rights. Its return comes after the merger of Paramount and Warner Bros. Discovery brought both networks under the David Ellison-led conglomerate Skydance, which plans to introduce a price-discounted HBO Max-Paramount+ bundle in early 2027 as part of its long-term integration strategy.Approaching its 30th anniversary in 2027—having debuted on Comedy Central on August 13, 1997—South Park continues to draw major industry recognition. In 2026, the series won its sixth Primetime Emmy for \"Outstanding Animated Program,\" became the first-ever animated honoree at the Television Academy Honors, and became the first animated show included in Best Episodic Comedy at the Producers Guild Awards.In addition to the full 29-season run, the following South Park specials and movies join HBO Max on December 2:6 Days to Air: The Making of South ParkSouth Park (Not Suitable for Children)South Park The 25th Anniversary ConcertSouth Park The Streaming Wars Part 1South Park The Streaming Wars Part 2South Park: Joining the PanderverseSouth Park: Post COVIDSouth Park: Post COVID: The Return of COVIDSouth Park: The End of ObesityAll 29 seasons of South Park and its accompanying specials begin streaming co-exclusively on HBO Max and Paramount+ in the U.S. on Wednesday, December 2. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "631793ac17c22f08",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Questlove’s Records Became an Archive, Then a Room for Everyone",
+      "url": "https://hypebeast.com/2026/12/questlove-jim-mollica-questloves-record-room-series-interview",
+      "publishedAt": "2026-12-03T08:35:41.000Z",
+      "collectedAt": "2026-12-03T14:49:59.838Z",
+      "text": "Questlove’s Records Became an Archive, Then a Room for Everyone Questlove's Records Became an Archive, Then a Room for EveryoneAfter 30 years of digging, he opens his 200,000-record collection in Questlove's Record Room with Bose Luxury and McIntosh.Words by Sophie CaraanPhotos by Charlie Trey-Masters Ahmir “Questlove” Thompson faces a problem most of us would love to have: his record collection got so big that, somewhere along the way, it stopped being a collection at all. “At some point I realized I wasn't collecting anymore, I was archiving,” he tells Hypebeast. “And an archive nobody uses is just storage.”After 30 years of crate digging, Questlove's count is now past the 200,000 albums mark. The collection was initially catalogued in a storage unit in Philly, and he built a room around the records, set up cameras, and started inviting friends over to go through them.The result is Questlove's Record Room, a new short-form series from his and Black Thought's production company Two One Five Entertainment, made with the digital studio Wildcatter, and filmed at McIntosh's House of Sound. Vic Mensa gets first crack at the shelves, with the rapper and activist's episode premiering tomorrow on the Do You Want More?!!!??! YouTube channel, a fitting nod to The Roots' 1995 album. Club Kid director Jordan Firstman and actress and YouTuber Liza Koshy are among those following him. Their role is simple — they browse, they tell stories, and they name the record they'd steal for life and the one they think he's missing.“Every record in there leads to another one, and I'd been following that trail by myself for 30 years. So the intervention was simple: what's the point of having all this if nobody gets to learn from it?” he states, and for Questlove, there's a joy in not knowing what they'll reach for. “I know what's in there. I don't know what you'll find in there. That's the show.”“Five seconds of the right record can send you down a three-hour rabbit hole.”QuestloveHe does get one move per episode, picking a Mystery Record for each guest. The selection isn't random, though. In true musical genius fashion, Questlove studies a person's “musical DNA,” including influences they don't realize they have, then decides whether to give them something he knows they'll love or something that'll throw them off. A recent success took place over Thanksgiving, when he turned JoJo on to Minneapolis funk outfit Tamara & The Seen, with their 1985 cut “Affection.” “That moment,” he sh"
+    },
+    {
+      "id": "4c4d5361f061e9e7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "G-SHOCK and J Balvin Team up for Limited-Edition Timepiece With Roman Numerals",
+      "url": "https://hypebeast.com/2026/12/g-shock-j-balvin-limited-edition-gm5600-timepiece-roman-numerals-release-info",
+      "publishedAt": "2026-12-03T08:22:15.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "G-SHOCK and J Balvin Team up for Limited-Edition Timepiece With Roman Numerals Summary Casio America, Inc. has officially announced a new G-SHOCK collaboration with Colombian reggaeton superstar J BalvinBuilt on the GM5600 silhouette in silver and yellow, the watch pairs a stainless-steel bezel and Roman numeral indexes with a leather-like textured bandComplete with special packaging and a backlight-activated flower motif, the timepiece drops on December 11 for $275 USD Casio and J Balvin have officially unveiled a new collaborative G-SHOCK GM5600 timepiece. Announced by Casio America, Inc., the shock-resistant watch brings the Colombian reggaeton star’s vivid sensibility to one of the brand’s most celebrated silhouettes, arriving in a silver and yellow colorway.With more than 35 million records sold worldwide and multiple Latin GRAMMY Awards, J Balvin channels his deep ties to fashion and art into a refined take on the GM5600. Built around a stainless-steel bezel, the watch juxtaposes traditional Roman numeral indexes against a digital display for a classic yet bold dial. To maintain an open, uncluttered, and minimalist face, Casio relocated the standard function labels from the front to the case back.Furthering the timepiece’s tailored aesthetic, the band features a leather-like textured finish. J Balvin’s signature flower motif appears engraved on both the band loop and case back, while also illuminating on the display whenever the backlight is activated. Each watch arrives housed in special collaborative packaging.The G-SHOCK x J Balvin GM5600 watch drops on December 11 for $275 USD via G-SHOCK, the G-SHOCK Soho Store, and select retailers. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "40ddd11c20cef70d",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Cecilie Bahnsen and Alpha Industries Scatter Hybrid Tea Roses Across the MA-1 Bomber",
+      "url": "https://hypebeast.com/2026/12/alpha-industries-cecilie-bahnsen-collaboration-capsule-release-info",
+      "publishedAt": "2026-12-03T08:15:52.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Cecilie Bahnsen and Alpha Industries Scatter Hybrid Tea Roses Across the MA-1 Bomber Summary Cecilie Bahnsen and Alpha Industries reunite for a collaborative collection centering on \"Between Strength and Softness.\"Releasing on December 7, 2027, the drop features two Hybrid Tea Rose MA-1 bombers and two patched utility bags. Cecilie Bahnsen and Alpha Industries have reunited for a second collaboration, titled \"Between Strength and Softness.\" Building on their inaugural partnership, the collection balances Alpha Industries’ utilitarian legacy with Bahnsen’s sculptural, romantic sensibility.Central to the design narrative is the Hybrid Tea Rose, a grafted flower drawn from archival botanical texts such as Henry Dreer's 1929 Garden Book, serving as a visual metaphor for the meeting of two contrasting design identities. Photographed by Lana Ohrimenko, the campaign stars professional skateboarder Georgia Martin, whose effortless demeanor embodies what Bahnsen describes as \"soft power\" — proving how rugged military staples adapt to individual character.The assortment centers on two distinct reinterpretations of Alpha Industries’ signature MA-1 bomber jacket. Drawing directly from one-off bespoke designs created for Cecilie Bahnsen’s 10-year anniversary, the first iteration incorporates vintage-inspired floral patches that celebrate personalization and lived-in storytelling. The second reimagines the classic flight silhouette using the intricate floral laser-cutting technique pioneered during the duo’s first collaboration. Across both jackets, the Hybrid Tea Rose motif surfaces through tactile embroidery, seasonal appliqués, and a custom floral reworking of Alpha Industries’ signature interior onion quilting.Two bags complete the capsule, including a black drawstring bucket bag with Cecilie Bahnsen branding and a rose patch. Retailing from €295 to €1,150 EUR (approx. $320 - $1,245 USD), the collaboration launches December 7 at Cecilie Bahnsen and Alpha Industries' official websites. It’ll also be available in-store at Cecilie Bahnsen's Copenhagen boutique on the same day, followed by wider global availability via authorized stockists starting December 14, 2026. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ccb81a0bfb1f3b58",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt",
+      "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info",
+      "publishedAt": "2026-12-03T08:00:42.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt Summary Supreme and the Virgil Abloh Foundation are officially releasing Virgil Abloh's rare Pan-African Box Logo design more than seven years after its initial debutOriginally showcased at the 2019 'Figures of Speech' exhibition at the Museum of Contemporary Art Chicago, the red, black, and green motif gained cult status after Chief Keef was photographed wearing an unreleased tee versionPart of Fall/Winter 2026 Week 16, the Supreme x V.A.F. Pan-African Box Logo Sweatshirt is expected to drop on December 3 in the US, UK, and EU, followed by Japan on December 5 Supreme and the Virgil Abloh Foundation are partnering to officially release the Supreme x V.A.F. Pan-African Box Logo Sweatshirt. Arriving more than seven years after Virgil Abloh first previewed the rare MCA Box Logo concept, the collaboration brings one of streetwear's most talked-about unreleased archive pieces to the public.The story behind the Pan-African Box Logo dates back to 2019, when the motif first surfaced at Abloh’s Figures of Speech exhibition at the Museum of Contemporary Art Chicago. During the retrospective, Chief Keef was photographed wearing an unreleased T-shirt bearing the red, black, and green Box Logo, while wheat-pasted images of him in the garment covered the exhibition walls and the physical shirt itself was displayed behind glass.Now, Supreme is revisiting the archival red, black, and green colorway in partnership with the Virgil Abloh Foundation as part of its Fall/Winter 2026 Week 16 lineup. Official retail pricing for the collaborative sweatshirt has yet to be confirmed.The Supreme x V.A.F. Pan-African Box Logo Sweatshirt is expected to drop on December 3 in the US, UK, and EU, before releasing in Japan on December 5 at Supreme webstore and brick and mortars. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "b1fbaec1c7d0f94b",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Vacheron Constantin's Latest Pièce Unique Is a Double-Sided Astronomical Masterpiece",
+      "url": "https://hypebeast.com/2026/12/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves-piece-unique-9700c-000g-204c-release-info",
+      "publishedAt": "2026-12-03T08:00:41.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Vacheron Constantin's Latest Pièce Unique Is a Double-Sided Astronomical Masterpiece Summary Vacheron Constantin unveils the one-of-a-kind Les Cabinotiers Grand Complication “Acanthus Leaves.”Housed in a 47mm white gold case hand-engraved via micro-sculpture over three months.Double-sided Calibre 2755 GC15 packs 15 astronomical, calendar, and minute repeater complications. Vacheron Constantin has unveiled a new single-piece creation from its bespoke Les Cabinotiers department: the Les Cabinotiers Grand Complication “Acanthus Leaves”. This double-sided piece unique bridges terrestrial flora and celestial mechanics by pairing one of the manufacture's most sophisticated movements with nearly three months of intricate hand-engraving.Housed in a substantial 47mm 18ct white gold case measuring 19.1mm thick, the timepiece takes its aesthetic cues from the acanthus leaf, an enduring ornamental motif spanning classical Corinthian architecture, Renaissance facades and Art Nouveau design. Using the micro-sculpture technique, a master engraver carved directly into the white gold to a depth of 0.3 to 0.4 millimeters, shaping a continuous, symmetrical frieze of three-dimensional foliage across the middle case, lugs, crown, celestial map push-piece, and matching 18ct white gold folding clasp, contrasted by a crisp geometric motif on the caseback bezel.Inside beats the manual-winding Calibre 2755 GC15, an 836-component feat of miniaturization inspired by the landmark Tour de l'Île movement created for Vacheron Constantin’s 250th anniversary in 2005. Measuring 33.9mm in diameter and just 12.15mm thick, the Hallmark of Geneva-certified calibre runs at 18,000 vph, offers an approximate 58-hour power reserve, and integrates 15 distinct complications across its two blue opaline 18ct gold dials.The watch has a dial on each side. The front shows everyday and solar time, with a perpetual calendar that won't need correcting until 2100, power reserve, the equation of time, sunrise and sunset times calculated for Geneva, and a one-minute tourbillon at 6 o'clock that doubles as the small seconds. The back is devoted to astronomy: sidereal time, a rotating map of the night sky as seen from Geneva, and two central hands that track the date, seasons, solstices, equinoxes and zodiac signs, plus the age and phase of the Moon. Both dials are blue opaline 18-carat gold, and every movement part is hand-finished, including those hidden once the watch is assembled. For more information, head o"
+    },
+    {
+      "id": "e4710a9256fed7b3",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Check Out Wikipedia’s Most-Read English Articles of 2026",
+      "url": "https://hypebeast.com/2026/12/most-read-wikipedia-articles-2026-list-world-cup-the-odyssey-obsession",
+      "publishedAt": "2026-12-03T07:47:00.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Check Out Wikipedia’s Most-Read English Articles of 2026 Summary The Wikimedia Foundation's 2026 ranking of English Wikipedia's most-read articles puts the annual deaths list in first place, about 1.9 million views ahead of the FIFA World CupFilms took a large share of the top 25, led by 'The Odyssey' with more than 27 million views and 'Spider-Man: Brand New Day' with over 21 millionFootball stars, Indian blockbusters and two celebrities whose pages caused record traffic spikes fill out the rest of the list The Wikimedia Foundation has released its ranking of Wikipedia's most-read articles of 2026, and \"Deaths in 2026\" held on to first place with 42,381,993 views despite a World Cup year. The 2026 FIFA World Cup page came second with 40,520,621 views. The figures cover January 1 to November 9, and a full-year update is expected in January 2027.The gap at the top was small. The World Cup was only about 1.9 million views behind the deaths list, and football showed up across the rest of the top 25. Cristiano Ronaldo (14,444,470 views) and Lionel Messi (14,353,491) finished almost level at 15th and 16th, in a year when both announced their retirement from international football. Erling Haaland came 20th with 12,950,878 views, helped by a sevenfold jump in traffic after he scored twice against Brazil. The general FIFA World Cup article also reached 23rd, giving the sport five entries on the list.Film had an even bigger presence. The Odyssey came third with 27,259,067 views. Its page climbed after the trailer arrived on May 5 and stayed high through its July 17 release in the US and UK. Interest spread to the source material as well: daily views of Homer's epic went from roughly 7,500 in 2025 to more than 25,000 in 2026. Spider-Man: Brand New Day came fourth with 21,125,440 views, adding to Marvel's long run in these year-end lists, and Obsession followed at sixth with 19,098,702. Project Hail Mary came in at 21st.Indian cinema had its own run of entries. Dhurandhar: The Revenge placed 10th with 17,554,186 views and averaged about half a million views a day in the two weeks after its March 19 release. That interest carried over to the list of highest-grossing Indian films at 18th and to the original Dhurandhar at 25th, so a single franchise accounts for three entries.Screen projects also sent readers to older stories. Michael Jackson's page came 14th with 15,595,382 views, tied to the biopic Michael, and Lizzie Borden came 22nd, tied to Monster: The Lizzie Bord"
+    },
+    {
+      "id": "da0a05adf3eb9177",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners",
+      "publishedAt": "2026-12-03T07:41:39.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners Summary Studio Nicholson takes its first outside investment as 1686 Partners acquires a minority stake.Funding will support New York and Paris flagships, store refits and creative development.The brand reports record sales growth of 33% and doubled profitability. London label Studio Nicholson has taken on outside investment for the first time since Nick Wakeman founded it in 2010, WWD first reported. 1686 Partners, a Luxembourg-based private equity firm founded by David Wertheimer, has bought a minority stake on undisclosed terms. Wertheimer is part of the family that controls Chanel.In a joint interview with WWD, Wakeman, the brand's founder and creative director, as well as chief executive Mark Suddards, said they will keep running the business. The money will go toward flagships in New York and Paris, both due in the first half of 2027, refits of existing stores in the UK and Asia, and more investment in product, creative development and runway shows. The brand has built a loyal following with relaxed, minimalist tailoring, wide-leg pleated trousers and fabrics, many from Japanese mills.The deal comes as the business is growing fast. Suddards noted the past year was a record one, with sales up 33% and profitability doubled, though he didn't share revenue figures. The UK is the brand's biggest market, followed by Japan and Korea, while China and the US are the next targets. Studio Nicholson currently runs 10 stand-alone stores and four shop-in-shops, including one at Harrods, and sells through around 300 wholesale accounts in 32 countries. A Hong Kong store opened earlier this week, and a fourth London location is on the way.On the design front, the investment will support expanded womenswear talent, new product categories, such as horizontal stitch knitwear and thrashed, laser-treated Italian denim, and elevate its runway presence as Studio Nicholson prepares for its second Paris Men’s Fashion Week show in January 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "3c14344760cf60b6",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Rihanna Wants to Host a Free Nationwide Homecoming Concert in Barbados",
+      "url": "https://hypebeast.com/2026/12/rihanna-wants-to-host-free-nationwide-homecoming-concert-in-barbados",
+      "publishedAt": "2026-12-03T07:26:02.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "Rihanna Wants to Host a Free Nationwide Homecoming Concert in Barbados Summary Rihanna has publicly proposed hosting a free concert large enough for the entire nation of BarbadosThe superstar made the request directly to Prime Minister Mia Amor Mottley during the 'Made in Barbados' conversation at the Richard Stoute AmphitheatreHeld ahead of the island's November 30 Independence Day, the event celebrated 60 years of Barbadian independence and five years as a republic Rihanna has publicly pitched a massive homecoming performance, asking Barbados to secure a venue large enough to host a free concert for the entire country. The global superstar shared the proposal on Sunday while speaking with Barbados Prime Minister Mia Amor Mottley.During the conversation, Rihanna laid out her vision directly to the Prime Minister without hesitation. \"I wanna do something big for my country,\" she told Mottley, before adding, \"Find me a venue big enough to fit the whole nation. I want a free concert.\"Her remarks took place during \"Made in Barbados,\" a public discussion held at the newly opened Richard Stoute Amphitheatre inside the National Botanical Gardens. The event was staged to commemorate the island's 60 years of independence and five years as a republic, arriving just ahead of Independence Day on Monday, November 30. Having maintained close ties to her home country throughout her career, the proposed show would mark a major homecoming for the artist.Rihanna said she would love to do a free concert for Barbados 🇧🇧 “Find me a venue big enough to fit the whole nation. I want a free concert. I’ve been talking to him [Jay Brown] about this for like 15 years. I think it’s time” https://t.co/fvRh5zi9CO&mdash; Fenty Headlines (@FentyHeadlines) November 30, 2026 Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "3f669faaa206638f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The Lily Allen x Aries Capsule Is Head-to-Toe \"Cats and Castles\" Fleece",
+      "url": "https://hypebeast.com/2026/12/lily-allen-aries-collaboration-collection-release-info",
+      "publishedAt": "2026-12-03T07:21:55.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "The Lily Allen x Aries Capsule Is Head-to-Toe \"Cats and Castles\" Fleece Summary Aries has made a limited capsule for longtime friend Lily Allen, built around a custom all-over print of cats and castlesThe collection is just three fleece pieces, a cropped hoodie, a sweat and matching sweatpants that combine into a full setThe artwork applies Aries' graphic style to Allen's sharp humor and also nods to her acclaimed album Aries has released a limited-edition Lily Allen capsule, three fleece pieces covered in a custom \"cats and castles\" print the label made in honor of the British singer. The collaboration with a longtime friend of the brand turns Allen's attitude and humor into Aries' own graphic style, applied to a tight set of loungewear basics.Everything in the capsule is cut from fleece, so the three pieces work as one coordinated outfit instead of a scattered merch run. The hoodie has a cropped length, which sharpens the proportions of a heavy fleece top, and a full-length sweat gives a more classic option. Matching sweatpants complete the set, so you can wear it head to toe or split it up with the rest of your wardrobe.The all-over print is what defines the collection. It was drawn specifically for this release, and it repeats cats and castles across the whole surface of each garment instead of placing one graphic on the chest. That suits Aries, whose work grows out of illustration, graphic design and a long-standing love of trash culture and outsider art. The motifs also reflect Allen herself, pointing to her British roots and the album the capsule celebrates.The rest of the build comes from how Aries works in general. The non-gendered label designs in London and manufactures in Italy, and founder and creative director Sofia Prantera, who previously co-founded Silas and Holmes, brings her Central Saint Martins training to every season. Her focus on printing, garment dyeing and close attention to construction shapes the label's pieces. All three styles here are cut without gender in mind, in line with the rest of the Aries catalog.The Lily Allen x Aries capsule is available now via the Aries webstore and the brand's flagship store in Soho, London. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "49a1d9e024185442",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "20 Seasons Too Many? Netflix's ‘THE ONE PIECE’ Is Your Way Onto the Grand Line",
+      "url": "https://hypebeast.com/2026/12/netflix-the-one-piece-trailer-premiere-release-date-announcement-info",
+      "publishedAt": "2026-12-03T07:00:16.000Z",
+      "collectedAt": "2026-12-03T14:49:59.839Z",
+      "text": "20 Seasons Too Many? Netflix's ‘THE ONE PIECE’ Is Your Way Onto the Grand Line Summary Netflix's 'THE ONE PIECE' starts Eiichiro Oda's pirate saga over from the beginning in a new anime adaptation produced by WIT StudioThe first season runs seven episodes and about 300 minutes, covering the first 50 chapters of the East Blue SagaMasashi Koizuka directs, Taku Kishimoto handles series composition, and Zyri leads the English voice cast as Monkey D. Luffy Netflix's THE ONE PIECE retells Eiichiro Oda's ONE PIECE manga as a new anime series, going back to the first page of Monkey D. Luffy's voyage. WIT Studio leads the animation alongside Shueisha, Fuji Television Network and Toei Animation, and the first season covers the opening run of the East Blue Saga in seven episodes.The season is tightly scoped. Its seven episodes add up to roughly 300 minutes, and they cover the manga's first 50 chapters, ending when Luffy meets Sanji, the sous-chef at the Baratie floating restaurant. That gives each episode about seven chapters of material, a much faster pace than a weekly broadcast anime. The East Blue arc is where Luffy, a rubber-limbed would-be pirate, puts together his crew and they first call themselves the Straw Hats, so the season ends on a recruitment and not on a big finale.The production team is split into specific jobs. Masashi Koizuka directs with Hideaki Abe as assistant director, and Taku Kishimoto shapes the series composition. Kyoji Asano and Takatoshi Honda share character design and chief animation director duties. Yasuhiro Kajino handles creature design and image boards, and Eri Taguchi covers props. Fight scenes go to dedicated action animators Ken Imaizumi and Shûhei Fukuda, and Tomonori Kuroda is art director. Ryoma Kawamura is animation producer. No showrunner has been named.The first visuals give a sense of the look. A sneak peek includes concept art of Shanks, the pirate who mentors Luffy. One still shows a young Luffy inside Partys Bar in Foosha Village with Shanks, his first mate Benn Beckman and bar owner Makino, and another is set out at sea.The English dub cast is Zyri as Luffy, Jonathon Ha as Zoro, Cat Protano as Nami, Zeno Robinson as Usopp and Ryan Colt Levy as Sanji. Supporting roles go to Blythe Melin as Shanks, Kevin Andrew Rivera as Koby, Fred Tatasciore as Morgan, Alex Bankier as Cabaji and Ben Diskin as Buggy. The new anime comes alongside the franchise's other screen projects: the original anime, which started in 1999, has run fo"
+    },
+    {
+      "id": "b8a0f7263c8122f5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Bow Before Hot Toys' Stitch as Doctor Doom, Latveria's Fluffiest Tyrant",
+      "url": "https://hypebeast.com/2026/12/stitch-dr-doom-hot-toys-figure-release-info",
+      "publishedAt": "2026-12-03T06:47:17.000Z",
+      "collectedAt": "2026-12-03T14:49:59.840Z",
+      "text": "Bow Before Hot Toys' Stitch as Doctor Doom, Latveria's Fluffiest Tyrant Summary Hot Toys has dressed Disney's Experiment 626 as Marvel's Doctor Doom for its Movie Masterpiece series, a crossover design available only from Hot ToysThe figure has a plush blue-fur body, silver gauntlets, gold clasps and a metal chain, with an internal skeleton that lets it sit or fold its armsA movable mouth and ears and a mask that comes off let collectors switch between a masked villain and an unmasked, mischievous Stitch Hot Toys has unveiled its Stitch as Doctor Doom collectible figure, which casts Disney's chaotic blue alien as one of Marvel's best-known villains for the Movie Masterpiece line. The figure stands about 39 cm tall and is a Hot Toys-exclusive crossover. It pairs Stitch's soft, round build with the hooded cape and armored details tied to Victor von Doom, so you get both Stitch's cuteness and a real villain look.Hot Toys starts with a plush body instead of the hard-sculpted vinyl it usually uses, and covers both the head and the torso in textured blue fur. That choice affects everything else about the figure. Beneath the fabric sits an internal skeleton that holds a pose, so Stitch can sit down, slouch, or fold his arms in a familiar scowl. The mouth and ears move as well, which lets collectors change his mood from a smug grin to a pinned-back glare without swapping heads.Doom's outfit is built on top of the plush. A dark green hooded cape has wire running inside it, so the fabric can be shaped into a sweeping drape or a stiff, dramatic flare. Gold clasps hold it at the shoulders and a metal chain hangs across the chest, while silver gauntlets cover Stitch's small claws. The best part is the mask: it comes off and is shaped to fit Stitch's face instead of a human one, so the figure works both as a full villain and as Stitch caught playing dress-up. A two-tone base in green and brown matches the cape's color.The pairing works because each character is so recognizable. Doctor Doom has been the monarch of Latveria and the Fantastic Four's archenemy since Stan Lee and Jack Kirby introduced him in 1962, and he has long been treated as Marvel's top villain. He is also central to Marvel's big-screen plans right now, with Robert Downey Jr. cast in the role for Avengers: Doomsday. Stitch, who first appeared in Disney's 2002 film Lilo & Stitch, has become one of the studio's most valuable characters and returned in the 2025 live-action remake. Combining the two lets Ho"
+    },
+    {
+      "id": "716bf71ea50f9451",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
+      "url": "https://hypebeast.com/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
+      "publishedAt": "2026-12-03T06:40:55.000Z",
+      "collectedAt": "2026-12-03T14:49:59.840Z",
+      "text": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details Summary Westside Gunn has introduced a collaborative Grid Jazz 9 crafted from snakeskin-embossed leather, hair-on leather, and quilted nubuckFinished with satin lining, a red translucent outsole, and an embroidered scorpion, the shoe includes a US-exclusive scorpion tagThe pair launches first through an exclusive EQL raffle running from December 2 to December 3, with winners selected on December 4 Westside Gunn has officially introduced the collaborative Saucony Grid Jazz 9. Blending exotic textures with signature label motifs, the upcoming release outfits the silhouette in an array of contrasting materials and custom co-branded details.Constructed with a striking combination of snakeskin-embossed and hair-on leathers, the upper is further accented by quilted nubuck panels. Inside, a smooth satin lining elevates the build, while a red translucent outsole anchors the design underfoot.Signature visual cues tie the footwear directly to Westside Gunn’s creative universe. The shoe is finished with Griselda branding, an embroidered scorpion motif, and custom co-branded details throughout. Additionally, pairs released in the US come complete with an exclusive scorpion tag.The Westside Gunn x Grid Jazz 9 launches first through an exclusive EQL raffle opening on December 2 at 12 a.m. and closing on December 3 at 11:59 p.m., with winners selected on Friday, December 4. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "901e3b7fd7fdeb14",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
+      "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info",
+      "publishedAt": "2026-12-03T06:36:59.000Z",
+      "collectedAt": "2026-12-03T14:49:59.840Z",
+      "text": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule Summary Stüssy and COMME des GARÇONS’ CDG reunite for their first collaborative drop in five years.The 12-piece lineup spans graphic tees, hoodies, a coach jacket, knitwear, and winter accessories.Global launch takes place Friday, December 4 via Stüssy, CDG, and Dover Street Market. Stüssy and COMME des GARÇONS’ diffusion line CDG have officially unveiled their Fall/Winter 2026 collection, marking the duo’s first collaboration since 2021. Uniting both labels’ archival iconography, the 12-piece capsule sees each brand put its own stamp on select silhouettes.Headlining the graphic tees is a white Surfman T-shirt pairing a co-branded CDG and interlocking SS-Link chest emblem with oversized back branding. Joining it is a trio of World Tour tees in solid white, light-blue pinstripe, and black-and-white checkerboard, fusing Stüssy’s city lists with COMME des GARÇONS’ archival “Automne-Hiver ’84–’85” staff coat typography. Rounding out the tops are an ash heather zip hoodie stamped with the upside-down ’84–’85 text, a black pullover hoodie with stacked back logos, a black knit crewneck, and a black eight-ball hem long-sleeve tee.Accompanying the tops is a black co-branded coach jacket alongside three seasonal accessories: a black cap, a satin tote bag carrying the ghosted CDG and SS-Link motif, and a blue argyle knit scarf repeating Stüssy’s eight-ball graphic and CDG lettering.The Stüssy & CDG collection launches worldwide on Friday, December 4 via select Stüssy Chapter stores, CDG locations, and select Dover Street Market stores, as well as Stüssy, CDG, and DSM’s webstores. Click here to view full gallery at Hypebeast"
     }
   ]
 }
