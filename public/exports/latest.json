@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-03",
+    "id": "2026-12-04",
     "mode": "live",
-    "displayDate": "DEC 03, 2026, 09:50 AM EST",
-    "generatedAt": "2026-12-03T14:50:01.115Z",
-    "itemsCollected": 56,
+    "displayDate": "DEC 04, 2026, 03:34 PM EST",
+    "generatedAt": "2026-12-04T20:34:05.780Z",
+    "itemsCollected": 57,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,75 +15,17 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 9
+        "count": 12
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 19
+        "count": 18
       }
     ]
   },
-  "summary": "Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Archival sportswear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 79,
-      "confidence": 44,
-      "youthRelevance": 60,
-      "direction": "up",
-      "thesis": "Quiet performance is appearing across 2 independent public sources.",
-      "whyNow": "3 mentions this week versus 1 in the prior seven-day window.",
-      "evidence": "3 observations · 2 independent sources · +200% seven-day velocity",
-      "citations": [
-        {
-          "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
-          "source": "Highsnobiety",
-          "date": "Nov 28",
-          "url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/"
-        },
-        {
-          "title": "ROA x C.P. Company Announce First Collaboration",
-          "source": "Hypebeast",
-          "date": "Nov 27",
-          "url": "https://hypebeast.com/2026/11/roa-c-p-company-collabo-collection-release-info"
-        }
-      ]
-    },
-    {
-      "id": "decorated-basics",
-      "name": "Decorated basics",
-      "stage": "emerging",
-      "score": 55,
-      "confidence": 60,
-      "youthRelevance": 68,
-      "direction": "flat",
-      "thesis": "Decorated basics is appearing across 3 independent public sources.",
-      "whyNow": "3 mentions this week versus 3 in the prior seven-day window.",
-      "evidence": "3 observations · 3 independent sources · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "This Charming Retro Runner is the Most JW Anderson Sneaker Ever",
-          "source": "Highsnobiety",
-          "date": "Nov 27",
-          "url": "https://www.highsnobiety.com/p/jw-andersons-anchor/"
-        },
-        {
-          "title": "The Sweet Charms of England’s Gingerbread House Festival",
-          "source": "Vogue",
-          "date": "Nov 30",
-          "url": "https://www.vogue.com/article/gingerbread-house-festival-lake-district-england"
-        },
-        {
-          "title": "BAJOWOO x COMME des GARÇONS \"THE M1%RACLE\" Is Held Together by Safety Pins",
-          "source": "Hypebeast",
-          "date": "Nov 30",
-          "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info"
-        }
-      ]
-    },
     {
       "id": "archival-sportswear",
       "name": "Archival sportswear",
@@ -103,23 +45,68 @@
           "url": "https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info"
         }
       ]
+    },
+    {
+      "id": "decorated-basics",
+      "name": "Decorated basics",
+      "stage": "emerging",
+      "score": 40,
+      "confidence": 41,
+      "youthRelevance": 57,
+      "direction": "down",
+      "thesis": "Decorated basics is appearing across 2 independent public sources.",
+      "whyNow": "2 mentions this week versus 3 in the prior seven-day window.",
+      "evidence": "2 observations · 2 independent sources · -33% seven-day velocity",
+      "citations": [
+        {
+          "title": "The Sweet Charms of England’s Gingerbread House Festival",
+          "source": "Vogue",
+          "date": "Nov 30",
+          "url": "https://www.vogue.com/article/gingerbread-house-festival-lake-district-england"
+        },
+        {
+          "title": "BAJOWOO x COMME des GARÇONS \"THE M1%RACLE\" Is Held Together by Safety Pins",
+          "source": "Hypebeast",
+          "date": "Nov 30",
+          "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info"
+        }
+      ]
+    },
+    {
+      "id": "quiet-performance",
+      "name": "Quiet performance",
+      "stage": "emerging",
+      "score": 26,
+      "confidence": 22,
+      "youthRelevance": 46,
+      "direction": "down",
+      "thesis": "Quiet performance is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 3 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · -67% seven-day velocity",
+      "citations": [
+        {
+          "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
+          "source": "Highsnobiety",
+          "date": "Nov 28",
+          "url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/"
+        }
+      ]
     }
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "3 mentions this week versus 3 in the prior seven-day window."
+    "reason": "2 mentions this week versus 3 in the prior seven-day window."
   },
   "prediction": {
-    "title": "Quiet performance moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
+    "title": "Archival sportswear moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test archival sportswear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1203",
-    "name": "Quiet performance",
-    "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
+    "code": "AUTO 1204",
+    "name": "Archival sportswear",
+    "thesis": "A deliberately small, evidence-checking batch built around archival sportswear.",
     "objects": [
-      "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
-      "ROA x C.P. Company Announce First Collaboration"
+      "Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26"
     ]
   }
 }

@@ -4674,460 +4674,51 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-04",
+      "mode": "live",
+      "displayDate": "DEC 04, 2026, 03:34 PM EST",
+      "generatedAt": "2026-12-04T20:34:05.780Z",
+      "itemsCollected": 57,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 29
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 12
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 18
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "archival-sportswear",
+          "score": 43,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 40,
+          "stage": "emerging"
+        },
+        {
+          "id": "quiet-performance",
+          "score": 26,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "f7919d024711a0cb",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Isaac Mizrahi Fall 1994 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/isaac-mizrahi",
-      "publishedAt": "2026-09-04T15:59:41.000Z",
-      "collectedAt": "2026-09-04T16:04:20.047Z",
-      "text": "Isaac Mizrahi Fall 1994 Ready-to-Wear "
-    },
-    {
-      "id": "97662ef5ba4ab1e3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Khoki Tokyo Spring 2027",
-      "url": "https://www.vogue.com/fashion-shows/tokyo-spring-2027/khoki",
-      "publishedAt": "2026-09-04T15:59:41.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Khoki Tokyo Spring 2027 "
-    },
-    {
-      "id": "34f74bd5898487f7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Orimi Tokyo Spring 2027",
-      "url": "https://www.vogue.com/fashion-shows/tokyo-spring-2027/orimi",
-      "publishedAt": "2026-09-04T15:59:41.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Orimi Tokyo Spring 2027 "
-    },
-    {
-      "id": "e9973bfbf38cd65e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Sonia Carrasco Tokyo Spring 2027",
-      "url": "https://www.vogue.com/fashion-shows/tokyo-spring-2027/sonia-carrasco",
-      "publishedAt": "2026-09-04T15:59:41.000Z",
-      "collectedAt": "2026-09-04T16:04:20.049Z",
-      "text": "Sonia Carrasco Tokyo Spring 2027 "
-    },
-    {
-      "id": "be059bec2c8345ec",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "12 Amsterdam Brands We Love",
-      "url": "https://www.highsnobiety.com/p/12-amsterdam-brands-we-love/",
-      "publishedAt": "2026-09-04T14:56:39.000Z",
-      "collectedAt": "2026-09-04T16:04:21.416Z",
-      "text": "12 Amsterdam Brands We Love Highsnobiety curates the best brands to browse, buy, and know in Amsterdam."
-    },
-    {
-      "id": "15e9295e8534bab5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "This Artist Bride’s Hand-Painted Danielle Frankel Dress Shaped the Aesthetic of Her Carmel Valley Wedding",
-      "url": "https://www.vogue.com/slideshow/mackenzie-cantor-and-benjamin-taft-wedding",
-      "publishedAt": "2026-09-05T13:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "This Artist Bride’s Hand-Painted Danielle Frankel Dress Shaped the Aesthetic of Her Carmel Valley Wedding Artist Mackenzie Cantor married entrepreneur Benjamin Taft in a garden wedding at the Carmel Valley Ranch, with the cream and pastel blue hues of the bride’s gown defining the palette of the wedding."
-    },
-    {
-      "id": "63f6ff0ed75191a6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Kim Gordon and Suzanne Lindon on Film, Friendship, and Collaborating With Claire Denis for Miu Miu Women’s Tales",
-      "url": "https://www.vogue.com/article/kim-gordon-suzanne-lindon-miu-miu-womens-tales-claire-denis-interview",
-      "publishedAt": "2026-09-05T12:55:39.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Kim Gordon and Suzanne Lindon on Film, Friendship, and Collaborating With Claire Denis for Miu Miu Women’s Tales The actor and musician are premiering the latest chapter in Miu Miu’s ongoing short film series at Venice Film Festival—and shared the story behind the film with Vogue."
-    },
-    {
-      "id": "295b5a56825b6922",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jennifer Lawrence Debuts Butterfly Bangs Just in Time for Fall",
-      "url": "https://www.vogue.com/article/jennifer-lawrence-debuts-butterfly-bangs-for-fall",
-      "publishedAt": "2026-09-05T12:52:20.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Jennifer Lawrence Debuts Butterfly Bangs Just in Time for Fall Presenting at the LVMH Prize ceremony in Paris yesterday, Jennifer Lawrence proved once again the power of a seasonal hair switch-up."
-    },
-    {
-      "id": "e5ebf84820b4dbb8",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Mariacarla Boscono on Wearing Chanel to Venice Film Festival: “I Feel Like Matthieu’s Princess”",
-      "url": "https://www.vogue.com/article/mariacarla-boscono-chanel-venice-film-festival-2026",
-      "publishedAt": "2026-09-05T10:39:35.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Mariacarla Boscono on Wearing Chanel to Venice Film Festival: “I Feel Like Matthieu’s Princess” Supermodel Mariacarla Boscono marked her fifth time on the lido wearing the newspaper print gown from the Chanel resort 2027 collection."
-    },
-    {
-      "id": "aba372dc9f0b91ea",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "On Hulu’s ‘Furious’ and the Potent Fantasy of Revenge",
-      "url": "https://www.vogue.com/article/furious-and-the-potent-fantasy-of-female-revenge",
-      "publishedAt": "2026-09-05T10:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "On Hulu’s ‘Furious’ and the Potent Fantasy of Revenge “Furious” imagines a world in which the powerful can be made physically afraid of someone they once regarded as disposable. Its popularity may tell us less about women’s appetite for brutality than about our collapsing faith in systems of justice."
-    },
-    {
-      "id": "76edb0ff960f1ca5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Skinny Jeans to Wear in 2026",
-      "url": "https://www.vogue.com/article/best-skinny-jeans",
-      "publishedAt": "2026-09-05T10:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "The Best Skinny Jeans to Wear in 2026 The Y2K-era denim favorite is back in the game, but these aren’t the same skinnies you’ve seen before. Shop the best skinny jeans here."
-    },
-    {
-      "id": "04e454bfb3545c98",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Street Style Rewind: What the Fashion Set Wore to the Shows in 2017",
-      "url": "https://www.vogue.com/article/street-style-rewind-what-the-fashion-set-wore-to-the-shows-in-2017",
-      "publishedAt": "2026-09-05T10:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Street Style Rewind: What the Fashion Set Wore to the Shows in 2017 Ahead of the spring 2027 season, we’re throwing it back a decade to see what was all the rage in the streets."
-    },
-    {
-      "id": "c6e91fe9ea383491",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "‘Heated Rivalry’ Season 2 Is on Its Way. Here’s Everything We Know So Far",
-      "url": "https://www.vogue.com/article/everything-we-know-so-far-heated-rivalry-season-2",
-      "publishedAt": "2026-09-05T09:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "‘Heated Rivalry’ Season 2 Is on Its Way. Here’s Everything We Know So Far Here’s everything we know so far about the second outing of everyone’s favorite gay hockey show—including its expected air date."
-    },
-    {
-      "id": "79ae2cc4004b73d7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Beauty Marks: The Best Beauty Looks of the Week",
-      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-september-5",
-      "publishedAt": "2026-09-05T08:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Beauty Marks: The Best Beauty Looks of the Week From Mary Beth Barone at Venice Film Festival to Doechii at Daisy Chain Fields Festival, these are the best beauty looks of the week."
-    },
-    {
-      "id": "578a0f932887f175",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Can You Unshrink Clothes Without Ruining The Fit?",
-      "url": "https://www.vogue.com/article/how-to-unshrink-your-clothes",
-      "publishedAt": "2026-09-04T21:20:30.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Can You Unshrink Clothes Without Ruining The Fit? We’ve all done it: Accidentally shrunken a favorite sweater or top. These are the tips and tricks to salvage them."
-    },
-    {
-      "id": "62ec8d9c7961c0ba",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Angie Nixon Has Big Senate Dreams—But Her Feet Are Firmly on the Ground (in Hot Pink Skechers)",
-      "url": "https://www.vogue.com/article/angie-nixon-interview-2026",
-      "publishedAt": "2026-09-04T19:02:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Angie Nixon Has Big Senate Dreams—But Her Feet Are Firmly on the Ground (in Hot Pink Skechers) The Democratic candidate for the Florida Senate talks campaign-trail style, scoring an AOC endorsement, rising above racist criticism and more."
-    },
-    {
-      "id": "014d71dc66e34ac5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "45 Throwback Photos of a Young Beyoncé on Her 45th Birthday",
-      "url": "https://www.vogue.com/slideshow/45-throwback-photos-of-a-young-beyonce",
-      "publishedAt": "2026-09-04T19:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "45 Throwback Photos of a Young Beyoncé on Her 45th Birthday As Beyoncé celebrates her 45th birthday, revisit her early days of fame in the ’90s and aughts."
-    },
-    {
-      "id": "bd482ec9f1a56c61",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Aaron Esh and AllSaints Fêted a New Era in East London",
-      "url": "https://www.vogue.com/slideshow/aaron-esh-allsaints-east-london-launch-party",
-      "publishedAt": "2026-09-04T18:40:18.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Aaron Esh and AllSaints Fêted a New Era in East London Last night, Aaron Esh—and generations of libertines old and new—brought the legendary British high street brand back to its roots with a ravey launch party."
-    },
-    {
-      "id": "deb9a6ff6600c96a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "On the Road With Hilary Duff",
-      "url": "https://www.vogue.com/slideshow/on-the-road-with-hilary-duff-lucky-me-tour",
-      "publishedAt": "2026-09-04T18:00:02.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "On the Road With Hilary Duff Before Hilary Duff embarks on the international leg of The Lucky Me Tour—kicking off in Ireland this weekend—she shared some intimate snapshots from her summer on the road."
-    },
-    {
-      "id": "dafe9f81228cd4b5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Inside Finneas and Claudia Sulewski’s Romantic Garden Wedding in Montecito",
-      "url": "https://www.vogue.com/slideshow/finneas-and-claudia-sulewski-wedding",
-      "publishedAt": "2026-09-04T17:34:25.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Inside Finneas and Claudia Sulewski’s Romantic Garden Wedding in Montecito The musician married the beauty founder at a star-studded wedding on a California estate—in a ceremony officiated by the groom’s sister, Billie Eilish."
-    },
-    {
-      "id": "736e5bc4cc346e3a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Vittoria Ceretti Has a Bedazzled New Take on Naked Dressing",
-      "url": "https://www.vogue.com/article/vittoria-ceretti-venice-film-festival-armani-dress",
-      "publishedAt": "2026-09-04T17:14:40.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Vittoria Ceretti Has a Bedazzled New Take on Naked Dressing Stepping out for the “Wild Horse Nine” premiere at the Venice Film Festival, Vittoria Ceretti wore a sheer, delicately embellished Armani gown."
-    },
-    {
-      "id": "7a1c172c5b626c5c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Shine Bright: One New York Museum Exhibit Is Exploring Queer Identity Through Blingy, Beautiful Baubles",
-      "url": "https://www.vogue.com/article/museum-of-arts-design-queer-jewelry-exhibit",
-      "publishedAt": "2026-09-04T16:04:43.000Z",
-      "collectedAt": "2026-09-05T14:54:17.452Z",
-      "text": "Shine Bright: One New York Museum Exhibit Is Exploring Queer Identity Through Blingy, Beautiful Baubles At New York’s Museum of Arts and Design, OUT of the Jewelry Box brings together 78 works spanning seven decades to explore queer identity, desire, loss, and community through the intimate art of adornment."
-    },
-    {
-      "id": "549f10927f254fbb",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "‘Sterling Point’ Star Ella Rubin Has Some Family Beauty Secrets—and a Pair of Scissors",
-      "url": "https://www.vogue.com/article/beauty-secrets-ella-rubin",
-      "publishedAt": "2026-09-04T16:00:00.000Z",
-      "collectedAt": "2026-09-05T14:54:17.453Z",
-      "text": "‘Sterling Point’ Star Ella Rubin Has Some Family Beauty Secrets—and a Pair of Scissors From overcoming cystic acne to cutting her own split ends, Ella Rubin shares her everyday beauty routine with Vogue."
-    },
-    {
-      "id": "e5cfef766bdc4967",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Y-3's Predator Is Field-Meets-Fashion",
-      "url": "https://www.highsnobiety.com/p/adidas-y-3-predator-precision/",
-      "publishedAt": "2026-09-05T11:14:01.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Y-3's Predator Is Field-Meets-Fashion Y-3's Predator Precision football boot is a spikeless take on the Three Stripes' best field sneaker."
-    },
-    {
-      "id": "f4cd3a2cd229c32a",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "ASICS’ Blackberry Flavored Dad Shoe Has Fashion on the Brain",
-      "url": "https://www.highsnobiety.com/p/carnan-x-asics-gel-cumulus-16/",
-      "publishedAt": "2026-09-05T10:03:02.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "ASICS’ Blackberry Flavored Dad Shoe Has Fashion on the Brain ASICS and CARNAN team up for the GEL-CUMULUS 16, bringing the Y2K-inspired runner back in a bold Blackberry/Purple colorway."
-    },
-    {
-      "id": "bb2355307ec62805",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Vans’ Mossy Authentic Sneaker Shines from the Swamp",
-      "url": "https://www.highsnobiety.com/p/vans-authentic-sneaker-green/",
-      "publishedAt": "2026-09-05T08:16:02.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Vans’ Mossy Authentic Sneaker Shines from the Swamp Vans' brought Oscar the Grouch in to design its mossy green Authentic sneaker that's garbage can chic."
-    },
-    {
-      "id": "b31ab199206d4c79",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Leopard AF1 Is King of the Simple Shoe Jungle",
-      "url": "https://www.highsnobiety.com/p/nike-air-force-1-black-leopard/",
-      "publishedAt": "2026-09-05T05:05:01.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Nike’s Leopard AF1 Is King of the Simple Shoe Jungle Nike's loud leopard Air Force 1 sneaker is changing the narrative around black Air Force 1 sneakers."
-    },
-    {
-      "id": "60b322d857b31096",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Clarks Gave an Old-School Shoe a Lowkey Crazy Upgrade",
-      "url": "https://www.highsnobiety.com/p/beams-clarks-vibram/",
-      "publishedAt": "2026-09-04T21:21:35.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Clarks Gave an Old-School Shoe a Lowkey Crazy Upgrade Clarks Desert Trek is a classic but tricked out with GORE-TEX lining & Vibram soles, the classic walking shoe looks downright beastly. And beautiful."
-    },
-    {
-      "id": "aa7c48b676d23a9a",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Noah’s Notes: Libraries Deserve Better Merch",
-      "url": "https://www.highsnobiety.com/p/noahs-notes-nypl-merch-common-projects/",
-      "publishedAt": "2026-09-04T20:11:44.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Noah’s Notes: Libraries Deserve Better Merch Plus: Common Projects is back, a word on asymmetry, and the omnipresence of the cargo pant."
-    },
-    {
-      "id": "99ee4d41e4e350bd",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Jane Wade Built Her Corpcore Empire on Clothes Worth Working For",
-      "url": "https://www.highsnobiety.com/p/jane-wade-what-it-cost-me/",
-      "publishedAt": "2026-09-04T20:05:55.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "Jane Wade Built Her Corpcore Empire on Clothes Worth Working For Fashion loves to romanticize the creative. Moodboards get all the glory, but Jane Wade knows there’s a personal finance spreadsheet somewhere in the plot, too. For \"What It Cost Me,\" presented by Ally, we get a closer look at her creative practice."
-    },
-    {
-      "id": "eef71d2854d316a7",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "State of the Art: Why Is Fashion Still Obsessed With Snoopy?",
-      "url": "https://www.highsnobiety.com/p/snoopy-fashion-history/",
-      "publishedAt": "2026-09-04T18:52:33.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "State of the Art: Why Is Fashion Still Obsessed With Snoopy? The new \"Snoopy in Style NYC\" exhibition charts the Peanuts pooch's countless fashion collabs, from Chanel and Bode to Willy Chavarria and Gucci."
-    },
-    {
-      "id": "0c7044803afce5b8",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "One Good Dad Shoe I Have Every Intention of Ruining",
-      "url": "https://www.highsnobiety.com/p/one-good-dad-shoe-ready-to-get-ruined-new-balance/",
-      "publishedAt": "2026-09-04T16:07:01.000Z",
-      "collectedAt": "2026-09-05T14:54:18.804Z",
-      "text": "One Good Dad Shoe I Have Every Intention of Ruining One Good is Highsnobiety's series on the tried, tested, and trusted products we can’t stop fawning over. This one features a sneaker that gets better with wear."
-    },
-    {
-      "id": "e363f957ea07f55c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Deana Lawson Links With Gagosian for Inaugural New York Solo Exhibition",
-      "url": "https://hypebeast.com/2026/9/deana-lawson-solo-exhibition-gagosian-new-york-city-info",
-      "publishedAt": "2026-09-05T10:00:40.000Z",
-      "collectedAt": "2026-09-05T14:54:20.278Z",
-      "text": "Deana Lawson Links With Gagosian for Inaugural New York Solo Exhibition Summary Gagosian hosts Deana Lawson’s debut gallery solo show in New York from September 10 to October 24, 2026.The exhibition debuts Edge Control , a series recontextualizing beauty store surveillance stills.Works include luminous mirror-framed photographs, glass holograms, and large-scale portraits. Gagosian will present its inaugural solo exhibition of works by acclaimed artist Deana Lawson, opening on September 10, 2026, at 541 West 24th Street in New York and running through October 24.The presentation features a dynamic selection of mirror-framed photographs, holograms, and recent large-scale portraits that collectively explore issues of personhood, surveillance, and control within late capitalist society. A central highlight is the debut of selections from Edge Control, a photographic series initiated in 2023 in which Lawson recontextualizes surveillance stills captured at U.S. beauty supply stores. Borrowing its title from both a gel used to lay down hairlines and the literal systems of image-based policing, the series reimagines surveillance imagery - marked by deep-horizon blues and greens - while intervening to protect the identities of those pictured.Expanding on Edge Control, the exhibition also introduces new glass-encased holograms inspired in part by Philip K. Dick’s 1977 dystopian novel A Scanner Darkly and its conceptual \"scramble suits\" that obscure a wearer's identity. These futuristic works are presented alongside Lawson’s signature, highly detailed domestic portraits. Drawing structural inspiration from 17th-century Dutch paintings and family photo albums, her large-scale figures gaze directly at the camera, asserting a vivid palette of deep greens, mauves, yellows, and browns. Grounded in intimate collaborations between the artist and her subjects, the exhibition highlights the transformative potential of beauty culture and human agency against a backdrop of contemporary paranoia and widespread surveillance.Gagosian NYC541 West 24th StreetNew York, NY 10011, USA Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "0dfdbc812e60c3d5",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Nike Wraps the Air Force 1 in GORE-TEX and Vibram for a Winterized \"Baroque Brown\" Build",
-      "url": "https://hypebeast.com/2026/9/nike-air-force-1-low-gore-tex-baroque-brown-hv5953-200-official-images",
-      "publishedAt": "2026-09-05T08:00:11.000Z",
-      "collectedAt": "2026-09-05T14:54:20.278Z",
-      "text": "Nike Wraps the Air Force 1 in GORE-TEX and Vibram for a Winterized \"Baroque Brown\" Build Name: Nike Air Force 1 Low GORE-TEX “Baroque Brown”Colorway: Baroque Brown/Speed Yellow-University Red-Shadow BrownSKU: HV5953-200MSRP: $150 USDRelease Date: TBC 2026The Nike Air Force 1 Low GORE-TEX \"Baroque Brown\" takes one of Nike's most familiar silhouettes and reworks it for colder, wetter days. Set for a 2026 release, the shoe layers weatherproofing and a grippier outsole onto the standard AF1, turning an all-year staple into a purpose-built winter option.The upper is where the seasonal intent shows first. Most of it is finished in Baroque Brown leather, with black Swooshes, heel tabs, lining, and midsole cutting through the tone. GORE-TEX is built into the leather for weather protection, and the product images show the material beading water rather than soaking it in. Brown rope laces and a thicker tongue reinforce the winter-ready feel, while small yellow GORE-TEX tags near the collar provide one of the only bright accents on an otherwise muted build.A metal lace dubrae carries another GORE-TEX callout, and Nike Air branding is embossed into the black heel tabs, keeping the back of the shoe clean without introducing extra color. It is a restrained execution that leans on texture and hardware rather than loud graphics to signal the technical upgrade.Underfoot is the clearest departure from a standard Air Force 1. Nike drops the usual outsole in favor of a Vibram unit with a more aggressive traction pattern, aimed at the same slick, cold conditions the upper is built for. Black rubber wraps the outer edges while University Red fills most of the center, and yellow Vibram branding at the midfoot and lateral heel ties back to the GORE-TEX tag up top.Taken together, the changes reframe the AF1 as more than a seasonal colorway. By pairing a waterproof membrane with a purpose-built Vibram sole, Nike positions the \"Baroque Brown\" pair as a genuine all-weather version of a shoe that usually trades on year-round wearability, giving the silhouette a functional reason to exist in the depths of winter. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "820f640e1a20f601",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Pas Normal Studios' Fall/Winter 2026 Cycling Collections Split the Cold Into Three Riding Mindsets",
-      "url": "https://hypebeast.com/2026/9/pas-normal-studios-fall-winter-fw-2026-cycling-collections-release-info",
-      "publishedAt": "2026-09-05T06:00:03.000Z",
-      "collectedAt": "2026-09-05T14:54:20.278Z",
-      "text": "Pas Normal Studios' Fall/Winter 2026 Cycling Collections Split the Cold Into Three Riding Mindsets Summary Pas Normal Studios frames its Fall/Winter 2026 season around the idea that riders share the same conditions but train for personal reasonsThree collections cover racing, gravel exploration and relaxed everyday performance, each built on its own technical constructionA seasonal color palette pulls from the textile traditions of mountain communities where craft blends artistry with function Pas Normal Studios has unveiled its Fall/Winter 2026 cycling collections, uniting Mechanism, Escapism and Essential under a single seasonal narrative titled \"Same Season. Different Reasons.\" The Copenhagen brand treats winter riding as one shared commitment approached through different motivations, then engineers a distinct garment system for each: dedicated racing, gravel adventure and understated daily riding.Mechanism is the race-fit line, and for FW26 it grows into a fuller cold-weather system. The centerpiece Mechanism Thermal Jacket is built from a three-layer fabric with a Windtex Pro membrane, pairing a highly breathable 20,000 g/m²/24h construction with 10,000 mm of water resistance. A DWR treatment and ultrasonically welded, taped seams seal out the elements, while a grid-fleece backer handles wicking and insulation without loosening the close race cut. It runs alongside the Thermal Long Sleeve Jersey 2.0, which uses Polartec Power Shield Pro Knit and Power Grid fabrics, and the new Thermal Long Bibs, giving the collection a range that stretches from mild fall days to deep-winter training in rain or snow.Escapism turns toward gravel and terrain beyond the familiar, and its FW26 expansion leads with a rethink of protective outerwear. The new Escapism Hooded Lightweight Jacket uses a three-layer waterproof, lightweight ripstop, with high-stretch, breathable ripstop panels placed to preserve range of motion. Critically taped seams add protection at the points that matter while keeping weight and pack size down, and the hood is cut to sit under a helmet, with elasticated adjustment and ear inserts for fit. Completing the setup are the new Escapism Long Cargo Bibs, made from a textured, rugged fabric meant to survive rough ground.Essential rounds out the season with a looser read on performance, matching technical function to understated styling for everyday rides. Designed to work across transitional weather in both hemispheres, it introduces new colorways acro"
-    },
-    {
-      "id": "50dcd31095bb3016",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "nonnative Reinterprets Paraboot’s Archival Briac Silhouette in Premium Suede",
-      "url": "https://hypebeast.com/2026/9/nonnative-paraboot-moccasin-briac-cow-leather-shoes-collaboration-release-info",
-      "publishedAt": "2026-09-05T04:00:01.000Z",
-      "collectedAt": "2026-09-05T14:54:20.278Z",
-      "text": "nonnative Reinterprets Paraboot’s Archival Briac Silhouette in Premium Suede Name: nonnative x Paraboot Moccasin “Briac Cow Leather”Colorway: Charcoal GraySKU: TBCMSRP: ¥82,500 JPY (approx. $528 USD)Release Date: September 5Where to Buy: nonnativeContinuing their partnership, nonnative and Paraboot have reunited to deliver a refined take on the classic deck-style moccasin. For this latest collaboration, the duo selected the Paraboot Briac — a popular 1990s silhouette that recently saw a highly anticipated revival.Crafted with premium suede uppers, the moccasins are dressed in \"Charcoal Gray.\" Maintaining the traditional McKay construction that gives the shoe its signature flexible comfort, the design is heavily anchored by the voluminous black JANNU SOLE, which provides robust traction and support for active movement. External branding is intentionally omitted, with the only collaborative mark being a discreet \"Paraboot for nonnative\" logo embossed on the footbed. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "18d5e2149506e3af",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "L’Épée 1839 Transforms a Soccer Ball Into an 8-Day Kinetic Clock Sculpture",
-      "url": "https://hypebeast.com/2026/9/lepee-1839-novelty-the-football-clock-info",
-      "publishedAt": "2026-09-05T02:00:59.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "L’Épée 1839 Transforms a Soccer Ball Into an 8-Day Kinetic Clock Sculpture Summary L’Épée 1839 unveils “The Football” kinetic table clock at Geneva Watch Days 2026.Features a 1:1 scale truncated icosahedron design constructed from 882 individual hand-finished components.Houses an 8-day in-house mechanical movement across four finishes limited to 99 pieces each. Unveiled at Geneva Watch Days 2026, “The Football” by L’Épée 1839 marks the Swiss Manufacture's latest kinetic sculpture. Joining the LVMH group, the brand expands its sports-inspired lineup into the world of soccer. The timepiece draws inspiration from the geometry of the truncated icosahedron - specifically the 1962 Telstar satellite and the 1970 Telstar match ball produced by adidas - featuring an architectural layout made of 12 pentagons and 20 hexagons built to a 1:1 scale of an official soccer ball.Comprising 882 individual components, the kinetic sculpture is divided into two interlocking modules that house an 8-day in-house mechanical movement. The openworked skeletal framework reveals its internal gear train and escapement at the base, creating a dynamic visual contrast between traditional haute horlogerie and athletic industrial design. Time is read through rotating discs visible through the geometric cutouts, while the movement is wound via a custom key positioned at the top of the sculpture.L’Épée 1839 offers \"The Football\" in four distinct surface finishes: full gold-plated, full palladium-plated and two two-tone variants featuring either black or gold numerals. Each finish is strictly limited to 99 pieces, capping total production across the collection at 396 units. Designed for high-end table clock collectors, every individual component undergoes hand-finishing with alternating polished and satin-brushed textures. For more information, head over to L’Épée 1839's official website. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "b368b19a1bb3023d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "How This 88-Year-Old Whisky Inspired Daniel Arsham’s New Artworks",
-      "url": "https://hypebeast.com/2026/9/daniel-arsham-balvenie-kelsey-mckechnie-frieze-seoul-collaboration-interview",
-      "publishedAt": "2026-09-04T23:53:32.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "How This 88-Year-Old Whisky Inspired Daniel Arsham’s New Artworks Daniel Arsham’s latest zen garden performance could be the makings of your great-grandchildren’s favorite whisky. Four dancers move through a circular bed of barley at S50 in Seongsu, Seoul, sweeping, raking, and gliding through the sea of grains in meditative gestures. While this barley likely won’t hit the mill, the “Dawn Of Our Spirit” experience was inspired by traditional whisky-making, culminating in its last act: the reveal of The Balvenie’s 88-year-old Single Scotch Malt.Distilled in 1931 and bottled in 2019 by Malt Master Kelsey McKechnie, The Balvenie’s oldest (and rarest) edition leads its new 1931 Collection. When it came time to debut the bottle during Frieze Seoul, the label tapped Arsham for a sculptural casing and companion performance that embodies its generations-long devotion to craft, technique, and tradition, while also feeling artistically at home.The story behind the bottle begins with Arsham’s first trip to the distillery in Speyside, Scotland, said to be the heart of whisky country. “One of the things that struck me was the handmade quality of everything. It's technical, but very craft in a way, so I pulled out a lot of materials I saw.” Arsham said, sitting across from Hypebeast at The Distiller’s Library inside the Shilla Hotel. “We went through a lot of different processes around the [bottle’s] design,” with several “experimental” mockups behind him. “In the end, the preciousness of that liquid really needs to be considered.”The liquid itself lay in a hand-blown crystal decanter detailed with 18-karat gold gilding, a stopper made from a decommissioned copper still, and a neck taking after the “Balvenie Ball,” the unique still shape which gives the whisky its famed honeyed flavor. Arsham also created the architecture housing the form. Its face features eight fluid layers of hand-patinated copper, evoking textures and hues found throughout the still safe, while 88 thinly layered sections of oak on the back refer to the European oak sherry butt where it was first poured. “It’s the whisky when it’s moving through time,” he explained. “When you look at the sculpture, it's moving through the copper, into the wood, and then into your glass.”Beyond closing the cask of the 88-year-old, 1931 was a defining year for the label, which then opened its Home Malt Floor, still in operation. In today’s whisky game, the labor-intensive floor malting is seen as old-school. But for Th"
-    },
-    {
-      "id": "1e39744f3c1da6a7",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Ib Kamara Exits Off-White & The Met Cancels John Galliano Exhibition in This Week's Top Fashion News",
-      "url": "https://hypebeast.com/2026/9/ib-kamara-exits-off-white-the-met-cancels-john-galliano-exhibition-in-this-weeks-top-fashion-news",
-      "publishedAt": "2026-09-04T20:30:16.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "Ib Kamara Exits Off-White & The Met Cancels John Galliano Exhibition in This Week's Top Fashion News SummaryIb Kamara mutually steps down from his creative director role at Off-White™, while The Met officially cancels its controversial Spring 2026 John Galliano exhibition.Stone Island taps cultural fixtures like fakemink for its latest campaign, and a Beijing-based designer transforms the Air Jordan 1 for women.YOSHIDA & Co. brings a five-day PORTER limited store to New York, and Sandy Liang reflects on a decade of design in her new monograph.Ib Kamara Exits Off-White™Ib Kamara and Off-White™ mutually parted ways, concluding the designer's tenure as creative director. Kamara, a close collaborator of the late Virgil Abloh, formally took the helm in Spring 2022. The CEO of Bluestar Alliance, Joey Gabbay, thanked Kamara in an official statement: \"We are deeply grateful for Ib’s vision, creativity, and the remarkable energy he brought to Off-White throughout his tenure. Ib’s contributions have been instrumental in shaping and evolving the brand, and we sincerely thank him for his dedication and lasting impact.” During his run, Kamara spearheaded notable milestones, including Off-White™’s first New York fashion show in Brooklyn and the launch of the more accessible L/AB c/o Off-White line. The house has not yet named a successor.The Met Cancels John Galliano ExhibitionThe Metropolitan Museum of Art officially cancels its planned Spring 2026 Costume Institute exhibition, “John Galliano: Horizons,” following widespread backlash regarding the designer’s 2011 racist remarks. In a joint statement, Galliano, Anna Wintour, and curator Andrew Bolton confirmed the mutual decision not to proceed. Galliano expressed regret and took accountability for his past words, while Wintour offered her full support for the cancellation. John Galliano wrote an extended remark, saying, “After much reflection and discussion with The Met and all those involved, I have decided, with great sadness, that it is best for the exhibition not to take place at this time,” he said. “I remain fully accountable for the pain caused by my words in the past, particularly the hurt I caused to the Jewish and Asian communities, and I remain deeply sorry for it.”Fakemink and Skepta's First Collaboration Is in the New Stone Island CampaignStone Island’s ongoing “Community as a Form of Research” campaign returns with a new roster of cultural tastemakers. The latest visual series stars fakemink, Skepta, Step"
-    },
-    {
-      "id": "4523a15166667a0b",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "norda and Black Diamond Enter a New Era of Alpine Performance",
-      "url": "https://hypebeast.com/2026/9/norda-and-black-diamond-enter-a-new-era-of-alpine-performance",
-      "publishedAt": "2026-09-04T18:59:52.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "norda and Black Diamond Enter a New Era of Alpine Performance In an era defined by collaboration, the partnerships that truly resonate feel inevitable. norda and Black Diamond are exactly that: two brands united by a shared obsession with performance, coming together through the all-new norda 000 silhouette to redefine what alpine exploration can look like.norda, the performance footwear brand built on advanced material innovation, and Black Diamond Equipment, a global leader in mountain sports equipment and apparel, have entered a long-term partnership, bringing together their respective expertise in footwear and mountain equipment. Anchored in an all-new set of trail-ready products, the collection draws on both brands' experience to create the highest-quality gear possible, combining advanced technology with decades of mountain expertise.Hypebeast wanted to learn more about the collaboration, speaking with Adam John, norda’s Creative Director, and Dan Rowe, Special Projects and Design Lead at Black Diamond, about how the partnership began and how it ultimately came to life.What sparked the initial ideas for this collaboration — where did this idea come from?Dan Rowe: The origins of this partnership began at the athlete level, with admiration for Joe Grant in the way he chooses to interact with trails. While he has a decorated past in traditional racing, his movement through the mountains has evolved into something more than numbers and data. Following his journey offers a rare lens into the spirit that drives us outside in the first place, and Black Diamond is a rare brand that caters to the spirited yet serious.How did both Norda and Black Diamond’s DNA show up in the design?Adam John: We built this partnership from the ground up—quite literally. Rather than take an existing shoe model and co-brand it, we created a brand-new shoe that dictated the type of movement we wanted the partnership to convey. The result is the norda x Black Diamond 000, a shoe for long days that can handle highly variable and uneven terrain. Black Diamond's equipment followed suit: complementary upgrades to existing and new products that support these kinds of journeys. What are some of the shared philosophies and crossovers between the brands?DR: There was an immediate mutual respect between the two design teams and the way each approaches product, but finding the spirit of the collaboration took time and flowed organically. Both brands share a deep connection to the mountains "
-    },
-    {
-      "id": "bad98b49cc40e4bc",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "A First Look at the Melitta Baumeister x Nike Rift Rocker",
-      "url": "https://hypebeast.com/2026/9/melitta-baumeister-nike-rift-rocker-release-info",
-      "publishedAt": "2026-09-04T16:12:16.000Z",
-      "collectedAt": "2026-09-05T14:54:20.279Z",
-      "text": "A First Look at the Melitta Baumeister x Nike Rift Rocker SummaryMelitta Baumeister officially unveiled her latest Nike collaboration at Seoul Art WeekThe heavily modified tabi-toe sneaker features a crackled upper and extra-chunky rocker solesA special viewing experience will be open to the public on September 5 and 6 in Jongno-guMelitta Baumeister has officially unveiled her latest footwear collaboration with Nike, debuting the Nike Rift Rocker, at Seoul Art Week. Following up on her distinct spins on the Nike Vomero Premium and Nike Pegasus Premium, the NYC designer is now bringing her signature surreal, amorphous aesthetic to the beloved tabi-toe sneaker.Designed to turn heads, the NikeRift Rocker demands immediate attention with its heavily modified, extra-chunky rocker soles, complete with a debossed Nike Swoosh. On the uppers, the silhouette sports a crackled finish that introduces a raw, tactile texture to the split-toe classic. True to Baumeister’s whimsical and avant-garde approach to garment design, the sneaker design is rounded off with a playful pair of eyes staring out directly from the back heels. Further, Melitta Baumeister branding is also emblazoned on the Velcro strap, while both the heel strap and midsole boast cursive Nike wordmarks.The physical debut is anchored by a special NIKELAB SEOUL installation taking place on September 5 and 6, giving attendees a first-hand look at the designer's latest conceptual footwear drop. As of the time of writing, an official release date for the Melitta Baumeister x Nike Rift Rocker hasn’t been announced, so stay tuned to Hypebeast for further updates. Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "3a5a5cacd8c8ebfc",
       "sourceId": "vogue",
@@ -5226,39 +4817,6 @@
       "publishedAt": "2026-09-05T23:29:45.000Z",
       "collectedAt": "2026-09-06T15:14:26.225Z",
       "text": "Consciously Coupled: Owen Thiele and Jared Ellner on Working Side by Side and Being Gemini-for-Scorpio The “Adults” star and his stylist partner—who’s dressed everyone from Sabrina Carpenter to Olivia Rodrigo to Thiele himself—have been dating since college."
-    },
-    {
-      "id": "9a90d7721046557d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "At Venice Film Festival, Amal Clooney and Emma Corrin Joined a Star-Studded Toast to the Cartier Cinema Club",
-      "url": "https://www.vogue.com/slideshow/cartier-cinema-club-venice-film-festival-2026-party",
-      "publishedAt": "2026-09-05T17:24:54.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "At Venice Film Festival, Amal Clooney and Emma Corrin Joined a Star-Studded Toast to the Cartier Cinema Club The stars—including Chloé Zhao, Kate Mara, and Orlando Bloom—stepped out to celebrate Cartier’s fifth year as the main sponsor of the Venice Film Festival at the Gritti Palace last night."
-    },
-    {
-      "id": "55ab156286f125a0",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Amal Clooney Isn’t Letting Go of Boho Just Yet",
-      "url": "https://www.vogue.com/article/amal-clooney-isnt-letting-go-of-boho-just-yet",
-      "publishedAt": "2026-09-05T16:48:59.000Z",
-      "collectedAt": "2026-09-06T15:14:26.226Z",
-      "text": "Amal Clooney Isn’t Letting Go of Boho Just Yet The Clooneys departed Venice Film Festival—but not without turning one last look. Of course, Amal Clooney opted for a summer staple."
-    },
-    {
-      "id": "ef6b4b32d3dce503",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "A Day at the Minnesota State Fair With Dôen’s Jenny Olson",
-      "url": "https://www.vogue.com/slideshow/a-day-at-the-minnesota-state-fair-with-doens-jenny-olson",
-      "publishedAt": "2026-09-05T14:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.226Z",
-      "text": "A Day at the Minnesota State Fair With Dôen’s Jenny Olson Jenny Olson walks us through a typical day behind the Sweet Martha’s Cookie Jar booth at the Minnesota State Fair."
     },
     {
       "id": "36cebb129bc8da38",
@@ -5424,28 +4982,6 @@
       "publishedAt": "2026-09-06T01:21:52.000Z",
       "collectedAt": "2026-09-06T15:14:28.995Z",
       "text": "Why Lewis Hamilton's Ferrari F40 Arrival Is an Automotive Milestone and Every Collector's Dream Summary Lewis Hamilton arrived at the Italian Grand Prix driving an ultra-rare European-market Ferrari F40 with just 69 kilometers on the odometerFerrari Classiche mechanics discovered engine number 44 stamped inside the vehicle during a complete factory restoration in MaranelloThe arrival marks a milestone moment for automotive culture as Hamilton paired the iconic supercar with custom old-school tailoring Lewis Hamilton created a landmark moment for automotive culture at the 2026 Italian Grand Prix, pulling into Monza behind the wheel of every car collector's ultimate dream: an ultra-rare Ferrari F40. Having previously sold off the majority of his private vehicle collection, the seven-time Formula 1 world champion acquired the pristine European-market supercar after finding an example that sat untouched for over three decades with its passenger door never opened.Preserving its original thin factory red paint—where the underlying carbon fiber and Kevlar weave remains visible—Hamilton sent the vehicle to Ferrari’s Maranello Classiche department for a mechanical restoration. During the teardown, factory mechanics uncovered a fateful detail: the engine block was stamped with number 44, matching Hamilton’s signature Formula 1 racing number.Delivering a scene reminiscent of classic Italian cinema, Hamilton stepped out of the non-air-conditioned supercar wearing a custom black suit, tie, beret, leather briefcase, and long camel coat despite 90-degree temperatures at the circuit. The orchestrated entrance represents an unprecedented crossover between Formula 1 heritage, high-end car collecting, and personal style.Hamilton's F40 arrival at Scuderia Ferrari's home race sets a new benchmark for car culture, celebrating both Enzo Ferrari’s final approved road car and a legendary moment in motorsport history. Take a look at the reveal that Hamilton posted on Instagram in a recreation of the iconic Akira poster with his newly restored Ferrari F40. View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "28335abe71ac166f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Nike To Leave the S&P 100 on September 21",
-      "url": "https://hypebeast.com/2026/9/nike-sp-100-removal-september-2026",
-      "publishedAt": "2026-09-05T19:30:40.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Nike To Leave the S&P 100 on September 21 Nike is set to leave the S&P 100 before U.S. trading opens on September 21, 2026, according to S&P Dow Jones Indices. The change was announced on September 4 as part of the index provider’s quarterly rebalance.The sportswear company joins Honeywell Aerospace, Simon Property Group and Colgate-Palmolive on the list of S&P 100 departures. Dell Technologies, Palo Alto Networks, Arista Networks and Sandisk will enter the index.What Does Nike’s S&P 100 Removal Mean?The S&P 100 tracks 100 major U.S. companies across several industries and is a subset of the broader S&P 500. S&P says the rebalance is intended to keep its indices representative of their respective market-capitalization ranges, which refer to companies’ stock-market values.The announcement does not name Nike among the S&P 500 deletions. This is a change to index membership, not an announcement that Nike’s shares will stop trading. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "cd53229c2e007f54",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: KHOKI",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-khoki-2",
-      "publishedAt": "2026-09-05T16:28:14.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "New Arrivals From HBX: KHOKI Brand Information: KHOKI is a Tokyo-based design team formed by several young designers whose identities remain undisclosed. The team celebrates craftsmanship through the visible hand of its makers, blending traditional techniques with innovative patterns to create modern, casual wear infused with multicultural references, nostalgia, and subtle playfulness.Price Range: $185.00 USD - $1,995.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
     },
     {
       "id": "7be7faeb2040c2c9",
@@ -50491,6 +50027,633 @@
       "publishedAt": "2026-12-03T06:36:59.000Z",
       "collectedAt": "2026-12-03T14:49:59.840Z",
       "text": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule Summary Stüssy and COMME des GARÇONS’ CDG reunite for their first collaborative drop in five years.The 12-piece lineup spans graphic tees, hoodies, a coach jacket, knitwear, and winter accessories.Global launch takes place Friday, December 4 via Stüssy, CDG, and Dover Street Market. Stüssy and COMME des GARÇONS’ diffusion line CDG have officially unveiled their Fall/Winter 2026 collection, marking the duo’s first collaboration since 2021. Uniting both labels’ archival iconography, the 12-piece capsule sees each brand put its own stamp on select silhouettes.Headlining the graphic tees is a white Surfman T-shirt pairing a co-branded CDG and interlocking SS-Link chest emblem with oversized back branding. Joining it is a trio of World Tour tees in solid white, light-blue pinstripe, and black-and-white checkerboard, fusing Stüssy’s city lists with COMME des GARÇONS’ archival “Automne-Hiver ’84–’85” staff coat typography. Rounding out the tops are an ash heather zip hoodie stamped with the upside-down ’84–’85 text, a black pullover hoodie with stacked back logos, a black knit crewneck, and a black eight-ball hem long-sleeve tee.Accompanying the tops is a black co-branded coach jacket alongside three seasonal accessories: a black cap, a satin tote bag carrying the ghosted CDG and SS-Link motif, and a blue argyle knit scarf repeating Stüssy’s eight-ball graphic and CDG lettering.The Stüssy & CDG collection launches worldwide on Friday, December 4 via select Stüssy Chapter stores, CDG locations, and select Dover Street Market stores, as well as Stüssy, CDG, and DSM’s webstores. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "c209cd54e526d730",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "25 Best Facial Tools 2026: Firming Skin Care Tool Picks",
+      "url": "https://www.vogue.com/article/best-beauty-tools",
+      "publishedAt": "2026-12-04T19:58:40.000Z",
+      "collectedAt": "2026-12-04T20:34:01.738Z",
+      "text": "25 Best Facial Tools 2026: Firming Skin Care Tool Picks From Solawave, NuFace, Currentbody, and more, these are the best facial tools Vogue editors have tested and love for rejuvenating and firming the face."
+    },
+    {
+      "id": "d7545066a14c4ff8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Jamie Haller Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jamiehaller",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.739Z",
+      "text": "Jamie Haller Pre-Fall 2027 "
+    },
+    {
+      "id": "30523b1a17d93e2c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Co Resort 2027",
+      "url": "https://www.vogue.com/fashion-shows/resort-2027/co",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "Co Resort 2027 "
+    },
+    {
+      "id": "01e43f87ed224086",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Sea Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sea",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "Sea Pre-Fall 2027 "
+    },
+    {
+      "id": "627a1b48385a856f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How Jonathan Anderson’s Dior Paid Tribute to an Oft-Forgotten, Pioneering Irish Couturier",
+      "url": "https://www.vogue.com/article/jonathan-anderson-dior-dublin-show-sybil-connolly",
+      "publishedAt": "2026-12-04T19:20:46.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "How Jonathan Anderson’s Dior Paid Tribute to an Oft-Forgotten, Pioneering Irish Couturier In revisiting the work of Sybil Connolly, Jonathan Anderson is drawing international attention to Ireland’s indigenous textile traditions—and the urgent need to sustain the communities that keep them alive."
+    },
+    {
+      "id": "8a1fcb72092afd64",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Yigal Azrouël Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/yigal-azrouel",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "Yigal Azrouël Pre-Fall 2027 "
+    },
+    {
+      "id": "d96da0e189c81edd",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Dos and Don’ts the At-Home Lash Lift",
+      "url": "https://www.vogue.com/article/best-lash-lamination-kits",
+      "publishedAt": "2026-12-04T18:29:32.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "The Dos and Don’ts the At-Home Lash Lift Experts weigh in on everything you need to know about the best lash-lift kits for long-lasting lift and curl—plus, how to do the treatment safely."
+    },
+    {
+      "id": "c481d90f8ab017c8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 2027 Critics Choice Awards Nominees Are Out! See Them All Here",
+      "url": "https://www.vogue.com/article/2027-critics-choice-awards-nomination-list-2026-12-4",
+      "publishedAt": "2026-12-04T18:20:29.000Z",
+      "collectedAt": "2026-12-04T20:34:01.740Z",
+      "text": "The 2027 Critics Choice Awards Nominees Are Out! See Them All Here The 2027 Critics Choice Awards, which take place on January 7 and will be hosted by Janelle James, were officially announced on Monday, December 4."
+    },
+    {
+      "id": "c63d8444ae1de17e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Viva La Lisa! Inside Lisa’s Custom Everything Styling for her 6 Day Vegas Residency",
+      "url": "https://www.vogue.com/article/styling-the-tour-lisa",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Viva La Lisa! Inside Lisa’s Custom Everything Styling for her 6 Day Vegas Residency Lisa gives us an inside look at her styling for her Las Vegas residency."
+    },
+    {
+      "id": "ce063ab62427a303",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Christian Dior Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Christian Dior Pre-Fall 2027 "
+    },
+    {
+      "id": "aaeb7e6f48a4e60d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Ulla Johnson Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Ulla Johnson Pre-Fall 2027 "
+    },
+    {
+      "id": "082695bd728fc573",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Partow Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Partow Pre-Fall 2027 "
+    },
+    {
+      "id": "c278fc7d3c00b2a8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A.L.C. Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
+      "publishedAt": "2026-12-04T20:29:36.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "A.L.C. Pre-Fall 2027 "
+    },
+    {
+      "id": "11bf09b79a2324e1",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign",
+      "url": "https://www.vogue.com/article/new-moon-in-sagittarius-december-2026-horoscope-astrology-every-star-sign",
+      "publishedAt": "2026-12-04T14:37:49.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign The last New Moon of fall—a Sagittarius micromoon arriving on December 8—calls for bold vision and a fresh perspective. Read your horoscope here."
+    },
+    {
+      "id": "c5ecb9e97e69add3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Challenge Accepted! 12 Vogue Editors Curate Winter’s Top Trends Under $300",
+      "url": "https://www.vogue.com/article/under-300-affordable-fashion-trend-challenge",
+      "publishedAt": "2026-12-04T13:21:09.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Challenge Accepted! 12 Vogue Editors Curate Winter’s Top Trends Under $300 From sumptuous shearling to nostalgic knits and tuxedo dressing, shop the season’s most-wanted pieces under $300."
+    },
+    {
+      "id": "97e9ded39870327e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "With ‘Power of Love,’ Alvin Ailey Brings Luther Vandross’s Music to Vivid, Moving Life",
+      "url": "https://www.vogue.com/article/power-of-love-alvin-ailey",
+      "publishedAt": "2026-12-04T12:55:14.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "With ‘Power of Love,’ Alvin Ailey Brings Luther Vandross’s Music to Vivid, Moving Life With the new ballet “Power of Love”—a tribute to Luther Vandross produced by Alvin Ailey American Dance Theater—choreographer Jamar Roberts and designer Andre Landeros Michel have been tasked with giving the late R&B singer’s cherished discography a new visual vocabulary."
+    },
+    {
+      "id": "3547a95ed81c5f6c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "20+ Affordable Handbags to Shop Styles Under $500",
+      "url": "https://www.vogue.com/article/best-affordable-handbags",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "20+ Affordable Handbags to Shop Styles Under $500 Finding affordable handbags doesn’t have to be hard. Shop Vogue’s list of on-trend chocolate brown bags, suede totes, and more under-$500 staples."
+    },
+    {
+      "id": "c5b526bfb690a736",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How to Style Spring’s Hottest Sneaker Trends",
+      "url": "https://www.vogue.com/article/how-to-style-spring-sneaker-trends",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "How to Style Spring’s Hottest Sneaker Trends From sleek plimsolls to worn-in retro runners, here’s how to style spring’s trending sneaker pairs for right now."
+    },
+    {
+      "id": "41671fd41a5141de",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "As Dior Descends on Dublin, Meet Trinity College’s Most Stylish Students",
+      "url": "https://www.vogue.com/slideshow/trinity-college-dublin-stylish-students-dior",
+      "publishedAt": "2026-12-04T10:46:56.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "As Dior Descends on Dublin, Meet Trinity College’s Most Stylish Students In celebration of Dior’s pre-fall 2027 show today at Dublin’s Trinity College, Vogue sent photographer Linda Brownlee to seek out the most stylish students on campus."
+    },
+    {
+      "id": "568c6f19a3d01794",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Most Famous Royal Tiaras and Their History",
+      "url": "https://www.vogue.com/slideshow/the-most-famous-royal-tiaras-and-their-history",
+      "publishedAt": "2026-12-04T10:43:38.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "The Most Famous Royal Tiaras and Their History A selection of the most famous royal tiaras that have been worn by royals across three centuries, from Kate Middleton’s Cartier Halo tiara, which she wore on the occasion of her wedding to Prince William, to the Diamond band worn by the Duchess of Sussex to wed Prince Harry."
+    },
+    {
+      "id": "bdff73dc032fe393",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "From Trend-Chasing to Culture-Making: Beauty and Wellness’s New Era",
+      "url": "https://www.vogue.com/article/from-trend-chasing-to-culture-making-beauty-and-wellnesss-new-era",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "From Trend-Chasing to Culture-Making: Beauty and Wellness’s New Era At the Vogue Business Global Summit New York, we unpacked the present and future of beauty and wellness with Nicola Formichetti, Patrick Ta, Simon Huck, and Amazon Beauty’s Wendy Franks."
+    },
+    {
+      "id": "cbf052456c382750",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 5 Beauty Trends That Will Define 2027",
+      "url": "https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "The 5 Beauty Trends That Will Define 2027 The next big beauty obsession might be a chilli lip gloss, an AI-generated skincare routine, or a juice that promises to give your skin a boost."
+    },
+    {
+      "id": "754052d634a795b3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Why We Should All Be Entertaining More Like the Georgians",
+      "url": "https://www.vogue.com/article/georgia-cookbook-benjamin-kemper-deviled-eggs-recipe",
+      "publishedAt": "2026-12-04T10:20:40.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Why We Should All Be Entertaining More Like the Georgians In a new cookbook, Benjamin Kemper and Meriko Gubeladze explore the history, resilience, and exuberance of Georgian food—and share a holiday-ready spin on the deviled egg."
+    },
+    {
+      "id": "6bf9520cccf9b89e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "“Like Traveling Into Another Dimension”: Artist Marcel Dzama Brings the Moon to Miami Art Week",
+      "url": "https://www.vogue.com/article/who-loves-the-moon-marcel-dzama-event-miami-art-week",
+      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "“Like Traveling Into Another Dimension”: Artist Marcel Dzama Brings the Moon to Miami Art Week Inside an abandoned 1940s movie theater, the artist’s surrealist installations—complete with an Amy Sedaris–voiced puppet show—were unveiled with a star-studded celebration featuring St. Vincent, Willow Smith, and the Miami City Ballet."
+    },
+    {
+      "id": "45d4a4518088520e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Jennifer Lopez’s Triple French Tips Are the Perfect Party Manicure",
+      "url": "https://www.vogue.com/article/jennifer-lopez-triple-french-tips-perfect-party-manicure",
+      "publishedAt": "2026-12-04T09:11:20.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Jennifer Lopez’s Triple French Tips Are the Perfect Party Manicure Courtesy of manicurist Tom Bachik, Jennifer Lopez’s triple French manicure is ushering in party season without being too flashy."
+    },
+    {
+      "id": "8060bc86bd761642",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Jennifer Aniston’s Unlikely Road Trip Essential? This LED Face Mask",
+      "url": "https://www.vogue.com/article/jennifer-aniston-unlikely-road-trip-essential-this-led-face-mask",
+      "publishedAt": "2026-12-04T08:47:24.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Jennifer Aniston’s Unlikely Road Trip Essential? This LED Face Mask Quite literally taking her skincare regime on the road, Jennifer Aniston has tapped into the multiple benefits of red light therapy."
+    },
+    {
+      "id": "c0052910aae257e3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Amal Clooney Is Going Back to Big Law—What Will She Wear?",
+      "url": "https://www.vogue.com/article/amal-clooney-is-going-back-to-big-law-what-will-she-wear-2026-12-4",
+      "publishedAt": "2026-12-04T08:30:43.000Z",
+      "collectedAt": "2026-12-04T20:34:01.741Z",
+      "text": "Amal Clooney Is Going Back to Big Law—What Will She Wear? From her collection of vintage skirt suits to a penchant for a statement stiletto, Amal Clooney has long made the case for a more characterful corporate wardrobe."
+    },
+    {
+      "id": "c61c0377a38f6ac4",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Art Basel Honors the Next Big Art Stars",
+      "url": "https://www.highsnobiety.com/p/art-basel-awards-miami-2026/",
+      "publishedAt": "2026-12-04T19:27:05.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Art Basel Honors the Next Big Art Stars The Art Basel Awards returned for its second edition, bringing names from across art, fashion, music, and sport to Miami Beach to celebrate the people shaping the future of contemporary art."
+    },
+    {
+      "id": "18a0d2d608a74035",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Levi’s Just Beautified the Mechanic’s Uniform With a French Car Club",
+      "url": "https://www.highsnobiety.com/p/levis-x-lart-de-lautomobile/",
+      "publishedAt": "2026-12-04T18:33:00.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Levi’s Just Beautified the Mechanic’s Uniform With a French Car Club The denim giant just joined forces with L’Art de L’Automobile for a denim collaboration that looks like it was run over by a car."
+    },
+    {
+      "id": "11c5093b3505671d",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Berlin’s Beauty Crowd Put Makeup to a Vote",
+      "url": "https://www.highsnobiety.com/p/berlins-beauty-crowd-put-makeup-to-a-vote/",
+      "publishedAt": "2026-12-04T17:33:40.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Berlin’s Beauty Crowd Put Makeup to a Vote M.A.C and Zalando rethink beauty with an interactive makeup masterclass in Berlin, led by ISSHEHUNGRY and hosted by Emma Winder at Highsnobiety."
+    },
+    {
+      "id": "b29f585c3857b8bf",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Rosewood Is Keeping Holiday Magic Handmade",
+      "url": "https://www.highsnobiety.com/p/rosewood-is-keeping-holiday-magic-handmade/",
+      "publishedAt": "2026-12-04T14:33:53.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Rosewood Is Keeping Holiday Magic Handmade Rosewood’s Wonder in a New Light festive campaign celebrates local traditions, human craft, and creativity across its global destinations."
+    },
+    {
+      "id": "48150285d11f6bcb",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "DoDo Is The Crown Jewel To This Year’s Holiday Haul",
+      "url": "https://www.highsnobiety.com/p/take-these-jewels-to-wonderfully-weird-christmas-reunions/",
+      "publishedAt": "2026-12-04T14:30:47.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "DoDo Is The Crown Jewel To This Year’s Holiday Haul DoDo’s holiday campaign, The DoDoians, captures six contrasting personalities wearing DoDo jewelry in their own special way."
+    },
+    {
+      "id": "f3e80eb50e576d7e",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The Best Nike Sneaker Releases This Week",
+      "url": "https://www.highsnobiety.com/p/nike-sneaker-releases-december-week-1/",
+      "publishedAt": "2026-12-04T16:04:40.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "The Best Nike Sneaker Releases This Week This week of our Nike release round-up is all about performance tech that is also perfect for the streets."
+    },
+    {
+      "id": "201309fdf5e5092c",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Montblanc Has The Write Stuff, Baby",
+      "url": "https://www.highsnobiety.com/p/montblanc-has-write-stuff-baby/",
+      "publishedAt": "2026-12-04T09:30:37.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Montblanc Has The Write Stuff, Baby Discover Montblanc’s Happy Holidays 2026 collection, featuring the iconic Meisterstück fountain pen and festive gifts celebrating the art of handwriting."
+    },
+    {
+      "id": "69c534da1be8bbaa",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The 2010s' Quintessential Luxury Sneaker Returns With A Vengeance For 2027",
+      "url": "https://www.highsnobiety.com/p/raf-simons-adidas-stan-smith-2027/",
+      "publishedAt": "2026-12-04T09:19:01.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "The 2010s' Quintessential Luxury Sneaker Returns With A Vengeance For 2027 Returning in 2027, welcome back the Raf Simons x adidas Stan Smith Core Black."
+    },
+    {
+      "id": "64a286b202b3fbad",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The Seven Best adidas Sneaker Releases This Week",
+      "url": "https://www.highsnobiety.com/p/adidas-sneaker-releases-december-week-1/",
+      "publishedAt": "2026-12-04T09:08:37.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "The Seven Best adidas Sneaker Releases This Week From an unstructured running icon to a leather dress sneaker, this week was so full of adidas standouts, we couldn't decide on one and picked... seven of them."
+    },
+    {
+      "id": "c4d5d6cb131c31c9",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Did Nike’s Gyakusou Play Already Run Out of Steam?",
+      "url": "https://www.highsnobiety.com/p/gyakusou-relaunch/",
+      "publishedAt": "2026-12-03T22:20:01.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "Did Nike’s Gyakusou Play Already Run Out of Steam? Gyakusou, Nike, the industry of nostalgia and the bankruptcy of imagination."
+    },
+    {
+      "id": "4d89461224880139",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "PUMA's Best Move This Season Has to Be Putting Haaland In C.P. Company",
+      "url": "https://www.highsnobiety.com/p/puma-cp-company-manchester/",
+      "publishedAt": "2026-12-04T07:58:57.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "PUMA's Best Move This Season Has to Be Putting Haaland In C.P. Company PUMA's new collection for Manchester City brought in C.P. Company, turning out a range of jerseys, jackets, and shorts fit for players and pub-watchers alike."
+    },
+    {
+      "id": "876c7e4730262b8d",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "MetroRock Wants Everyone to Climb",
+      "url": "https://www.highsnobiety.com/p/metrorock-wants-everyone-to-climb/",
+      "publishedAt": "2026-12-03T20:20:42.000Z",
+      "collectedAt": "2026-12-04T20:34:03.175Z",
+      "text": "MetroRock Wants Everyone to Climb Tucked away just off the main drag in the heart of Bushwick, MetroRock prides itself on being \"the climbing gym for the people,\" promoting diversity and inclusion within the sport."
+    },
+    {
+      "id": "714836cbfb3d658e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
+      "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
+      "publishedAt": "2026-12-04T20:00:45.000Z",
+      "collectedAt": "2026-12-04T20:34:04.509Z",
+      "text": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details BEAMS PLUS is teaming up with Suntory Whisky Toki on a bowling shirt collection, the first time the two have worked together, and Hypebeast has the first look. The collaboration lands as BEAMS marks its 50th anniversary and Toki its 10th, a milestone that carries forward Suntory Whisky’s long legacy of craftsmanship and the art of blending, dating back to 1923. Both the highball and the bowling shirt started as American ideas that Japan spent decades refining. Each shirt is embroidered in Japan.The Suntory Whisky Toki x BEAMS PLUS collection releases Thursday, December 17 at beams-america.com and the newly opened BEAMS PLUS Los Angeles.DISCLAIMER: Drink Responsibly. Suntory Whisky Toki® Japanese Whisky, 43% Alc./Vol. ©2026 Suntory Global Spirits Import Co., Chicago, IL. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ffd384627dbffb2f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "How Instagram's \"Saved Collections\" Became the Ultimate Map to Miami Art Week",
+      "url": "https://hypebeast.com/2026/12/how-instagrams-saved-collections-became-the-ultimate-map-to-miami-art-week",
+      "publishedAt": "2026-12-04T19:11:12.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "How Instagram's \"Saved Collections\" Became the Ultimate Map to Miami Art Week View this post on InstagramA post shared by HYPEBEAST (@hypebeast) Every great idea has a backstory, and more often than not, it starts inside Instagram's \"Saved Collections\". Long before a collection is sketched or a creative breakthrough hits, there is a quiet ritual of curation, tapping the bookmark icon to catch a glimmer of inspiration before it disappears down the feed. Over time, those private collections become more than just digital scrapbooks. They become launchpads for our favorite projects, turning saved references into the spark to make something new. Ahead of Miami Art Week, that same instinct takes shape inside a dedicated “Miami Art Week Saved Collections” built to map out the artists, spaces, and history behind it all. Ahead of her first Miami Art Week, Hypebeast Creative Director Brice Birdsall put that same ritual to work inside Instagram’s “Saved Collections,” building a dedicated collection to map out the artists, spaces, and exhibitions at the top of her list.The first bookmark in that collection starts with the origin story of the week. Miami Art Week began as a single ambitious idea, brought to life with the help of Norman Braman and Sam Keller. What started as a vision to anchor an international art fair in South Florida has evolved into an annual pilgrimage. Every year, designers, collectors, musicians, and artists fly in from every corner of the globe to take in new aesthetics, trade perspectives, and gather new references they can carry back into their own work. Walk through Wynwood, Miami Beach, or the Design District during fair week, and the entire city starts to feel like a living, breathing “Saved Collections” built to spark what gets made next.At the center of Brice’s itinerary sits a space that flips that dynamic inside out: Saved By, a limited-run gallery presented by Instagram. While most of Art Week asks visitors to hunt for fresh references, Saved By pulls back the curtain to reveal the “Saved Collections” of artists and makers we know and love, sharing the bookmarks that inspired them to create. Taking over Paradise Plaza in the Miami Design District, the exhibition operates on a simple truth: no creative work materializes out of thin air. Every project starts somewhere, shaped by an unseen web of influence and collaborators. By bringing these private archives off the screen and into a physical gallery, Saved By puts that creative momentum "
+    },
+    {
+      "id": "12dce1cdf6c5483c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
+      "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
+      "publishedAt": "2026-12-04T17:00:31.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care Summary Madhappy and Parachute launch \"Madhappy Sleep,\" marking Madhappy’s first home collection.Features whipstitched brushed cotton bedding, Linen Tencel robes, checkered Turkish towels, and co-branded fleece.Drops December 4 at 9 a.m. PST online and in stores. Los Angeles-based labels Madhappy and Parachute have joined forces for their first-ever home collaboration, introducing a comprehensive lifestyle capsule titled \"Madhappy Sleep\". Marking Madhappy’s inaugural foray into home goods, the partnership extends the brand’s mental wellbeing and optimistic ethos into the realm of rest and daily self-care.Built around the concept of translating the broken-in comfort of a favorite sweatshirt from the wardrobe to the bedroom, the collection pairs Parachute’s signature laid-back luxury textiles with 1970s-inspired palettes, nostalgic plaids, and hand-finished whipstitch detailing.Designed to accompany routines from slow mornings to late nights, the bedding and bath lineup centers on Parachute’s tactile Brushed Cotton and Linen Tencel Jersey fabrics. Key bedroom highlights include yarn-dyed Brushed Cotton sheet and duvet cover sets in Sol Stripe, Peacoat Stripe, and Inkblue Plaid, complemented by Soft Sol Plaid and Pink Plaid percale pillowcases alongside a reversible Patchwork Quilt.Mimicking the lived-in drape of a vintage tee, the Light Gray Heather Linen Tencel Jersey range spans a channel-quilted coverlet, sham set, and hooded robe accented with contrast whipstitching. For the bath and living space, the duo delivers five-color checkered towels, robes, slippers, and pouches crafted from long-staple Aegean Turkish cotton, joined by a Shearling Pouch and an Alpaca Plaid Throw.The clothing completes the idea of dressing for the whole day, from waking up to lights out. A co-branded heavyweight fleece hoodie and straight-leg sweatpants come in olive, while a poplin shirt, poplin pants and a poplin duvet jacket are cut from the same brushed cotton as the sheets, so the clothes match the bed.\"Madhappy Sleep\" launches today at 9 a.m. PST via madhappy.com, parachutehome.com and Madhappy and Parachute stores. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "b8bd5feff7fde8a3",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room",
+      "url": "https://hypebeast.com/2026/12/es-devlin-soho-house-greek-street-london",
+      "publishedAt": "2026-12-04T16:45:08.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room Summary Es Devlin has created an installation inside London's Soho House Greek Street outpostNamed \"The Edible Artist\", the project takes over four dining rooms, responding to the existing interior design Es Devlin has taken over the first-floor dining rooms at Soho House's 40 Greek Street for a project tiled \"The Edible Artist\", creating an immersive dining installation throughout the restaurant.The installation grows out of an ongoing body of work by Devlin centred on every book she has ever read. The idea comes from the Argentine writer Jorge Luis Borges, who once said he was \"all the writers that I have read.\" Her 2023 book An Atlas of Es Devlin, reissued in concise form this year, guides both the design and the menu. \"I like to understand where a word has come from before I put it in my mouth,\" Devlin says. \"All the metaphors I used when I was considering how to put the book together were to do with a meal. I wanted it to feel like a leisurely breakfast, an intense lunch, and an explosive dinner.\"The work responds to the red, yellow and blue walls the dining rooms have had since the House opened in 1995. In the Yellow Dining Room, figures tumble around the walls in a series of illuminated wooden bas-reliefs. In the Blue Dining Room, video works layered behind painted acrylic screens run alongside a projection of Screenshare (2024), Devlin's short film featuring dancer Dam Van Huynh. Layered drawings, a kinetic sculpture and a custom tapestry complete the scheme, which takes its cue from Charleston, the Sussex home of Vanessa Bell and Duncan Grant where the Bloomsbury Group often met.Devlin wrote the accompanying menu with Soho House executive chef Nathanial Tofan, aiming to get conversation going at the table. Dishes include salt-baked heritage carrots with chestnuts and cranberries, wild duck with salsify and currants, and a single-origin chocolate and clementine trifle. Ingredients are served as close to their natural state as possible, with the focus on seasonal produce and colour.The Edible Artist is open to Soho House members for lunch and dinner until January 1, 2027. Bookings are made through the Soho House app. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "c8819858ce5f9345",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
+      "url": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
+      "publishedAt": "2026-12-04T15:12:58.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event With the Formula 1 season drawing to a close, Reebok invited Pierre Gasly to its Dubai Hills Mall store for an exclusive community event that celebrated far more than just his achievements on the track.As a global Reebok ambassador, Gasly has been a champion of the brand’s “Sport Is Everything” philosophy. Since kickstarting his career at the GP2 Championship, he’s joined several global racing teams, most recently competing with Alpine Formula 1. But it's Gasly’s ongoing dedication to playing sport in his free time that has made him a world-class athlete.“I grew up playing football for six years, but these days I love playing golf because it's all about yourself and it teaches you that self-control,” he shared with Hypebeast. “Life could have taken me in any direction; I always want to win and have that competitive spirit, but I'm happy with the career path I’ve chosen.”At the event, hosted in partnership with Al Boom Marine, Gasly headed up a panel talk. He delved deeper into his passion for sport and how he stays on top of the game through training and pre-race prep. Surrounded by shelves stacked with Reebok performance gear, the athlete also talked about his favorite silhouettes, notably the Nano Gym 2.0, and how he turned his hand to designing the Club C Revenge collab. After the panel talk and Q&A, Gasly took his turn on the simulation machine, showing his racing flair while giving tips behind the wheel. The night ended with a meet-and-greet as the athlete got the chance to meet some of his biggest fans in the region and hear their personal memories of seeing him on the track. As Gasly heads to his next stop at the Yas Marina Circuit, he said, “I’m looking forward to the race, because the track is so unique. It's rare that we can drive through a hotel with nice scenery and end the race at night time.” He added, “I hope we can finish on a high; we got pole position in Monza, had great races in Las Vegas and Monaco, but I want to get a top ten finish for the team.” View this post on InstagramA post shared by Hypebeast Arabia (@hypebeastarabia) You can shop Reebok’s performance gear now at its regional stores in the UAE, including Dubai Hills Mall, Mall of the Emirates, City Centre Mirdif, City Centre Deira and online. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "bad174f012ee9088",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "JLR Returns to the 2027 Dakar Rally With a Battle-Tested Defender D7X-R",
+      "url": "https://hypebeast.com/2026/12/jaguar-land-rover-defender-d7x-r-2027-dakar-rally-info",
+      "publishedAt": "2026-12-04T10:05:48.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "JLR Returns to the 2027 Dakar Rally With a Battle-Tested Defender D7X-R Summary JLR returns for the 2027 Dakar Rally to defend its Stock class title with the Defender D7X-R.The twelve-stage route runs from Portugal into Morocco and Western Sahara from January 9 to 23.The stacked lineup remains unchanged after dominating 2026 W2RC stages. JLR is returning to the Dakar Rally for the 2027 season with the Land Rover Defender D7X-R, looking to protect its Stock class title after a dominant debut campaign. Derived closely from the road-going Defender OCTA to satisfy FIA Stock regulations, the competition machine packs rally-raid suspension, heavy-duty braking and drivetrain upgrades, enhanced cooling, a wider track, 35-inch tires, a 550-liter fuel tank, and reinforced underbody protection. Its sand-and-stone livery paired with a bright blue roof returns intact for the new run.For 2027, the rally moves from Saudi Arabia back to Africa, running from Portugal into Morocco across 12 timed stages from January 9 to January 23. Defender Rally is keeping its driver and co-driver lineup unchanged across the five-round World Rally-Raid Championship slate. Reigning Stock class champions Rokas Baciuška and Oriol Vidal anchor the roster alongside fourteen-time Dakar winner Stéphane Peterhansel with Mika Metge, plus Sara Price and Sean Berriman. The three crews collectively won 27 out of the 28 W2RC stages they contested this year, including 13 of their Dakar class stages, scoring 1-2-3 finishes in 10 of them.Backed by proven hardware and an undefeated-feeling rhythm, JLR enters the Dakar Rally ready to prove they have what it takes to win. View this post on InstagramA post shared by Defender (@defender) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "fd4f17c8f7842445",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "A24 Taps Emma D'Arcy to Star Alongside Zendaya in Alex Garland's Untitled Sci-Fi Film",
+      "url": "https://hypebeast.com/2026/12/a24-taps-emma-darcy-star-alongside-zendaya-alex-garland-untitled-sci-fi-film",
+      "publishedAt": "2026-12-04T09:42:10.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "A24 Taps Emma D'Arcy to Star Alongside Zendaya in Alex Garland's Untitled Sci-Fi Film Summary Emma D'Arcy has been cast opposite Zendaya in filmmaker Alex Garland's untitled science fiction movie for A24Plot details remain strictly under wraps ahead of a planned 2027 production start led by producers Andrew Macdonald, Allon Reich, and Matthew Penry-DaveyThe casting reunites D'Arcy with Garland following the actor's recent wrap on the Garland-produced ballet drama 'Stages' Emma D’Arcy is set to star alongside Zendaya in Alex Garland’s upcoming untitled sci-fi feature for A24. While specific narrative details for the mysterious project remain tightly under wraps, production is scheduled to get underway in 2027, with DNA’s Andrew Macdonald and Allon Reich producing alongside Matthew Penry-Davey.Best known for portraying Rhaenyra Targaryen in HBO’s Game of Thrones prequel House of the Dragon—a role that earned them two Golden Globe nominations for best actress in a drama series—D’Arcy recently wrapped Season 3 of the hit series alongside Olivia Cooke, Matt Smith, Simon Russell Beale, and James Norton, with its fourth and final season also slated to shoot in 2027.The new A24 feature marks another collaboration between D’Arcy and Garland, who recently served as a producer on Sonoya Mizuno’s feature directorial debut Stages for A24 and Focus. In that ballet school drama, D’Arcy appears alongside Julie Delpy, Takehiro Hira, Kathryn Hunter, and Kate Dickie. Most recently, the nonbinary actor and theatre-maker starred opposite Tom Cruise in Alejandro G. Iñárritu’s satirical black comedy Digger, and is set to shoot Jessi Gutch’s semi-autobiographical short film Last Train Home. Their broader screen and stage credits include Mothering Sunday, Misbehaviour, and Alexander Zeldin’s acclaimed play The Other Place, which transferred from London’s National Theatre to The Shed in New York in 2026. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "725bf892dfa38387",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Studio Nicholson's Hong Kong Store Is a Gallery Wrapped in Glass and Cherry Wood",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-hong-kong-store-ocean-centre-harbour-city-tsim-sha-tsui-opening-info",
+      "publishedAt": "2026-12-04T09:31:54.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "Studio Nicholson's Hong Kong Store Is a Gallery Wrapped in Glass and Cherry Wood Summary Studio Nicholson opens its first Hong Kong flagship inside Tsim Sha Tsui’s Harbour City.The gallery-meets-residential space features ribbed stone, cherry wood, travertine tables, and Tobia Scarpa seating.Located at Ocean Centre, stocking menswear, womenswear, and accessories. Studio Nicholson has officially opened its door-ever physical store in Hong Kong, adding to the London label's growing presence in Asia. Located within Ocean Centre at Harbour City in Tsim Sha Tsui, the 99-square-meter space follows recent store debuts in Shanghai and Beijing, reinforcing the brand’s commitment to the region.For Founder and Creative Director Nick Wakeman, the location carries deep personal resonance; she grew up visiting Hong Kong and still keeps family photographs taken by her grandmother and uncle during the late 1970s — including scenic views of Harbour Village, the historic neighborhood that eventually evolved into Harbour City.The store follows the \"gallery-meets-residential\" concept Wakeman developed for the Chinese mainland stores, with a shared palette of stone walls, black slate tiling and natural cherry wood. Each material keeps its natural texture. A glass shopfront makes the softly lit interior visible from Harbour City's walkways, while the outside walls are clad in finely ribbed stone.Two entrances lead to separate womenswear and menswear rooms, linked by a corridor of cherry wood and black tile. Instead of solid interior walls, cherry wood frames the windows. As in Beijing and Shanghai, the main room is anchored by a long, chalk-colored travertine table. Clothing hangs from rails of brushed, untreated stainless steel built into the casing and spaced like works in a gallery. The selection covers the label's signature pieces: structured outerwear, roomy silhouettes and boxy, heavyweight denim across men's and women's ready-to-wear and accessories.Beyond the main corridor, the space transitions into an intimate accessories lounge where residential warmth takes center stage. Furnished with a bespoke low-profile daybed, a richly textured rug, and two Monk chairs by Tobia Scarpa, the lounge invites visitors to linger. Art and decor further root the space in local and artisanal heritage, highlighted by a framed warp-printed silk piece by Central Saint Martins graduate Yumo Yuan depicting a blurred tree in moss green and charcoal, alongside vintage objects sourced directly "
+    },
+    {
+      "id": "a91abda4cad28d15",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The European Kid's Bjorli Sauna Hat Has Found Its Asia Home in Hong Kong",
+      "url": "https://hypebeast.com/2026/12/the-european-kid-bjorli-the-ceremony-sauna-hat-collaboration-release-info",
+      "publishedAt": "2026-12-04T09:20:19.000Z",
+      "collectedAt": "2026-12-04T20:34:04.510Z",
+      "text": "The European Kid's Bjorli Sauna Hat Has Found Its Asia Home in Hong Kong Summary Bjorli, the label founded by creator Aris Yeager, aka The European Kid, has named Hong Kong's The Ceremony its exclusive Asia homeThe signature sauna hat pairs a baby alpaca shell with an alpaca-wool lining and comes in three colorsThe hat is designed to shield hair and scalp from extreme heat so bathers can stay in the sauna longer The European Kid's Bjorli sauna hat is coming to Asia, and The Ceremony in Central, Hong Kong, will be its exclusive retail and experiential home in the region. The partnership places Aris Yeager's design-focused bathing accessory inside a wellness club built around heat, cold and ritual on the 18th floor of H Queen's.The hat is made almost entirely from alpaca. The outer shell is 100% baby alpaca, and the lining blends 60% alpaca with 40% wool. That two-layer build insulates the head, which shields hair and scalp from intense heat, helps regulate temperature and cuts down on the dizziness that can cut a session short. Made in Peru, it comes in one size and three colorways: Steam, Birch and Cedar.The design is intentionally minimal. Bjorli gives the hat a clean, sculptural shape that reflects the Scandinavian-leaning aesthetic Yeager favors, so it looks as considered as it is practical. The idea comes from Nordic and Eastern European bathhouses, where sauna hats have long been standard kit, and Bjorli also presents the hat as a way to turn inward, giving the wearer a bit of privacy and focus in a shared hot room.The founder's story is just as much a part of the product. Yeager built a following of billions of views across TikTok and Instagram with satirical \"old money\" sketches under The European Kid name, but he's also a longtime sauna devotee. He started Bjorli after he couldn't find a hat that met the standards of his own daily recovery routine, and the baby alpaca design became the label's flagship. \"Hong Kong is a city that understands the need for ritual and retreat, and The Ceremony Wellness Club is the perfect setting to introduce our vision to the region's media and wellness community,\" Yeager said in a press release.The Ceremony is a natural home for the hat. The Central club has a custom sauna that hosts Aufguss rituals, along with hot and cold plunges, beauty and wellness treatments and a bar serving organic smoothies and ceremonial-grade matcha. It's one of a growing number of spaces turning Hong Kong's interest in contrast therapy int"
+    },
+    {
+      "id": "c345a026b9262e6f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "You Can Now Collect Taco Bell's Iconic Sauce Packets as \"Spicy Sidekicks\" Plushies",
+      "url": "https://hypebeast.com/2026/12/taco-bell-mild-hot-fire-diablo-sauce-plushies-release-info",
+      "publishedAt": "2026-12-04T09:14:45.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "You Can Now Collect Taco Bell's Iconic Sauce Packets as \"Spicy Sidekicks\" Plushies Summary Taco Bell has introduced Spicy Sidekicks, a limited-edition line of plush collectibles based on its sauce packetsMild, Hot, Fire and Diablo each become an 8-inch plush with a weighted base and its own facial expressionA fifth Avocado Verde Salsa plush is reserved for Taco Bell Rewards members in the app Taco Bell is bringing its condiment lineup to the shelf with Spicy Sidekicks, a limited-edition series of plush collectibles modeled on its Mild, Hot, Fire and Diablo sauce packets. The four plushies are sold in mystery bags, which puts a blind-box twist on one of fast food's most recognizable pieces of packaging.The build of each plush is simple and made for display. Every figure stands 8 inches tall and has a weighted bottom, so it sits upright on a desk or shelf instead of flopping over like a typical stuffed toy. Taco Bell gives each sauce its own facial expression, letting the personality of each plush rise with the heat from mild to Diablo. The brand hasn't shared what the plushies are made of.The drop runs on the mystery-bag format. Each bag holds one random plush, so there's no way to choose a favorite sauce, and anyone after the full set will likely need to buy several. Taco Bell caps orders at five bags, which keeps the hunt competitive. A fifth figure, the Avocado Verde Salsa Spicy Sidekick, stays outside the blind bags entirely as an exclusive for Taco Bell Rewards members in the app.The packets have long had a fan base of their own, which makes them a natural fit for merch. Fans have spent years collecting them and swapping the short messages printed on each one, and Taco Bell has previously turned the packets into gear and accessories. Spicy Sidekicks moves that fandom into the collectible-plush space, giving the sauces faces of their own.Spicy Sidekicks mystery bags arrive at participating US Taco Bell restaurants starting December 8 for a limited time, while supplies last, with a limit of five per order. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "d9fde612b1ad09c5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The ‘Dune: Part Three’ Popcorn Bucket Is a Tabletop Replica of IMAX's 70mm Film Projector",
+      "url": "https://hypebeast.com/2026/12/dune-part-three-imax-popcorn-bucket-release-info",
+      "publishedAt": "2026-12-04T09:13:53.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "The ‘Dune: Part Three’ Popcorn Bucket Is a Tabletop Replica of IMAX's 70mm Film Projector Summary IMAX has unveiled a 'Dune: Part Three' popcorn bucket modeled on its IMAX SR 70mm film projectorThe top opens for popcorn, while the front reveals a light-up viewer holding a plastic film frameCollectors can swap that frame for an IMAX 70mm filmstrip, sold separately IMAX has revealed its Dune: Part Three x IMAX Film Projector Popcorn Bucket, a concession-stand collectible styled as a replica of the IMAX SR 70mm film projector. IMAX branding sits on one side and Dune: Part Three branding on the other, so the bucket reads as both movie merch and a nod to the hardware behind the format.The bucket opens two ways, and each opening has its own job. The top flips up to hold popcorn, so it works as a functional bucket on movie night. The front panel opens separately to show a small light-up viewer, which lights a plastic film frame from behind, like a tiny lightbox built into the projector body.The viewer can be upgraded. The plastic frame that comes in the box can be swapped for a real IMAX 70mm filmstrip, sold separately, which turns the bucket into a display piece for an actual strip of film. IMAX hasn't shared the materials or dimensions.The projector shape is more than a novelty. Villeneuve's Dune films have become a flagship for large-format cinema, and Dune: Part Three was shot with IMAX film cameras ahead of its December 2026 theatrical release. Making the bucket a 70mm projector puts that celluloid story in fans' hands. It also follows the Dune: Part Two sandworm bucket, which went viral in 2024 and helped start the collectible popcorn-bucket craze.The Dune: Part Three x IMAX Film Projector Popcorn Bucket is available to order via the IMAX Fan Shop online and is set to ship in January 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "973a4d2a106c64b5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
+      "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info",
+      "publishedAt": "2026-12-04T09:13:31.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection Summary BAPE has teamed up with Disney and Marvel on a capsule built around Doctor Doom from 'Avengers: Doomsday'Green COLOR CAMO runs through the apparel, which carries exclusive Doom artwork alongside APE HEAD and BABY MILO graphicsA special-edition BAPE STA in metallic silver and grey with green accents rounds out the range A BATHING APE (BAPE) has linked up with Disney and Marvel on its Avengers: Doomsday collection, a range of apparel and footwear built around Doctor Doom. The Harajuku label borrows the villain's signature green and applies it to its own COLOR CAMO, which serves as the main visual thread of the collaboration.The apparel is cut in green COLOR CAMO and printed with Doctor Doom graphics, so every piece reads as both BAPE and Marvel at a glance. The T-shirts and long-sleeve T-shirts carry artwork made exclusively for the collection, and they pair it with co-branded BAPE logos and APE HEAD motifs in tonal greens.BAPE also brings its own characters into the mix. BABY MILO appears next to Doctor Doom on several designs, setting the brand's long-running mascot beside Marvel's armored antagonist. Some of the graphics borrow the layout of Marvel's Avengers film posters and rework that familiar composition with new collaborative artwork drawn for this range.Footwear comes in the form of a special-edition BAPE STA. The sneaker moves away from the camo-heavy apparel with a metallic silver and grey base, then brings back the collection's green through vivid accents. Co-branded details drawn from the film finish off the pair.The Avengers: Doomsday x BAPE collection releases globally on December 12 at select BAPE STORE locations and online, and the brand says more is on the way. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "cc12c9f1017fb3c1",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Hermès Arceau Faubourg Party Pièce Unique 2026 TimeForArt Auction",
+      "url": "https://hypebeast.com/2026/12/hermes-arceau-faubourg-party-piece-unique-2026-timeforart-auction-info",
+      "publishedAt": "2026-12-04T09:12:35.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "Hermès Arceau Faubourg Party Pièce Unique 2026 TimeForArt Auction Summary Hermès creates the one-of-one Arceau Faubourg Party for TimeForArt 2026.Tibor Kárpáti's pixel-style artwork turns 24 Faubourg Saint-Honoré into a nightclub.Miniature enamel animals party beneath an aventurine sky and disco ball. Hermès is throwing a party on its own doorstep for this year's TimeForArt charity auction. Created for the event's third edition, the one-of-a-kind Arceau Faubourg Party turns the brand's historic Paris home at 24 Faubourg Saint-Honoré into a late-night celebration.The design is based on the \"Faubourg Party\" illustration by Hungarian artist Tibor Kárpáti, whose pixel-style artwork recalls 1980s video games. The Arceau has been a natural choice for pieces like this ever since Henri d'Origny designed it in 1978. Its round case and uneven, stirrup-inspired lugs, drawn from the equestrian world, have long given Hermès room to showcase its artisanal crafts.Beneath a starry sky crafted from deep blue aventurine, the miniature enamel dial brings the storied address to life floor by floor. Accented with Super-LumiNova, the building’s façade takes on the appearance of a radio pulsing to electronic music, while the enamel artisan's brush reveals a host of humorous, unexpected guests. A camel peers from a window, an elephant holds court in the ballroom, and a giraffe surveys clothes scattered from the attic. Up on the rooftop terrace, the celebration continues beneath a subtle moon, where a mirror-polished disco ball positioned behind a pyrotechnician catches the twinkling sky and extends the dial's light effects.Framing the festive tableau is a 38mm round white gold case with signature asymmetrical lugs, a bezel set with 82 diamonds, and a water resistance rating of 3 bar. Powering the watch is the Swiss-made, self-winding Manufacture Hermès H1837 movement, which measures 23.90mm in diameter and 3.9mm thick, offering a 50-hour power reserve. Through the anti-glare sapphire crystal caseback - engraved with \"Pièce Unique\" - the movement's signature \"H\" motif is visible.Complete with a Bleu Navy Swift calfskin strap showcasing the house's saddlery heritage, the Hermès Arceau Faubourg Party will be auctioned as Lot 90 during Phillips' New York Watch Auction: XV on December 5, 2026. Carrying a pre-sale estimate of $60,000 to $120,000 USD, 100% of the proceeds will directly support the Swiss Institute's free contemporary art exhibitions and public programs. Click here to vie"
+    },
+    {
+      "id": "c9054102c0e2cd1f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Succession Turns Into a Blood Sport in Official Trailer for Guy Ritchie's 'Wife & Dog'",
+      "url": "https://hypebeast.com/2026/12/guy-ritchie-wife-and-dog-benedict-cumberbatch-rosamund-pike-anthony-hopkins-official-trailer-release-info",
+      "publishedAt": "2026-12-04T09:10:56.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "Succession Turns Into a Blood Sport in Official Trailer for Guy Ritchie's 'Wife & Dog' Summary Black Bear has released the official trailer for Guy Ritchie's latest feature, 'Wife & Dog'Starring Benedict Cumberbatch, Rosamund Pike, and Anthony Hopkins, the thriller follows a ruthless succession battle inside the wealthy Fairbank familyWritten, directed, and produced by Ritchie, the film is scheduled to hit UK cinemas on February 19 Black Bear and filmmaker Guy Ritchie have unveiled the official trailer for Wife & Dog. Headlined by Benedict Cumberbatch, Rosamund Pike, and Anthony Hopkins, the upcoming feature reunites Ritchie with Black Bear following their previous collaborations on The Ministry of Ungentlemanly Warfare and In the Grey.Alongside its three leads, the ensemble cast includes Cosmo Jarvis, James Norton, Paddy Considine, and Pip Torrens. According to the official synopsis, \"Behind every great fortune lies a family willing to do anything to keep it. Wife & Dog plunges into the seductive and treacherous world of the Fairbank family and their inner circle, where privilege is intoxicating, greed knows no bounds, and succession is a blood sport. Beneath the veneer of refinement and extravagant wealth, ruthless ambition ignites an explosive battle for power, unleashing a deliciously twisted web of betrayal, violence, and murder.\"Written and directed by Ritchie, the project is produced by the filmmaker alongside longtime producing partner Ivan Atkinson and Black Bear’s John Friedberg. Teddy Schwarzman and Michael Heimler serve as executive producers for Black Bear, which originally launched sales on the title at Cannes in 2024.Black Bear will release Wife & Dog in UK cinemas on February 19. Read more at Hypebeast"
+    },
+    {
+      "id": "573dfbab3b0a4059",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
+      "url": "https://hypebeast.com/2026/12/nike-kobe-6-protro-coals-io6261-001-release-info",
+      "publishedAt": "2026-12-04T09:00:57.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\" Summary Nike has unveiled the Nike Kobe 6 Protro \"Coals\" as part of this year's Kobe Christmas \"Coals\" PackInspired by Kobe Bryant's competitive Christmas Day mindset and the holiday naughty list tradition, the sneaker pairs a black snakeskin-textured upper with Venom Green and Purple Venom gradientsAvailable in family sizing with adult pairs priced at $190 USD, the shoe releases on December 25, 2026, via Nike SNKRS and select Nike Basketball retailers Name: Nike Kobe 6 Protro “Coals”Colorway: Black/Purple Venom-Venom GreenSKU: IO6261-001MSRP: $190 USDRelease Date: December 25, 2026Where to Buy: NikeNike is bringing a darker holiday theme to the court with the upcoming Nike Kobe 6 Protro \"Coals.\" Part of this year’s Kobe Christmas \"Coals\" Pack, the release draws inspiration from Kobe Bryant’s mentality of making Christmas Day games miserable for his opponents, trading the bright green palette of the original 2010 \"Grinch\" for a concept rooted in receiving a lump of coal on the naughty list.Across the upper, black covers the signature snakeskin-textured construction, reinforced by glossy black detailing wrapping around the heel. Providing sharp contrast, Venom Green and Purple Venom accents—designed to resemble the hues of burning coal—blend together across the Swooshes.That same Venom Green and Purple Venom gradient carries over onto the insoles and sits visible underneath the translucent outsole. Offered in family sizing, adult pairs of the silhouette will retail for $190 USD.The Nike Kobe 6 Protro \"Coals\" drops on December 25, 2026.&nbsp; Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "359a982b0d40bab0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather",
+      "url": "https://hypebeast.com/2026/12/aime-leon-dore-new-balance-dress-993-horween-leather-black-brown-release-info",
+      "publishedAt": "2026-12-04T09:00:45.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather Summary Aimé Leon Dore and New Balance have officially revealed a two-pair Made in USA 993 collaboration crafted in full Horween leatherThe brown colorway highlights raw edges along its paneling, while the black iteration features white contrast stitching and yellow branding accentsTeased in an announcement film starring Japanese interior designer Masamichi Katayama, the capsule releases on December 4 at 11 a.m. EST via Aimé Leon Dore Aimé Leon Dore and New Balance have officially unveiled the Aimé Leon Dore x New Balance 993 \"Horween Leather\" capsule. Marking a first for the storied Made in USA silhouette, the two-pair collaboration outfits the runner in full Horween leather uppers across refined brown and black colorways.Each pair brings distinct finishing details to the elevated material execution. The brown edition arrives in a full dose of brown leather up top, emphasizing raw edges around each piece of paneling. Its counterpart pairs a nocturnal black upper with a matching black sole unit, accented by white contrast stitching. Both colorways are finished with yellow branding notes for a subtle pop of color.Ahead of the reveal, Aimé Leon Dore teased the project in an announcement video starring Japanese interior designer Masamichi Katayama walking through a refined Tokyo homescape and descending a staircase in the leather 993. Following recent joint capsules focused on performance running, the Gator Run, and the low-profile RC56—alongside founder Teddy Santis’ ongoing stewardship of New Balance’s Made in USA line—the drop marks a notable collaborative return to a 99x model.The Aimé Leon Dore x New Balance 993 \"Horween Leather\" drops on December 4 at 11 a.m. EST via Aimé Leon Dore in-store and online, with official retail pricing yet to be announced. View this post on InstagramA post shared by Aimé Leon Dore (@aimeleondore) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a8317882b62b3ed2",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Oscars Will Officially Stream on YouTube",
+      "url": "https://hypebeast.com/2026/12/youtube-secures-global-oscars-streaming-rights-415-million-usd-five-year-deal-starting-2029",
+      "publishedAt": "2026-12-04T08:51:26.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "Oscars Will Officially Stream on YouTube Summary Google will pay $415 million USD in aggregate license fees for YouTube to globally livestream the Oscars from 2029 through 2033Averaging $83 million USD annually, the five-year pact costs substantially less than ABC's remaining U.S. broadcast obligations of $145 million USD in 2027 and $149.3 million USD in 2028While Google secures global ad sales and production input rights, the Academy retains key sponsorship categories and sole responsibility for production costs YouTube and parent company Google will pay $415 million USD in aggregate license fees to stream the Oscars globally from 2029 through 2033. According to filings posted Thursday with the Municipal Securities Rulemaking Board disclosing the Academy of Motion Picture Arts and Sciences' (AMPAS) finances for the fiscal year ended June 30, 2026, Google will pay $83 million USD annually with no revenue-share or additional payments owed to the Academy.The five-year agreement secures worldwide distribution for far less than Disney-owned ABC paid for U.S. rights alone, with AMPAS filings noting remaining ABC obligations of $145 million USD in 2027 and $149.3 million USD in 2028. Under the deal, Google gains ad sales rights alongside live and video-on-demand distribution on YouTube and YouTube TV for the main ceremony, red carpet preshow, and other Academy events. The live broadcast will stream free to consumers globally, subject to limited territorial exclusions, with full-length VOD remaining available for at least four weeks, alongside worldwide distribution rights to ramp-up content from December 2025 onward.Meanwhile, AMPAS retains primary telecast sponsorship rights in non-competing categories—including timepieces, banking, credit cards and payment services, air travel, hospitality, alcoholic beverages, luxury fashion, cinema sound and vision, and insurance brokerage—which could generate around $50 million USD over five years. The Academy remains solely responsible for venue and production expenses at L.A. Live in Downtown Los Angeles, while Google holds consultation, input, and material veto rights over the show's entertainment value, format, and production.Running through 120 days after the 2033 ceremony, the Oscars will officially begin streaming globally on YouTube in 2029. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "3c40d50dbed33308",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
+      "url": "https://hypebeast.com/2026/12/erl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info",
+      "publishedAt": "2026-12-04T08:22:58.000Z",
+      "collectedAt": "2026-12-04T20:34:04.511Z",
+      "text": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps Summary ERL has introduced two new textured colorways, \"Sand\" and \"Oreo,\" for its signature Canvas Vamps footwear silhouetteDesigned by Eli Russell Linnetz in Venice Beach, California, the pairs continue the brand's exploration of form and everyday American dressOffered in sizes 6–14 for $455 USD, both colorways release on December 3 at 8:30 a.m. PST online via erl.store and in store ERL has unveiled two new colorways of its signature ERL Canvas Vamps, arriving in \"Sand\" and \"Oreo.\" Designed by Eli Russell Linnetz in Venice Beach, California, the latest iterations expand the label’s footwear lineup into a fresh palette.Bringing a textured interpretation to the established silhouette, the \"Sand\" and \"Oreo\" editions continue Linnetz’s ongoing exploration of form and everyday American dress. Each colorway offers a distinct take on the Canvas Vamps, extending ERL’s footwear offering while staying true to the laid-back, California-rooted sensibility that has defined the ready-to-wear label since launching its first full menswear collection in January 2020.Available in sizes 6 through 14, both pairs retail for $455 USD. Consistent with ERL’s broader creative direction—where all photography, casting, styling, lookbooks, and campaigns are produced in-house by Linnetz—the release translates playful, all-American luxury codes into an everyday footwear staple.The ERL Canvas Vamps in \"Sand\" and \"Oreo\" are now available online and in store for $455 USD. Click here to view full gallery at Hypebeast"
     }
   ]
 }
