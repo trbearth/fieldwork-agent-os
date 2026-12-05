@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-04",
+    "id": "2026-12-05",
     "mode": "live",
-    "displayDate": "DEC 04, 2026, 03:34 PM EST",
-    "generatedAt": "2026-12-04T20:34:05.780Z",
-    "itemsCollected": 57,
+    "displayDate": "DEC 05, 2026, 03:09 PM EST",
+    "generatedAt": "2026-12-05T20:09:51.911Z",
+    "itemsCollected": 34,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 12
+        "count": 5
       },
       {
         "source": "Hypebeast",
@@ -71,26 +71,6 @@
           "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info"
         }
       ]
-    },
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 26,
-      "confidence": 22,
-      "youthRelevance": 46,
-      "direction": "down",
-      "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 3 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · -67% seven-day velocity",
-      "citations": [
-        {
-          "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
-          "source": "Highsnobiety",
-          "date": "Nov 28",
-          "url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/"
-        }
-      ]
     }
   ],
   "cooling": {
@@ -102,7 +82,7 @@
     "body": "If source diversity and velocity persist for two more runs, test archival sportswear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1204",
+    "code": "AUTO 1205",
     "name": "Archival sportswear",
     "thesis": "A deliberately small, evidence-checking batch built around archival sportswear.",
     "objects": [

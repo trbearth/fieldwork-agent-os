@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-04
+# Fieldwork Public Pulse — 2026-12-05
 
 ## 1. Quiet performance
 
@@ -19,8 +19,8 @@
 
 - [I have a challenge for sewing mastodon, specifically: - sewing patterns - romantic/trad goth - mensw](https://birdbutt.com/@vulgalour/117699384338582105) — Mastodon
 - [Valet 1.18 is out. Since 1.10.1: • My garments: keep your clothes, with colours picked from your own](https://mstdn.social/@flaneurscafe/117664899634624896) — Mastodon
+- [Valet 1.33. Since 1.25 the theme has been honesty about what Valet knows. Your skin is now read as a](https://mstdn.social/@flaneurscafe/117732985454614465) — Mastodon
 - [While drinking my morning coffee, I composed an outfit for today. I noticed that a few fixes to the ](https://mstdn.social/@flaneurscafe/117670118423478746) — Mastodon
-- [P.S. The different rules now provide their references if you click on the Sources or Why buttons. fl](https://mstdn.social/@flaneurscafe/117649312458023640) — Mastodon
 
 ## 3. Decorated basics
 

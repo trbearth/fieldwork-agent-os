@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-04
+# Fieldwork Daily Signal — 2026-12-05
 
 Archival sportswear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -22,16 +22,6 @@ Decorated basics is appearing across 2 independent public sources.
 
 - [The Sweet Charms of England’s Gingerbread House Festival](https://www.vogue.com/article/gingerbread-house-festival-lake-district-england) — Vogue, Nov 30
 - [BAJOWOO x COMME des GARÇONS "THE M1%RACLE" Is Held Together by Safety Pins](https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info) — Hypebeast, Nov 30
-
-## 3. Quiet performance
-
-**emerging · score 26 · confidence 22% · youth 46%**
-
-Quiet performance is appearing across 1 independent public source.
-
-1 observation · 1 independent source · -67% seven-day velocity
-
-- [New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot](https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/) — Highsnobiety, Nov 28
 
 ## Method note
 

@@ -4716,273 +4716,46 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-05",
+      "mode": "live",
+      "displayDate": "DEC 05, 2026, 03:09 PM EST",
+      "generatedAt": "2026-12-05T20:09:51.911Z",
+      "itemsCollected": 34,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 29
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 5
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 18
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "archival-sportswear",
+          "score": 43,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 40,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "3a5a5cacd8c8ebfc",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The “Curtain Crop” Is The Cool-Girl Haircut for Fall 2026",
-      "url": "https://www.vogue.com/article/curtain-crop-2026",
-      "publishedAt": "2026-09-06T14:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "The “Curtain Crop” Is The Cool-Girl Haircut for Fall 2026 Part Kiera Knightley in ‘Bend It Like Beckham,’ part Gina Gershon in ‘Bound,’ part Carrie-Anne Moss in ‘The Matrix,’ the grown-out crop is already this year’s most in-demand style."
-    },
-    {
-      "id": "75d7f30f3edaa943",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "17 Unique Wedding Traditions From Around the World",
-      "url": "https://www.vogue.com/article/wedding-traditions-from-around-the-world",
-      "publishedAt": "2026-09-06T13:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "17 Unique Wedding Traditions From Around the World Whether you decide to jet off for your wedding or spice up your hometown nuptial, say “I do” with the most unique wedding traditions from around the world."
-    },
-    {
-      "id": "f16f2f5aa31cb07c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From the Archives: The Hope-Affirming Power of Fashion",
-      "url": "https://www.vogue.com/article/from-the-archives-amazing-grace",
-      "publishedAt": "2026-09-06T12:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "From the Archives: The Hope-Affirming Power of Fashion Forgoing the usual pomp and ceremony of runway presentations, American designers showed their stripes for spring with unquestionably strong, straightforwardly beautiful collections. Here, Vogue salutes the hope-affirming power of fashion."
-    },
-    {
-      "id": "32f57fa4fa8018a5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Robert Pattinson and Suki Waterhouse Get Romantic in Contrasting Couple Style at Venice Film Festival",
-      "url": "https://www.vogue.com/article/robert-pattinson-suki-waterhouse-contrasting-couple-style-venice-film-festival",
-      "publishedAt": "2026-09-06T11:28:59.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "Robert Pattinson and Suki Waterhouse Get Romantic in Contrasting Couple Style at Venice Film Festival Arriving on the Lido for the “Primetime” premiere, a Dior Homme-suited Robert Pattinson was joined by Suki Waterhouse in glittery Saint Laurent."
-    },
-    {
-      "id": "e8789aa693267799",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Natalie Portman Gives Birth to Her Third Child",
-      "url": "https://www.vogue.com/article/natalie-portman-gives-birth-to-her-third-child",
-      "publishedAt": "2026-09-06T10:38:51.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "Natalie Portman Gives Birth to Her Third Child Congratulations are in order for Natalie Portman, who has welcomed her third child and first baby with partner Tanguy Destable."
-    },
-    {
-      "id": "3fda53c53e038884",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Black Flats Outfits Inspired by Celebrities in 2026",
-      "url": "https://www.vogue.com/article/celebrities-black-flats-outfits",
-      "publishedAt": "2026-09-06T10:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "The Best Black Flats Outfits Inspired by Celebrities in 2026 From the ballerinas loved by Kaia Gerber to the glove flats Kendall Jenner relies on, shop outfit ideas on how to wear black flats."
-    },
-    {
-      "id": "c2ac1185fe5f94b1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "In ‘Primetime,’ the True-Crime Thriller About ‘To Catch a Predator,’ Robert Pattinson Lets Rip",
-      "url": "https://www.vogue.com/article/primetime-review-venice-film-festival",
-      "publishedAt": "2026-09-06T09:00:00.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "In ‘Primetime,’ the True-Crime Thriller About ‘To Catch a Predator,’ Robert Pattinson Lets Rip The actor transforms into Chris Hansen, the host of the 2000s TV phenomenon, in Lance Oppenheim’s Venice Film Festival drama."
-    },
-    {
-      "id": "3196299dab06fb16",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Amanda Seyfried, Susan Sarandon, Pamela Anderson, and More Joined Miu Miu for Venice Film Festival’s Most Glamorous Dinner",
-      "url": "https://www.vogue.com/slideshow/miu-miu-fondazione-prada-dinner-venice-film-festival-2026",
-      "publishedAt": "2026-09-06T07:40:15.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "Amanda Seyfried, Susan Sarandon, Pamela Anderson, and More Joined Miu Miu for Venice Film Festival’s Most Glamorous Dinner There are plenty of glitzy parties at Venice Film Festival, but none with quite the same sparkle as Miu Miu’s annual dinner at Ca' Corner della Regina."
-    },
-    {
-      "id": "e7fbd7805067999b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Consciously Coupled: Owen Thiele and Jared Ellner on Working Side by Side and Being Gemini-for-Scorpio",
-      "url": "https://www.vogue.com/article/consciously-coupled-owen-thiele-and-jared-ellner",
-      "publishedAt": "2026-09-05T23:29:45.000Z",
-      "collectedAt": "2026-09-06T15:14:26.225Z",
-      "text": "Consciously Coupled: Owen Thiele and Jared Ellner on Working Side by Side and Being Gemini-for-Scorpio The “Adults” star and his stylist partner—who’s dressed everyone from Sabrina Carpenter to Olivia Rodrigo to Thiele himself—have been dating since college."
-    },
-    {
-      "id": "36cebb129bc8da38",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: District Vision",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-district-vision-2",
-      "publishedAt": "2026-09-06T14:26:23.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "New Arrivals From HBX: District Vision Brand Information: Founded in 2016 by Tom Daly and Max Vallot, District Vision produces athletes-endorsed eyewear, accessories, and apparel. Research and development are at its core geared with performance-enhancing and highly functional elements to boost your workouts and adventures in the great outdoors. Explore our curated selection of eyewear, thermal fleece shells, and track shorts here on HBX.Price Range: $60.00 USD - $595.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "925fb1c24a486c44",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Kith Celebrates the 1996 Yankees With Collectibles and Home Goods",
-      "url": "https://hypebeast.com/2026/9/kith-celebrates-the-1996-yankees-with-collectibles-and-home-goods",
-      "publishedAt": "2026-09-06T13:30:16.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Kith Celebrates the 1996 Yankees With Collectibles and Home Goods Summary Kith marks the 30th anniversary of the Yankees’ 1996 World Series victory.The collection includes a teddy bear, caps, collectible baseballs, a planter and rugs.Campaign imagery lists a September 7 release. Kith is marking 30 years since the New York Yankees’ 1996 World Series victory with a collection of accessories and lifestyle goods. Previewed by Ronnie Fieg, the latest Monday Program release brings the team’s familiar insignia to everything from collectible baseballs to a miniature uniform-wearing teddy bear.The bear is one of the standout pieces, dressed in a dark New York jersey and navy Yankees cap while holding a bat and baseball. Headwear takes a broader approach to the team palette, with stacked caps shown in green, burgundy, purple and darker shades. A cream-colored cap carries an embroidered American League East champions graphic, adding another archival baseball reference to the assortment.The commemorative baseballs combine Yankees and Kith branding with a 1996 World Series emblem and “New York to the World” lettering. Smaller accessories include baseball-shaped keychains in several colors and a string of miniature team pennants. A Yankees-logo planter extends the collection into the home.Fieg also highlighted the rugs, which place the interlocking NY insignia and Kith wordmark inside ornate floral borders. Shown with navy and burgundy surrounds, the designs bring a different scale to the collaboration’s home goods offering.The campaign imagery lists September 7 as the release date for Kith for the New York Yankees. Pricing and market-specific launch details were not included in Fieg’s two preview posts. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "3a52c24dc1b7bdb0",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Economist Explains Why 'GTA VI' Could Drive Launch-Day Absences",
-      "url": "https://hypebeast.com/2026/9/gta-vi-launch-day-off-1-5-million-americans-estimate",
-      "publishedAt": "2026-09-06T13:16:16.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Economist Explains Why 'GTA VI' Could Drive Launch-Day Absences Summary Economist José García Montalvo discussed potential GTA VI launch-day absences with Cadena SER.The circulating 1.5 million figure remains unverified.Rockstar Games lists the launch date as November 19, 2026. Grand Theft Auto VI could disrupt workplaces when it launches, according to economist José García Montalvo’s comments in a July 2025 interview with Cadena SER.The Pompeu Fabra University professor identified young men and technology workers as particularly likely to stay home, noting that remote work can make it easier to spend time gaming.The widely circulated claim that 1.5 million Americans will take release day off remains unverified. Cadena SER’s written report does not establish that number as Montalvo’s estimate or link to a study supporting it. It should not be read as a confirmed count of workers who have booked leave.Rockstar Games currently lists November 19, 2026 as the release date for Grand Theft Auto VI. Set in the fictional state of Leonida, the game follows Jason Duval and Lucia Caminos through a criminal conspiracy that takes them across Vice City and beyond. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "269cc95dea8d23cb",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Hiroshi Fujiwara Announces Second Term of FRAGMENT UNIVERSITY",
-      "url": "https://hypebeast.com/2026/9/hiroshi-fujiwara-announces-fragment-university-second-term-enrollment-info",
-      "publishedAt": "2026-09-06T09:34:28.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Hiroshi Fujiwara Announces Second Term of FRAGMENT UNIVERSITY Summary Hiroshi Fujiwara has officially opened applications for the second term of FRAGMENT UNIVERSITY starting in November 2026The nine-part in-person lecture series features guest faculty covering non-traditional perspectives from music theory to human natureProspective students must submit their application and motivation statement by September 28, 2026 Hiroshi Fujiwara has officially announced the second term of FRAGMENT UNIVERSITY, opening applications for its upcoming session starting in November 2026. Supervised directly by the street culture pioneer, the nine-part educational initiative invites visiting professors from various fields to teach subjective perspectives and non-general knowledge.Conceived as a six-month learning program rather than a traditional academic institution, the second term features a specialized faculty roster. Lecture subjects include Ryohei Kamide on \"Outsider theory,\" Yusuke Nakagawa exploring \"anti-establishment theory,\" Keisuke Nakamura discussing \"Possession theory,\" Noritoshi Furuichi covering \"Human nature,\" Bose presenting \"Contemporary Music Theory,\" Jane Su on \"Verbalization 'different' theory,\" and Matsunuma Rei examining \"co-creation theory.\"All nine sessions will be held strictly in person with no online streaming provided. Admission requires a pre-selection process where applicants must submit their purpose and motivation via an entry form alongside registering for a free Shueisha ID. Graduates from the first class receive automatic application approval upon submission before the deadline. Following the conclusion of the lectures, the curriculum content is scheduled to be published as a book after late 2027.Applications for FRAGMENT UNIVERSITY's second term close on September 28, 2026, at 23:59 JST, with selection results and enrollment details released starting October 19 ahead of the November 13 start date. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "380bb4a2e700ed8d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Christopher Nolan's 'The Odyssey' Extends Historic IMAX 70mm Run",
-      "url": "https://hypebeast.com/2026/9/christopher-nolan-the-odyssey-extends-historic-imax-70mm-run-news",
-      "publishedAt": "2026-09-06T08:30:41.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Christopher Nolan's 'The Odyssey' Extends Historic IMAX 70mm Run Summary Universal Pictures and Christopher Nolan have extended IMAX 70mm screenings for 'The Odyssey' through the end of September 2026The film has accumulated $1.55 billion USD globally becoming Christopher Nolan's highest-grossing movie of all timeShot entirely with IMAX cameras the blockbuster stands as the highest-grossing R-rated film in box office history Universal Pictures and director Christopher Nolan have officially extended the theatrical IMAX 70mm run for The Odyssey through the end of September 2026. The extension stretches the cinematic epic into an 11th week across select screens globally.As the first theatrical feature shot entirely with IMAX cameras, The Odyssey has set a record as the highest-grossing IMAX release of all time, generating $457 million USD across IMAX screens worldwide. Nolan’s preferred format, IMAX 70mm, has generated $66 million USD globally with a $1.6 million USD per-screen average. Supported by an average ticket price of $20.58 USD, the film helped drive July and August to the two highest-grossing months in IMAX history.Currently standing as the second highest-grossing film of the year at $1.55 billion USD —behind Spider-Man: Brand New Day—the adaptation of Homer’s epic poem stars Matt Damon as Odysseus alongside Anne Hathaway, Robert Pattinson, and Samantha Morton as Circe. The film also marks the highest-grossing R-rated movie in box office history and the top-grossing global release for Nolan, Matt Damon, Anne Hathaway, and Robert Pattinson.The Odyssey is currently screening in IMAX 70mm at select locations through the end of September 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "04e086986e3306a0",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Garage Italia and Hot Lab Transform the Fiat 500 Jolly Into a Superyacht Toy",
-      "url": "https://hypebeast.com/2026/9/garage-italia-hot-lab-yacht-inspired-fiat-500-jolly-collab",
-      "publishedAt": "2026-09-06T07:36:17.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Garage Italia and Hot Lab Transform the Fiat 500 Jolly Into a Superyacht Toy Summary Garage Italia and Hot Lab have collaborated on a custom Fiat 500 Jolly Spiaggina concept inspired by vintage speedboatsThe build incorporates a two-tone hull livery alongside marine-grade deck flooring and a custom wavy outdoor fabric produced by MariafloraConceived as a luxury land tender for superyacht owners the production-ready vehicle is available upon request Garage Italia and Hot Lab have officially unveiled their latest collaborative concept, the Fiat 500 Jolly \"Spiaggina\". The custom automotive project reimagines the classic open-air Fiat 500 as a luxury land tender inspired by vintage 1950s speedboats.The custom build introduces a two-tone livery—finished with white on top and blue on the bottom—designed to mimic the visual break between a yacht's hull and the waterline. That nautical color story extends to the canopy and seats, which are wrapped in \"Scia,\" a new indoor-outdoor fabric designed by Garage Italia and produced by Mariaflora. The weave updates classic stripes with a wavy pattern resembling a boat's wake on water.At the center of the cabin sits a wooden \"Heritage Tunnel\" that can be customized with either a magazine rack or a wine bottle holder, paired with a wooden Nardi Classic steering wheel. Underfoot, blue-and-white floor mats by Italdek utilize marine-grade material designed to resemble wood boat decking, anchored by side ropes featuring traditional nautical knots.The Fiat 500 Jolly \"Spiaggina\" Concept is currently ready for production and available upon request through Hot Lab. View this post on InstagramA post shared by Garage Italia Customs (@garageitalia) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "4f06553a875e02d8",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Prime Video Cancels 'Spider-Noir' Starring Nicolas Cage After One Season",
-      "url": "https://hypebeast.com/2026/9/prime-video-spider-noir-nicolas-cage-series-canceled-after-one-season-news",
-      "publishedAt": "2026-09-06T06:27:37.000Z",
-      "collectedAt": "2026-09-06T15:14:28.994Z",
-      "text": "Prime Video Cancels 'Spider-Noir' Starring Nicolas Cage After One Season Summary Beyoncé has officially released a remastered 20th anniversary deluxe edition of her sophomore album 'B'Day'The reissue features unheard tracks including collaborations with Maluma Pharrell and the late Selena QuintanillaAll music videos and visuals from the era have been remastered recolored and finished in 4K resolution Prime Video and MGM+ have officially canceled Spider-Noir after a single eight-episode season.The live-action series starring Nicolas Cage as Ben Reilly will not return for Season 2.Based on the Marvel Comics character Spider-Noir, the series was adapted for television by co-showrunners Oren Uziel and Steve Lightfoot, alongside executive producers Phil Lord, Christopher Miller, and Amy Pascal. Set in Great Depression-era New York, the plot followed Cage as a down-on-his-luck private investigator forced to grapple with his past life as a superhero. The ensemble cast also featured Lamorne Morris, Li Jun Li, Karen Rodriguez, Abraham Popoola, Jack Huston, and Brendan Gleeson.Spider-Noir served as the debut project under Amazon’s development deal with Sony Pictures Television to adapt characters from the Sony Pictures Universe of Marvel Characters. Premiering on May 25, the series accumulated 2.6 billion viewing minutes in its first six weeks alongside a 92% Rotten Tomatoes rating and 11 Emmy nominations before being canceled.Spider-Noir is currently available to stream on Prime Video and MGM+. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "5b74139978069d9e",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Rolex to Auction Four Unique Gem-Set Cosmograph Daytonas Inspired by the Seasons",
-      "url": "https://hypebeast.com/2026/9/rolex-auction-four-unique-gem-set-cosmograph-daytonas-inspired-by-the-seasons-phillips-london",
-      "publishedAt": "2026-09-06T05:37:24.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Rolex to Auction Four Unique Gem-Set Cosmograph Daytonas Inspired by the Seasons Summary Rolex is auctioning four unique Gem-Set Cosmograph Daytona timepieces inspired by the four seasonsEach watch features precious metal cases paired with distinct gemstone dials, trapeze-cut sapphires, and diamond-set lugsProceeds from the auction will benefit the Roger Federer Foundation and Leonardo DiCaprio’s Re:Wild organization Rolex will officially auction four unique Cosmograph Daytona timepieces inspired by the four seasons. The rare one-off watch collection will be sold via Phillips in London, with proceeds benefiting the Roger Federer Foundation and Leonardo DiCaprio’s environmental organization, Re:Wild.Constructed in 18-karat yellow gold, Everose gold, white gold, and 950 platinum, each timepiece represents a season through distinct dials and gem settings. The \"Spring\" model features a green chrysoprase dial, purple diamond hour markers, and a bezel set with 36 trapeze-cut purple sapphires. \"Summer\" showcases a turquoise dial with pink sapphires, while \"Autumn\" presents a mustard-colored mookaite dial framed by green tourmalines. The \"Winter\" iteration rounds out the set with a blue opal dial accented by a blue-to-fuchsia gradient sapphire bezel.Each watch includes 54 brilliant-cut diamonds across the lugs alongside custom gemstone hour markers. Estimated at approximately 4 million CHF (around $5 million USD) per piece according to Hodinkee, the charitable sale is overseen by auction house Phillips.The Rolex Cosmograph Daytona \"Four Seasons\" collection will be auctioned through Phillips in London on September 28, 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "acb041b16277b9f2",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Beyoncé Drops a $1,000 USD Empty Vinyl Crate, and Some Fans Are Calling It Highway Robbery",
-      "url": "https://hypebeast.com/2026/9/beyonce-drops-1000-usd-empty-vinyl-crate-some-fans-call-it-highway-robbery",
-      "publishedAt": "2026-09-06T04:29:07.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Beyoncé Drops a $1,000 USD Empty Vinyl Crate, and Some Fans Are Calling It Highway Robbery Summary Beyoncé has released a limited-edition wooden vinyl storage box titled the Bey Keeper Collector's BoxThe handcrafted solid-pine crate retails for $948.01 USD without including any physical vinyl recordsFans online have reacted strongly to the steep price point for an empty storage box Beyoncé has officially opened pre-orders for the Bey Keeper Collector's Box, a limited-edition storage crate designed to display physical music collections. The drop celebrates Beyoncé’s 45th birthday and the 20th anniversary of her album B'Day, but fans online are calling highway robbery over its $948.01 USD price tag for an item containing no actual music.Priced at $948.01 USD as a thematic reference to her birthdate on September 4, 1981, the handcrafted solid-pine crate is treated with beeswax oil and lined with deep green velvet. Inspired by traditional beekeeper crates, the storage unit includes custom-engraved details, gold hardware, and a faux gator-skin leather strap.With only 500 individually numbered units available, additional shipping and taxes can push the final total over $1,100 USD. Despite the luxury price point, the box serves strictly as a storage container and includes zero vinyl records, prompting widespread reactions across social media as fans critique the high cost for an empty wooden box.The Bey Keeper Collector’s Box is available for pre-order now for $948.01 USD via Beyoncé's official webstore, with orders scheduled to ship on November 1, 2026.Beyoncé is charging $950 for an empty wooden crate 😭 pic.twitter.com/AtTtoYbPi5&mdash; ⭐️AMANI (@amanialexandor) September 4, 2026$1K for a wooden box , no vinyls included is insane robbery!&mdash; _Khillz (@Damn_KhillzBadd) September 4, 2026I don’t support animal leather but the fact the strap ain’t even real gator for the price is crazier 😭😭&mdash; ✍🏾 (@cray0nbox_g0th) September 4, 2026$948 is fucking insane. I actually hate the rich&mdash; Ashanti Bailey (@AshantiB1738) September 4, 2026this person spent OVER a thousand dollars on a box..a wooden box. i am flabbergasted even more so at beyoncé for even having the audacity to sell this but also at her stans for actually buying it ?????? https://t.co/QImu0qYpcu&mdash; ki 𓍢ִ໋❀ (@hrryrem) September 4, 2026Idk, Beyoncé… $948 for a wooden box. An EMPTY one at that?? https://t.co/q0qVj6GGMZ&mdash; Chadeau (@Rapper_Chadeau) September 4, 2026Me playing in my $900 B"
-    },
-    {
-      "id": "2412679348e6908d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Kojima Productions Announces \"BEYOND THE STRAND\" 10th Anniversary Exhibition",
-      "url": "https://hypebeast.com/2026/9/kojima-productions-announces-beyond-the-strand-10th-anniversary-beyond-the-strand-exhibition",
-      "publishedAt": "2026-09-06T03:36:37.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Kojima Productions Announces \"BEYOND THE STRAND\" 10th Anniversary Exhibition Summary Kojima Productions will commemorate its 10th anniversary with an exhibition running from October 31 to December 20 2026 at Tokyo's Azabudai Hills GalleryThe event features unreleased development archives, a studio recreation space with a 10th-anniversary Ludens statue, and a 360-degree video installationTickets go on sale starting September 11 2026 via Lawson Ticket with limited packages offering signed art reproductions or a collaboration watch Kojima Productions has officially detailed its upcoming 10th-anniversary exhibition, titled KOJIMA PRODUCTIONS 10th ANNIVERSARY EXHIBITION BEYOND THE STRAND: The Odyssey of Creation and Endeavor. Set to take place at Tokyo's Azabudai Hills Gallery from October 31 to December 20, 2026, the retrospective documents the creative studio's decade-long journey across video games, film, and visual art.Supervised by game creator Hideo Kojima, the showcase is structured across four distinct thematic zones. \"Retracing the Steps\" chronicles the studio’s history from its 2015 founding through titles such as DEATH STRANDING, DEATH STRANDING 2: ON THE BEACH, OD, PHYSINTTickets officially go on sale September 11, 2026, via Lawson Ticket, with advance admission priced at ¥2,600 JPY (¥2,800 JPY same-day) alongside limited 300-unit premium packages for ¥57,600 JPY containing an autographed drawing reproduction or an exhibition-exclusive collaboration watch., and its film project alongside A24. \"Behind the Scenes\" displays rare, unreleased archives for the first time, including preliminary concept art, design proposals, development documents, and developer interviews detailing the studio's trial-and-error process.To provide an immersive look into the development environment, a physical studio recreation space features character statues shown for the first time alongside a 10th-anniversary edition of the studio mascot, LUDENS. The exhibition concludes with an audiovisual installation projecting dynamic visuals across a massive 360-degree screen. Check out the official website for more information here. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "95996bdbdfd617f2",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The FC Barcelona x Nike Kobe 3 Low Protro \"Electro Purple\" Is Available Now",
-      "url": "https://hypebeast.com/2026/9/fc-barcelona-nike-kobe-3-protro-electric-purple-io6257-001-release-info",
-      "publishedAt": "2026-09-06T03:20:19.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "The FC Barcelona x Nike Kobe 3 Low Protro \"Electro Purple\" Is Available Now Summary Nike and FC Barcelona have officially revealed the Kobe 3 Low Protro in Electric PurpleThe design incorporates full-length Air Zoom Strobel cushioning alongside custom club crest brandingThe collaborative model officially launches on September 4, 2026 for $235 USD Name: FC Barcelona x Nike Kobe 3 Low Protro \"Electro Purple\"Colorway: Black/Electro Purple-Metallic GoldSKU: IO6257-001MSRP: $200 USDRelease Date: September 4, 2026Where to Buy: NikeNike has officially unveiled images of the FC Barcelona x Nike Kobe 3 Low Protro. The release continues Kobe Bryant’s archival connection to the Spanish soccer club through a redesigned low-top iteration of his third signature model.The silhouette presents an \"Electric Purple\" upper spanning the molded cage, laces, midsole, and translucent outsole, paired with black underlays beneath the side panels and collar. Metallic Gold detailing highlights the heel Swooshes, insoles, and tongue branding, featuring Kobe's Sheath logo on one tongue and the official FC Barcelona crest on the other. Custom crest details also extend to the lace dubraes.Performance upgrades adapt the 2007 original for modern play, featuring a full-length Air Zoom Strobel unit and Cushlon 3.0 foam in the midsole. The release arrives alongside an accompanying Kobe Dunk Low Protro as part of Nike and FC Barcelona's 2026 collection.The FC Barcelona x Nike Kobe 3 Low Protro officially releases on September 4, 2026, for $235 USD via Nike and select retailers. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "315091a6a1a43dbb",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "YOON and Mattel Reconfigure Barbie With Cyberpunk Aesthetics and a Robot Companion",
-      "url": "https://hypebeast.com/2026/9/yoon-ahn-mattel-barbie-cyberpunk-robot-toy-release-info",
-      "publishedAt": "2026-09-06T03:16:14.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "YOON and Mattel Reconfigure Barbie With Cyberpunk Aesthetics and a Robot Companion Mattel has officially launched the Signature Barbie Signature x Yoon Ahn Doll. Designed in partnership with fashion designer YOON of AMBUSH, the exclusive collector release explores a high-tech vision for the iconic doll, drawing inspiration from anime, street culture, and futuristic design.Conceptualized by doll designer Suim Noh with custom packaging crafted by Diana Leto, the collectible debuts an all-new sculpted body paired with the Kit face sculpt. Built around a robotic aesthetic, the figure incorporates clean minimalist paneling and features 13 points of articulation for structured display poses.Accompanying the doll is a dedicated pet robot cat engineered with six points of articulation. Released as part of the Barbie Signature line via Mattel Creations, each set comes packaged with a specialized display stand and an official Certificate of Authenticity.The Barbie x Yoon Ahn Doll officially released on September 4, 2026, for $110 USD exclusively through Mattel Creations. View this post on InstagramA post shared by Mattel Creations (@mattelcreations) View this post on InstagramA post shared by Mattel Creations (@mattelcreations) View this post on InstagramA post shared by YOON (@yoon_ambush) View this post on InstagramA post shared by YOON (@yoon_ambush) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "c1d6fe63089ce1f4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Wagyu Serves Up a Blacked-Out Nike Air Max 90",
-      "url": "https://hypebeast.com/2026/9/wagyu-serves-up-a-blacked-out-nike-air-max-90",
-      "publishedAt": "2026-09-06T03:10:47.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Wagyu Serves Up a Blacked-Out Nike Air Max 90 Summary Wagyu and Nike dress the Air Max 90 in Black and Anthracite with cow-head branding.The design combines shaggy suede, perforated leather and white rope laces.The $150 USD sneaker releases September 12, 2026, alongside a matching Nike Tech apparel set. Name: Wagyu x Nike Air Max 90Colorway: Black/AnthraciteSKU: IR1979-010MSRP: $150 USDRelease Date: September 12, 2026Where to Buy: Nike SNKRSWagyu and Nike are bringing a Black and Anthracite colorway to the Air Max 90. The New York streetwear label carries its beef-inspired branding onto the silhouette through metallic Swooshes, a custom cow-head heel badge and Wagyu lettering in the mudguard window.The upper combines shaggy suede panels with perforated leather, while thick white rope laces break up the dark palette. Patterned sockliners add another detail inside the shoe, complementing the collaboration's custom branding.The concept extends to the packaging, with a certificate of authenticity inspired by the paperwork used to grade Japanese beef. A matching Nike Tech fleece jacket and coordinating pants accompany the sneakers, with the certificate motif also appearing inside the jacket.The Wagyu x Nike Air Max 90 releases on September 12, 2026, for $150 USD via Nike SNKRS. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "3ef2374e71ab6534",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Ben Simmons Returns to NBA With One-Year Contract With Sacramento Kings",
-      "url": "https://hypebeast.com/2026/9/nba-ben-simmons-returns-one-year-contract-sacramento-kings-news",
-      "publishedAt": "2026-09-06T02:32:07.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Ben Simmons Returns to NBA With One-Year Contract With Sacramento Kings Summary Ben Simmons has agreed to a one-year $3.5 million USD contract with the Sacramento Kings after missing the 2025-26 seasonThe 30-year-old former All-Star completed medical exams and an on-court workout with Kings staff in SacramentoSimmons is expected to serve as a backup point guard while providing versatility across positions one through five The Sacramento Kings have agreed to a one-year, $3.5 million USD contract with Ben Simmons. The deal marks the three-time NBA All-Star's return to the league after sitting out the 2025-26 season to rehabilitate lingering back and leg injuries.Prior to finalizing the agreement, the 6-foot-10 guard impressed Kings general manager Scott Perry during a private workout in Miami, later traveling to Sacramento for comprehensive medical evaluations and on-court drills with head coach Doug Christie. Simmons previously demonstrated his health during an August minicamp with the Australia men's national team, drawing additional interest from the Minnesota Timberwolves and Golden State Warriors.The Kings intend to utilize Simmons as a primary backup point guard for rookie Darius Acuff Jr., leveraging his ability to defend and play positions 1 through 5. Selected first overall in the 2016 NBA draft, Simmons holds career averages of 13.1 points, 7.4 rebounds, and 7.2 assists across 383 regular-season games with the Philadelphia 76ers, Brooklyn Nets, and LA Clippers.Simmons officially joins the Sacramento Kings roster ahead of the 2026-27 NBA season. View this post on InstagramA post shared by Shams Charania (@shams) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "3d40a01a0068db80",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Why Lewis Hamilton's Ferrari F40 Arrival Is an Automotive Milestone and Every Collector's Dream",
-      "url": "https://hypebeast.com/2026/9/why-lewis-hamilton-ferrari-f40-every-collectors-dream-italian-grand-prix-f1-arrival-closer-look",
-      "publishedAt": "2026-09-06T01:21:52.000Z",
-      "collectedAt": "2026-09-06T15:14:28.995Z",
-      "text": "Why Lewis Hamilton's Ferrari F40 Arrival Is an Automotive Milestone and Every Collector's Dream Summary Lewis Hamilton arrived at the Italian Grand Prix driving an ultra-rare European-market Ferrari F40 with just 69 kilometers on the odometerFerrari Classiche mechanics discovered engine number 44 stamped inside the vehicle during a complete factory restoration in MaranelloThe arrival marks a milestone moment for automotive culture as Hamilton paired the iconic supercar with custom old-school tailoring Lewis Hamilton created a landmark moment for automotive culture at the 2026 Italian Grand Prix, pulling into Monza behind the wheel of every car collector's ultimate dream: an ultra-rare Ferrari F40. Having previously sold off the majority of his private vehicle collection, the seven-time Formula 1 world champion acquired the pristine European-market supercar after finding an example that sat untouched for over three decades with its passenger door never opened.Preserving its original thin factory red paint—where the underlying carbon fiber and Kevlar weave remains visible—Hamilton sent the vehicle to Ferrari’s Maranello Classiche department for a mechanical restoration. During the teardown, factory mechanics uncovered a fateful detail: the engine block was stamped with number 44, matching Hamilton’s signature Formula 1 racing number.Delivering a scene reminiscent of classic Italian cinema, Hamilton stepped out of the non-air-conditioned supercar wearing a custom black suit, tie, beret, leather briefcase, and long camel coat despite 90-degree temperatures at the circuit. The orchestrated entrance represents an unprecedented crossover between Formula 1 heritage, high-end car collecting, and personal style.Hamilton's F40 arrival at Scuderia Ferrari's home race sets a new benchmark for car culture, celebrating both Enzo Ferrari’s final approved road car and a legendary moment in motorsport history. Take a look at the reveal that Hamilton posted on Instagram in a recreation of the iconic Akira poster with his newly restored Ferrari F40. View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) View this post on InstagramA post shared by Lewis Hamilton (@lewishamilton) Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "7be7faeb2040c2c9",
       "sourceId": "vogue",
@@ -5125,72 +4898,6 @@
       "publishedAt": "2026-09-07T04:50:00.000Z",
       "collectedAt": "2026-09-07T17:35:41.118Z",
       "text": "4 Key Takeaways From Tokyo Fashion Week SS27 With many emerging local designers showing outside of TFW, the SS27 schedule felt sparse. But this season, JFWO seized the opportunity to showcase international talent."
-    },
-    {
-      "id": "f19626768e4bde7d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Story Behind Kendall Jenner’s Ultra-Rare, Artist-Made Earrings",
-      "url": "https://www.vogue.com/article/kendall-jenner-ultra-rare-calder-artist-earrings",
-      "publishedAt": "2026-09-06T18:36:26.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "The Story Behind Kendall Jenner’s Ultra-Rare, Artist-Made Earrings Kendall Jenner looked to Peggy Guggenheim—Venice’s legendary adopted art-world grande dame—as inspiration for her first Venice Film Festival looks."
-    },
-    {
-      "id": "6396c1296baa6b0d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Phoebe Bridgers and Her Leg Hair Make for a Memorable Venice Film Festival Debut",
-      "url": "https://www.vogue.com/article/phoebe-bridgers-venice-film-festival-debut",
-      "publishedAt": "2026-09-06T17:26:57.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "Phoebe Bridgers and Her Leg Hair Make for a Memorable Venice Film Festival Debut For a turn around the Lido, musician and “Primetime” actor Phoebe Bridgers embraced the glamorous yet free-spirited Venice dress codes her way."
-    },
-    {
-      "id": "397bc5c3f1420c48",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Ever Anderson Marked Her First Venice Film Festival Premiere in Style",
-      "url": "https://www.vogue.com/slideshow/ever-anderson-venice-film-festival-diary",
-      "publishedAt": "2026-09-06T17:11:37.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "Ever Anderson Marked Her First Venice Film Festival Premiere in Style The rising actor and daughter of Milla Jovovich wore Dior and vintage for her first Venice: “I wanted something that was easy to wear but super fun and flashy.”"
-    },
-    {
-      "id": "4301309da883483e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Dressed Stars of the Week Balance Summer and Fall Style",
-      "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-amal-clooney-kendall-jenner-jennifer-lawrence",
-      "publishedAt": "2026-09-06T15:32:20.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "The Best Dressed Stars of the Week Balance Summer and Fall Style From Jennifer Lawrence to Amal Clooney: easy, breezy summery dresses collided with sleek fall suiting on the red carpets this week."
-    },
-    {
-      "id": "3f9f918733a132e6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The “Curtain Crop” Is the Cool-Girl Haircut for Fall 2026",
-      "url": "https://www.vogue.com/article/curtain-crop-2026",
-      "publishedAt": "2026-09-06T14:00:00.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "The “Curtain Crop” Is the Cool-Girl Haircut for Fall 2026 Part Kiera Knightley in ‘Bend It Like Beckham,’ part Gina Gershon in ‘Bound,’ part Carrie-Anne Moss in ‘The Matrix,’ the grown-out crop is already this year’s most in-demand style."
-    },
-    {
-      "id": "61ff4079a3997cf8",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Story Behind Edith Head’s Very First Collaboration With Alfred Hitchcock",
-      "url": "https://www.vogue.com/article/the-story-behind-edith-heads-very-first-collaboration-with-alfred-hitchcock",
-      "publishedAt": "2026-09-06T10:00:00.000Z",
-      "collectedAt": "2026-09-07T17:35:41.118Z",
-      "text": "The Story Behind Edith Head’s Very First Collaboration With Alfred Hitchcock Not only was 1946’s “Notorious” the film that confirmed Alfred Hitchcock’s position as the “master of suspense,” but it also has an important place in Hitchcock lore, and indeed in cinematic history, marking the director’s first time working with costumer extraordinaire Edith Head."
     },
     {
       "id": "f1d4cbb80688d475",
@@ -50654,6 +50361,380 @@
       "publishedAt": "2026-12-04T08:22:58.000Z",
       "collectedAt": "2026-12-04T20:34:04.511Z",
       "text": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps Summary ERL has introduced two new textured colorways, \"Sand\" and \"Oreo,\" for its signature Canvas Vamps footwear silhouetteDesigned by Eli Russell Linnetz in Venice Beach, California, the pairs continue the brand's exploration of form and everyday American dressOffered in sizes 6–14 for $455 USD, both colorways release on December 3 at 8:30 a.m. PST online via erl.store and in store ERL has unveiled two new colorways of its signature ERL Canvas Vamps, arriving in \"Sand\" and \"Oreo.\" Designed by Eli Russell Linnetz in Venice Beach, California, the latest iterations expand the label’s footwear lineup into a fresh palette.Bringing a textured interpretation to the established silhouette, the \"Sand\" and \"Oreo\" editions continue Linnetz’s ongoing exploration of form and everyday American dress. Each colorway offers a distinct take on the Canvas Vamps, extending ERL’s footwear offering while staying true to the laid-back, California-rooted sensibility that has defined the ready-to-wear label since launching its first full menswear collection in January 2020.Available in sizes 6 through 14, both pairs retail for $455 USD. Consistent with ERL’s broader creative direction—where all photography, casting, styling, lookbooks, and campaigns are produced in-house by Linnetz—the release translates playful, all-American luxury codes into an everyday footwear staple.The ERL Canvas Vamps in \"Sand\" and \"Oreo\" are now available online and in store for $455 USD. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "5e054a7cbba2a01d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Clémentine Vaughn Revives Mom Claudia Schiffer’s ’90s Off-Duty Uniform",
+      "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+      "publishedAt": "2026-12-05T19:05:37.000Z",
+      "collectedAt": "2026-12-05T20:09:46.147Z",
+      "text": "Clémentine Vaughn Revives Mom Claudia Schiffer’s ’90s Off-Duty Uniform From a Cinderella-worthy Chloé gown to capri jeans and ballet flats, the 22-year-old is putting her own spin on her supermodel mother’s style."
+    },
+    {
+      "id": "2ea43fa0e295e46a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "For Model Alice McGrath, Dior’s Dublin Show Was a Homecoming, Too",
+      "url": "https://www.vogue.com/slideshow/alice-mcgrath-dior-pre-fall-2027-dublin-diary",
+      "publishedAt": "2026-12-05T17:02:49.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "For Model Alice McGrath, Dior’s Dublin Show Was a Homecoming, Too From childhood summers spent in Donegal to her first-ever modeling job with Jonathan Anderson, the Northern Irish model takes Vogue inside a particularly personal runway moment."
+    },
+    {
+      "id": "11c505b9ba0c85dc",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "28 Performances You Need to See This Awards Season",
+      "url": "https://www.vogue.com/article/performances-you-need-to-see-awards-season-2027",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "28 Performances You Need to See This Awards Season Oscar frontrunners, dramatic transformations, under-seen gems—these are the actors who deserve to scoop up all the big prizes come 2027."
+    },
+    {
+      "id": "9b6f2df8b59a9723",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Real-Life Socialites and Historical Figures Who Inspired the Characters of The Gilded Age",
+      "url": "https://www.vogue.com/article/the-real-life-socialites-who-inspired-the-characters-of-the-gilded-age",
+      "publishedAt": "2026-12-05T16:49:58.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "The Real-Life Socialites and Historical Figures Who Inspired the Characters of The Gilded Age The catty and outrageously wealthy inspirations for HBO’s “The Gilded Age” were even more outlandish than their fictional counterparts. Read all about them—including the newly introduced characters of season 4—here."
+    },
+    {
+      "id": "4633bd0d9b4b9c74",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Seashells, Stereo Sofas, and Squishy Vases: 10 Highlights From Design Miami 2026",
+      "url": "https://www.vogue.com/article/design-miami-2026-highlights",
+      "publishedAt": "2026-12-05T16:29:51.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Seashells, Stereo Sofas, and Squishy Vases: 10 Highlights From Design Miami 2026 Here are some of the most eye-catching curios and design objects from this year’s “Unveiling”-themed fair."
+    },
+    {
+      "id": "1a49adbce0c647b0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
+      "url": "https://www.vogue.com/article/wedding-trends-2027",
+      "publishedAt": "2026-12-05T16:05:53.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead Top planners share the 2027 wedding trends that will define celebrations this year. See what's in—and out—in the world of weddings."
+    },
+    {
+      "id": "5890daec16c3f63c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "According to Numerology, 2027 Could Be Life-Changing. Here’s What You Need to Know",
+      "url": "https://www.vogue.com/article/numerology-2027-life-changing",
+      "publishedAt": "2026-12-05T15:47:25.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "According to Numerology, 2027 Could Be Life-Changing. Here’s What You Need to Know According to numerologist Nathalie Calvat, 2027 could be a year of significant personal evolution, intuition, and self-compassion."
+    },
+    {
+      "id": "456d075c1d3942a0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Jennifer Lopez Has Found Her Perfect Bombshell Bangs",
+      "url": "https://www.vogue.com/article/jennifer-lopez-has-found-her-perfect-bombshell-bangs-2026-12-05",
+      "publishedAt": "2026-12-05T15:13:58.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Jennifer Lopez Has Found Her Perfect Bombshell Bangs With waist-grazing honey-caramel lengths and a new set of eyelash-skimming bangs courtesy of Chris Appleton, Jennifer Lopez puts her own glamorous spin on one of the season’s biggest hair trends."
+    },
+    {
+      "id": "ba55479e97d6859b",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Kim Kardashian’s ‘Cashmere Brown’ Hair Is the Ultimate Winter Brunette",
+      "url": "https://www.vogue.com/article/kim-kardashian-cashmere-brown-hair-2026-12-05",
+      "publishedAt": "2026-12-05T14:51:57.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Kim Kardashian’s ‘Cashmere Brown’ Hair Is the Ultimate Winter Brunette With a whisper of copper and a collarbone-skimming cut, Kim Kardashian’s new brunette is an exercise in softness. Hairstylist Dimitris Giannetos breaks down the look."
+    },
+    {
+      "id": "eb7cb9c734490e90",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Seeing Singapore Through Photography: A Conversation with Gwen Lee",
+      "url": "https://www.vogue.com/article/seeing-singapore-through-photography-a-conversation-with-gwen-lee",
+      "publishedAt": "2026-12-05T14:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Seeing Singapore Through Photography: A Conversation with Gwen Lee In conversation with the co-founder and artistic director of the Singapore International Photography Festival on the evolution of Singapore's photographic landscape and the perspectives shaping its 10th edition."
+    },
+    {
+      "id": "695e6757f63f3aa5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Street Style Set’s Favorite Winter Jackets",
+      "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "The Street Style Set’s Favorite Winter Jackets It’s finally winter-jacket weather, which means we’re pulling out all of our favorite puffers and shearlings."
+    },
+    {
+      "id": "77b71e247a1bd1e9",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best Quiet Luxury Handbags Are Minimalist and Chic",
+      "url": "https://www.vogue.com/article/minimalist-bags",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "The Best Quiet Luxury Handbags Are Minimalist and Chic Looking for a quiet luxury handbag? These minimalist styles from The Row, Loewe, Celine, and more are forever stylish and perfectly practical."
+    },
+    {
+      "id": "bf075a16c8aa2fc1",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-5",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Beauty Marks: The Best Beauty Looks of the Week Frosted lids, retro waves, and some inventive takes on festive embellishment are ushering in holiday party season."
+    },
+    {
+      "id": "a936771a227b5ff4",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Touchdown! All of Taylor Swift’s Game Day Looks",
+      "url": "https://www.vogue.com/slideshow/taylor-swift-game-day-outfits",
+      "publishedAt": "2026-12-04T23:50:09.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Touchdown! All of Taylor Swift’s Game Day Looks Pop superstar Taylor Swift is used to all eyes on her, but when Travis Kelce hits the field, she's happy to cheer him on from the stands."
+    },
+    {
+      "id": "ae03ba38cab01ded",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "F1 Academy and Sephora Celebrated the Women Changing the Face of Racing",
+      "url": "https://www.vogue.com/slideshow/f1-academy-sephora-victory-lap-2026",
+      "publishedAt": "2026-12-04T23:40:51.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "F1 Academy and Sephora Celebrated the Women Changing the Face of Racing On Wednesday evening, the organization joined forces with Sephora for a night out titled Victory Lap: the first-ever end-of-season celebration honoring the women shaping the future of motorsports."
+    },
+    {
+      "id": "c23d50ed313965a2",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "30+ New Year’s Eve Dresses to Ring in 2027",
+      "url": "https://www.vogue.com/slideshow/best-new-years-eve-dresses",
+      "publishedAt": "2026-12-04T23:24:41.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "30+ New Year’s Eve Dresses to Ring in 2027 Shopping for the best New Year’s Eve dresses? Vogue editors curated the ultimate velvet, sequin, and silk styles for every party, dinner, or at-home soirée."
+    },
+    {
+      "id": "9a9e10c607f7c6e0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Kallmeyer Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/kallmeyer",
+      "publishedAt": "2026-12-05T20:09:22.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Kallmeyer Pre-Fall 2027 "
+    },
+    {
+      "id": "039ee17e92a7c07c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Grá Go Deo, Grá Go Dior: Irish Front-Row Faces Share Their Guide to Dublin",
+      "url": "https://www.vogue.com/article/dior-show-dublin-irish-celebrities-front-row",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Grá Go Deo, Grá Go Dior: Irish Front-Row Faces Share Their Guide to Dublin At Friday's Dior pre-fall 2027 show, coveted seats were occupied by both established and emerging names to know in Irish entertainment, sports, and pop culture. Here, they share with Vogue their local lore, Irishisms, cúpla focal, and insights into where to get the best “pint of plain” next time you’re in the fair city."
+    },
+    {
+      "id": "fed5489665a073a0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Alden Ehrenreich Has Big Plans for LA’s Huron Station Playhouse",
+      "url": "https://www.vogue.com/article/alden-ehrenreich-has-big-plans-for-las-huron-station-playhouse",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Alden Ehrenreich Has Big Plans for LA’s Huron Station Playhouse “I want it to be work that you can watch even if you think you don’t like theater,” says Ehrenreich of the programming at Huron Station Playhouse."
+    },
+    {
+      "id": "5a477fd54a7d7a1e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "On the ‘Behemoth!’ Press Tour, Eva Victor Serves Up a Fashion Fantasia",
+      "url": "https://www.vogue.com/article/eva-victor-behemoth-press-tour-style-2026-12-04",
+      "publishedAt": "2026-12-04T21:18:40.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "On the ‘Behemoth!’ Press Tour, Eva Victor Serves Up a Fashion Fantasia Eva Victor and It-Girl whisperer Danielle Goldberg are back for round two, tapping brands big and small for the ‘Behemoth!’ press tour."
+    },
+    {
+      "id": "4249852d64a846d5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Have Yourself a Gucci Little Christmas: Shop Vogue’s Gucci Holiday Edit",
+      "url": "https://www.vogue.com/article/gucci-holiday-gifts-2026",
+      "publishedAt": "2026-12-04T21:13:11.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Have Yourself a Gucci Little Christmas: Shop Vogue’s Gucci Holiday Edit From the Italian house’s time-honored signatures to Demna’s most covetable new designs, 24 gifts for those with exceptionally good taste."
+    },
+    {
+      "id": "3e292dec08826b9d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Jonathan Anderson’s Homecoming—The Dior Designer Brings His Pre-Fall 2027 Show to Dublin",
+      "url": "https://www.vogue.com/slideshow/jonathan-andersons-homecoming-the-dior-designer-brings-his-pre-fall-2027-show-to-dublin",
+      "publishedAt": "2026-12-04T20:47:35.000Z",
+      "collectedAt": "2026-12-05T20:09:46.148Z",
+      "text": "Jonathan Anderson’s Homecoming—The Dior Designer Brings His Pre-Fall 2027 Show to Dublin Photographer Acielle Tanbetova captures the best behind-the-scenes moments from the French label’s pre-fall 2027 show in Dublin."
+    },
+    {
+      "id": "940658f9b53d9a74",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "APB Just Stitched Together the Most Gorgeous Nike Dunks of the Year",
+      "url": "https://www.highsnobiety.com/p/apb-nike-dunk-low-2026/",
+      "publishedAt": "2026-12-05T19:36:29.000Z",
+      "collectedAt": "2026-12-05T20:09:47.587Z",
+      "text": "APB Just Stitched Together the Most Gorgeous Nike Dunks of the Year APB ends 2026 on a good note with the release of its extra-textural Nike Dunk Low sneaker collaboration. Here's everything we know."
+    },
+    {
+      "id": "858a49d276c3bc16",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This 'Reverse' Nike Classic Looks Good Either Way Around",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-90-reverse-infrared/",
+      "publishedAt": "2026-12-05T11:12:00.000Z",
+      "collectedAt": "2026-12-05T20:09:47.587Z",
+      "text": "This 'Reverse' Nike Classic Looks Good Either Way Around Ahead of an expected Spring 2027 arrival, Nike reworks the familiar layout for the Nike Air Max 90 Reverse Infrared."
+    },
+    {
+      "id": "9c2ef7f71b5a068c",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "We Asked Everyone Their Favorite Song at Apple Music x Highsnobiety’s Replay Gallery",
+      "url": "https://www.highsnobiety.com/p/apple-music-replay-gallery-2026/",
+      "publishedAt": "2026-12-05T03:17:48.000Z",
+      "collectedAt": "2026-12-05T20:09:47.587Z",
+      "text": "We Asked Everyone Their Favorite Song at Apple Music x Highsnobiety’s Replay Gallery What do Jorjiana, Zeb Powell, Bktherula's playlists have in common? Turns out, they all have deeply loved comfort artists that they revealed to us in Miami."
+    },
+    {
+      "id": "673c2cfaec0f29f5",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Acne Studios Is Generational",
+      "url": "https://www.highsnobiety.com/p/acne-studios-legacy/",
+      "publishedAt": "2026-12-04T22:39:49.000Z",
+      "collectedAt": "2026-12-05T20:09:47.587Z",
+      "text": "Acne Studios Is Generational As the Stockholm-born brand celebrates its 30th anniversary, we spoke with secondhand seller Luke Fracher about the brand's decades-long relevance."
+    },
+    {
+      "id": "7feaf673b07463bb",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances",
+      "url": "https://www.highsnobiety.com/p/ald-new-balance/",
+      "publishedAt": "2026-12-04T20:38:52.000Z",
+      "collectedAt": "2026-12-05T20:09:47.587Z",
+      "text": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances Aimé Leon Dore just teamed up with an American heritage leather tannery for the very first all-leather New Balance 993. And the shoe is, like, really good."
+    },
+    {
+      "id": "e570bc3b67c0680a",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
+      "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
+      "publishedAt": "2026-12-05T10:00:13.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels Name: Free the Youth x Air Jordan 3 RetroColorway: Multi-colorSKU: IU0737-001MSRP: $225 USDRelease Date: January 22, 2027Where to Buy: Free the Youth, Nike SNKRS appFresh off its previous Air Jordan 16 collaboration, Ghanaian streetwear brand Free the Youth is reuniting with Nike to tackle Michael Jordan’s iconic Air Jordan 3 Retro. The sneaker comes fully coated in glossy black patent leather. Iridescent multicolor panels replace the Air Jordan 3’s signature elephant print overlays at the toe and heel, with matching iridescent portions at the eyelets. Crisp white contrast stitching runs throughout the upper, complementing a white tongue and two-tone black-and-white shoelaces.Bold color blocking continues across the midsole and interior. The midsole splits into pink, jade, and chlorophyll green, while the multicolor liner adds kelly green, purple, and red accents. Inside the shoe, custom-printed insoles feature an entanglement of power and audio/video cords.The Free the Youth x Air Jordan 3 Retro drops January 22 for $225 USD via Free the Youth stores and website, Nike SNKRS app, and select retailers. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f98dd60ddc51db94",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
+      "url": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
+      "publishedAt": "2026-12-05T08:00:27.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration Summary Srixon and MANORS have joined forces for \"The Lost Swing,\" a collaborative release uniting high-performance golf equipment with lifestyle apparelThe lineup features custom ZXi5+ irons bearing a limited-edition signature MANORS eighteen anywhere design, a Z-STAR DIAMOND golf ball, and an exclusive clothing collectionAccompanying the partnership is a campaign told as a modern folktale about a golfer who recovers their missing swing using the collaborative irons Srixon and MANORS have officially introduced the collaborative \"The Lost Swing\" collaboration. Announced online, the joint project brings together custom high-performance golf equipment and a dedicated collection of lifestyle apparel.Leading the equipment offering are custom Srixon ZXi5+ irons detailed with a limited-edition signature MANORS eighteen anywhere design. Completing the on-course hardware is a collaborative Z-STAR DIAMOND golf ball, arriving alongside The Lost Swing clothing collection.Supporting the release, The Lost Swing campaign unfolds as a modern folktale centered on a golfer whose swing walks out on them. Throughout the story, the collaborative set of Srixon x MANORS irons serves as the key to helping the golfer find their swing again.The collaborative collection is now available online at Srixon and MANORS. View this post on InstagramA post shared by Manors Golf (@manorsgolf) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "d6d34ecd7fb5e648",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
+      "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
+      "publishedAt": "2026-12-05T06:00:24.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\" Name: Nike Hypervenom Phantom RGN “Volt Glow”Colorway: Volt Glow/BlackSKU: IX0123-700MSRP: $300 USDRelease Date: December 2026Nike is reportedly lining up a \"Volt Glow\" edition of the Hypervenom Phantom RGN. The boot pairs a loud green upper with black accents in a Volt Glow/Black colorway, keeping the high-visibility look the Hypervenom line has been known for since it first hit the pitch.The upper is the main link to the boot's roots. Nike reportedly kept the dimpled NikeSkin construction from the original Hypervenom Phantom, the boot Neymar Jr. wore in its \"Black/Citrus\" debut colorway in 2013. That same colorway kicked off the Hypervenom's comeback in 2025, and the \"Volt Glow\" pair applies the same textured skin to a much brighter base.Underfoot, the build moves forward a generation. Instead of the original's plate, this version reportedly uses the firm-ground soleplate from the Phantom III, which places a more recent traction setup under the retro upper.The branding takes up a lot of the boot. Two oversized Swooshes anchor the design: one curls around the toe box, and the other angles back across the outer heel. Both have a snakeskin-like shimmer that catches light against the volt upper, while black accents frame the bright green and keep the overall look sharp.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "dbbb86e43622fba8",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
+      "url": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
+      "publishedAt": "2026-12-05T04:00:46.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim Summary WIND AND SEA has unveiled an eight-piece collection themed around 'The Mandalorian and Grogu'The lineup covers headwear, T-shirts, a long-sleeve, a crewneck, a hoodie and a blanket credited to Hiroto NishiNearly everything is cut from 100% cotton, while the two caps use polyester and a cotton-nylon blend WIND AND SEA is dropping its The Mandalorian and Grogu collection, an eight-piece capsule that runs from headwear to a home piece. The Japanese label keeps the palette tight, mostly black, gray, white and a few earthy tones, so the character graphics do the talking.The headwear takes two directions. The Mandalorian Helmet Cap is made from 100% polyester in gray. The Grogu Flight Cap comes in green and blends 54% cotton with 46% nylon. Both are one size.There are two short-sleeve T-shirts. The Grogu \"Come On Kid You Got This\" T-shirt comes in white or black, and the AT-RT T-shirt comes in black only. The Rotta the Hutt long-sleeve T-shirt switches to white and brown. The heavier layers follow the same material story. The AT-RT Crew Neck Sweat matches its T-shirt in black.The Grogu Blanket is the only piece with an artist credit, a collaboration with Hiroto Nishi. It comes in khaki and one size. The listing doesn't give its materials. Because it's a pre-order item, it ships separately and can't go in the same cart as the rest of the drop. Orders can't be changed or cancelled once they're placed, and sales stop when the reservation cap is reached.The WIND AND SEA x The Mandalorian and Grogu collection drops December 5 via WIND AND SEA's online store. The Hiroto Nishi Grogu Blanket is on pre-order from December 5 to December 13, and shipping is expected in late March. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "056fe25fa5a154a7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Paul Altieri Opens His Vault in New Book, ‘NOT FOR SALE’",
+      "url": "https://hypebeast.com/2026/12/paul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info",
+      "publishedAt": "2026-12-05T02:00:31.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "Paul Altieri Opens His Vault in New Book, ‘NOT FOR SALE’ Summary Bob's Watches CEO Paul Altieri unveiled NOT FOR SALE , a 368-page vintage Rolex book.It documents 134 personal watches, including rare Daytonas and Submariners, with owner stories.Printed in Italy, the clamshell-cased hardcover retails for $300 USD. Paul Altieri, founder and CEO of pre-owned luxury watch marketplace Bob’s Watches, has opened the doors to his personal vault with the release of NOT FOR SALE: A Private Collection of Vintage Rolex Watches. Spanning 368 pages, the hardcover coffee table book documents 134 vintage Rolex timepieces that the lifelong dealer chose to keep for himself rather than sell.The featured selection reflects Altieri's own tastes, his relationships with fellow collectors and decades in the trade. The common thread is where the watches came from, as Altieri explains in the book's introduction: \"Almost every watch in these pages came to me directly from its original owner or their family.\" That background turns the book into a collection of personal stories as much as a showcase of watches.Those stories are the book's main draw. A stainless steel Dato-Compax Ref. 6236 triple-calendar chronograph was found by a 14-year-old in the rough next to Pebble Beach's 14th fairway. When nobody claimed it, he traded it to his brother for a skateboard, bought it back with an eight-track player, and wore it for decades before learning in Altieri's showroom how important it was. A Ref. 6263 \"Paul Newman Panda\" Daytona from around 1972 was a gift from a wife to celebrate her husband earning his pilot's license, and decades later she surprised him by producing the original purchase papers when they sold it.Other highlights include a four-line Submariner \"Big Crown\" Ref. 6538 whose tropical dial has faded from black to warm caramel, and the black-and-gold Ref. 6241 \"John Player Special\" Daytona that Altieri chose for the cover. Not every pick is a grail. Altieri's own Submariner Ref. 16610, bought to mark the birth of his second child, is still the watch he wears every day.Altieri is clear that this isn't a buyer's guide or a look at market values, but a personal record of a collection built on passion and trust. More than ten years in the making, the book is published by Gilt Press, printed in Italy by Faenza Group and housed in a clamshell presentation case. NOT FOR SALE is available now for $300 USD through Bob's Watches' website. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "7fc215144aa837e4",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Michaël Brun: The Mastermind Behind BAYO &amp; Kodak Black's GTA VI Mixtape",
+      "url": "https://hypebeast.com/2026/12/michael-brun-interview-gta-kodak-black-bayo-10th-anniversary",
+      "publishedAt": "2026-12-04T22:30:00.000Z",
+      "collectedAt": "2026-12-05T20:09:50.645Z",
+      "text": "Michaël Brun: The Mastermind Behind BAYO &amp; Kodak Black's GTA VI Mixtape &nbsp; Read more at Hypebeast"
+    },
+    {
+      "id": "ef50fabea19c0ef9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
+      "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+      "publishedAt": "2026-12-04T21:46:36.000Z",
+      "collectedAt": "2026-12-05T20:09:50.646Z",
+      "text": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo design.Chanel's Matthieu Blazy won Designer of the Year at the Fashion Awards, and IShowSpeed launched his own footwear line Balun.Alexander McQueen Taps Virginia Burlina as Creative DirectorKering wasted little time filling the top job at Alexander McQueen, announcing Virginia Burlina less than two months after Seán McGirr's October exit. An Antwerp Royal Academy graduate, Burlina arrives from Maison Margiela, where she has led men's and women's design since October 2025, following stints at Loewe, Acne Studios, Burberry, and Dries Van Noten. She is only the second woman to helm the London house after Sarah Burton. Her hire comes amid a sweeping creative overhaul under Kering CEO Luca de Meo, which also brought Martine Rose to Balenciaga and saw Anthony Vaccarello depart Saint Laurent.Chanel's Matthieu Blazy Takes Home Designer of the Year at the 2026 Fashion AwardsMatthieu Blazy claimed the night's biggest trophy at the 2026 Fashion Awards, winning Designer of the Year for his work at Chanel. Hosted at London's Royal Albert Hall, the ceremony saw the winner address fashion students in the crowd, pushing back against industry burnout, noting he had never seen a collection improve under pressure. Elsewhere, Simone Rocha and Bottega Veneta's Louise Trotter took the British menswear and womenswear honors, Conner Ives won the Vanguard Award, Gabriel Moses earned the Trailblazer Award, and Yohji Yamamoto received Lifetime Achievement honors.Prada Group Officially Rebrands as 1913 Group to Spotlight Expanding Luxury PortfolioPrada Group is now 1913 Group, effective immediately. Named for the year the first Prada boutique opened in Milan, the corporate rebrand arrives a year after the Versace acquisition and separates the parent company from its flagship label. CMO Lorenzo Bertelli told the press that the change had long been discussed, adding that it does not signal an immediate buying spree. The numbers explain the timing: while Miu Miu has more than tripled sales since 2019 to reach 29 percent of third-quarter revenue, and Versace added 8.2 percent, the Prada brand's share recently fell fro"
     }
   ]
 }
