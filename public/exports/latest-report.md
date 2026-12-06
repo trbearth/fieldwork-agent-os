@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-05
+# Fieldwork Daily Signal — 2026-12-06
 
 Archival sportswear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -14,11 +14,11 @@ Archival sportswear is appearing across 1 independent public source.
 
 ## 2. Decorated basics
 
-**emerging · score 40 · confidence 41% · youth 57%**
+**emerging · score 40 · confidence 40% · youth 57%**
 
 Decorated basics is appearing across 2 independent public sources.
 
-2 observations · 2 independent sources · -33% seven-day velocity
+2 observations · 2 independent sources · +0% seven-day velocity
 
 - [The Sweet Charms of England’s Gingerbread House Festival](https://www.vogue.com/article/gingerbread-house-festival-lake-district-england) — Vogue, Nov 30
 - [BAJOWOO x COMME des GARÇONS "THE M1%RACLE" Is Held Together by Safety Pins](https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info) — Hypebeast, Nov 30

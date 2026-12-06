@@ -1,21 +1,21 @@
 {
   "run": {
-    "id": "2026-12-05",
+    "id": "2026-12-06",
     "mode": "live",
-    "displayDate": "DEC 05, 2026, 03:09 PM EST",
-    "generatedAt": "2026-12-05T20:09:51.911Z",
-    "itemsCollected": 34,
+    "displayDate": "DEC 06, 2026, 03:10 PM EST",
+    "generatedAt": "2026-12-06T20:10:14.671Z",
+    "itemsCollected": 29,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 29
+        "count": 30
       },
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 5
+        "count": 10
       },
       {
         "source": "Hypebeast",
@@ -51,12 +51,12 @@
       "name": "Decorated basics",
       "stage": "emerging",
       "score": 40,
-      "confidence": 41,
+      "confidence": 40,
       "youthRelevance": 57,
-      "direction": "down",
+      "direction": "flat",
       "thesis": "Decorated basics is appearing across 2 independent public sources.",
-      "whyNow": "2 mentions this week versus 3 in the prior seven-day window.",
-      "evidence": "2 observations · 2 independent sources · -33% seven-day velocity",
+      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "2 observations · 2 independent sources · +0% seven-day velocity",
       "citations": [
         {
           "title": "The Sweet Charms of England’s Gingerbread House Festival",
@@ -75,14 +75,14 @@
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "2 mentions this week versus 3 in the prior seven-day window."
+    "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
     "title": "Archival sportswear moves outward",
     "body": "If source diversity and velocity persist for two more runs, test archival sportswear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1205",
+    "code": "AUTO 1206",
     "name": "Archival sportswear",
     "thesis": "A deliberately small, evidence-checking batch built around archival sportswear.",
     "objects": [
