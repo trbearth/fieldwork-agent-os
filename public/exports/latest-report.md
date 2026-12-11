@@ -1,27 +1,16 @@
-# Fieldwork Daily Signal — 2026-12-06
+# Fieldwork Daily Signal — 2026-12-11
 
-Archival sportswear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
+Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
-## 1. Archival sportswear
+## 1. Decorated basics
 
-**emerging · score 43 · confidence 19% · youth 54%**
+**emerging · score 26 · confidence 22% · youth 46%**
 
-Archival sportswear is appearing across 1 independent public source.
+Decorated basics is appearing across 1 independent public source.
 
-1 observation · 1 independent source · +100% seven-day velocity
+1 observation · 1 independent source · -67% seven-day velocity
 
-- [Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26](https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info) — Hypebeast, Nov 30
-
-## 2. Decorated basics
-
-**emerging · score 40 · confidence 40% · youth 57%**
-
-Decorated basics is appearing across 2 independent public sources.
-
-2 observations · 2 independent sources · +0% seven-day velocity
-
-- [The Sweet Charms of England’s Gingerbread House Festival](https://www.vogue.com/article/gingerbread-house-festival-lake-district-england) — Vogue, Nov 30
-- [BAJOWOO x COMME des GARÇONS "THE M1%RACLE" Is Held Together by Safety Pins](https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info) — Hypebeast, Nov 30
+- [VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality](https://hypebeast.com/2026/12/viture-luma-cyber-ultra-xr-ar-glassescyberpunk-edgerunners-2-collectors-edition-release-info) — Hypebeast, Dec 10
 
 ## Method note
 

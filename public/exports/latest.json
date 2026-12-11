@@ -1,92 +1,66 @@
 {
   "run": {
-    "id": "2026-12-06",
+    "id": "2026-12-11",
     "mode": "live",
-    "displayDate": "DEC 06, 2026, 03:10 PM EST",
-    "generatedAt": "2026-12-06T20:10:14.671Z",
-    "itemsCollected": 29,
+    "displayDate": "DEC 11, 2026, 12:37 AM EST",
+    "generatedAt": "2026-12-11T05:37:16.430Z",
+    "itemsCollected": 54,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 30
+        "count": 29
       },
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 10
+        "count": 9
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 18
+        "count": 17
       }
     ]
   },
-  "summary": "Archival sportswear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
-    {
-      "id": "archival-sportswear",
-      "name": "Archival sportswear",
-      "stage": "emerging",
-      "score": 43,
-      "confidence": 19,
-      "youthRelevance": 54,
-      "direction": "up",
-      "thesis": "Archival sportswear is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 0 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · +100% seven-day velocity",
-      "citations": [
-        {
-          "title": "Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26",
-          "source": "Hypebeast",
-          "date": "Nov 30",
-          "url": "https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info"
-        }
-      ]
-    },
     {
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 40,
-      "confidence": 40,
-      "youthRelevance": 57,
-      "direction": "flat",
-      "thesis": "Decorated basics is appearing across 2 independent public sources.",
-      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
-      "evidence": "2 observations · 2 independent sources · +0% seven-day velocity",
+      "score": 26,
+      "confidence": 22,
+      "youthRelevance": 46,
+      "direction": "down",
+      "thesis": "Decorated basics is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 3 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · -67% seven-day velocity",
       "citations": [
         {
-          "title": "The Sweet Charms of England’s Gingerbread House Festival",
-          "source": "Vogue",
-          "date": "Nov 30",
-          "url": "https://www.vogue.com/article/gingerbread-house-festival-lake-district-england"
-        },
-        {
-          "title": "BAJOWOO x COMME des GARÇONS \"THE M1%RACLE\" Is Held Together by Safety Pins",
+          "title": "VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality",
           "source": "Hypebeast",
-          "date": "Nov 30",
-          "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info"
+          "date": "Dec 10",
+          "url": "https://hypebeast.com/2026/12/viture-luma-cyber-ultra-xr-ar-glassescyberpunk-edgerunners-2-collectors-edition-release-info"
         }
       ]
     }
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "2 mentions this week versus 2 in the prior seven-day window."
+    "reason": "1 mention this week versus 3 in the prior seven-day window."
   },
   "prediction": {
-    "title": "Archival sportswear moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test archival sportswear in a small experiment rather than treating it as a forecasted fact."
+    "title": "Decorated basics moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1206",
-    "name": "Archival sportswear",
-    "thesis": "A deliberately small, evidence-checking batch built around archival sportswear.",
+    "code": "AUTO 1211",
+    "name": "Decorated basics",
+    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
-      "Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26"
+      "VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality"
     ]
   }
 }

@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-06
+# Fieldwork Public Pulse — 2026-12-11
 
 ## 1. Quiet performance
 
@@ -13,14 +13,14 @@
 
 ## 2. Washed tailoring
 
-**emerging · score 72 · confidence 62% · youth 63%**
+**emerging · score 62 · confidence 58% · youth 61%**
 
-11 public posts · 1 network · 7-day comparison
+9 public posts · 1 network · 7-day comparison
 
 - [I have a challenge for sewing mastodon, specifically: - sewing patterns - romantic/trad goth - mensw](https://birdbutt.com/@vulgalour/117699384338582105) — Mastodon
-- [Valet 1.18 is out. Since 1.10.1: • My garments: keep your clothes, with colours picked from your own](https://mstdn.social/@flaneurscafe/117664899634624896) — Mastodon
 - [Valet 1.36 is out, a menswear colour and outfit tool: • The "tonal column" is now measured on jacket](https://mstdn.social/@flaneurscafe/117738853554361069) — Mastodon
 - [Valet 1.33. Since 1.25 the theme has been honesty about what Valet knows. Your skin is now read as a](https://mstdn.social/@flaneurscafe/117732985454614465) — Mastodon
+- [Valet 1.22 is out. New since 1.18: • Seasons: winter skin in spring, light tan in autumn, and mixing](https://mstdn.social/@flaneurscafe/117694599168921134) — Mastodon
 
 ## 3. Decorated basics
 
@@ -35,7 +35,7 @@
 
 ## Network status
 
-- **mastodon:** ready — 28 observations
+- **mastodon:** ready — 26 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.
