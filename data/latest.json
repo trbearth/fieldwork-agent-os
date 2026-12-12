@@ -1,16 +1,16 @@
 {
   "run": {
-    "id": "2026-12-11",
+    "id": "2026-12-12",
     "mode": "live",
-    "displayDate": "DEC 11, 2026, 12:37 AM EST",
-    "generatedAt": "2026-12-11T05:37:16.430Z",
-    "itemsCollected": 54,
+    "displayDate": "DEC 12, 2026, 12:34 AM EST",
+    "generatedAt": "2026-12-12T05:34:33.852Z",
+    "itemsCollected": 57,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 29
+        "count": 30
       },
       {
         "source": "Highsnobiety",
@@ -20,7 +20,7 @@
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 17
+        "count": 20
       }
     ]
   },
@@ -30,37 +30,57 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 26,
-      "confidence": 22,
-      "youthRelevance": 46,
-      "direction": "down",
+      "score": 32,
+      "confidence": 26,
+      "youthRelevance": 49,
+      "direction": "flat",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 3 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · -67% seven-day velocity",
+      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
-          "title": "VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality",
+          "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
           "source": "Hypebeast",
-          "date": "Dec 10",
-          "url": "https://hypebeast.com/2026/12/viture-luma-cyber-ultra-xr-ar-glassescyberpunk-edgerunners-2-collectors-edition-release-info"
+          "date": "Dec 11",
+          "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway"
+        }
+      ]
+    },
+    {
+      "id": "quiet-performance",
+      "name": "Quiet performance",
+      "stage": "emerging",
+      "score": 26,
+      "confidence": 20,
+      "youthRelevance": 54,
+      "direction": "flat",
+      "thesis": "Quiet performance is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
+      "citations": [
+        {
+          "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+          "source": "Hypebeast",
+          "date": "Dec 11",
+          "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
         }
       ]
     }
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "1 mention this week versus 3 in the prior seven-day window."
+    "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
     "title": "Decorated basics moves outward",
     "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1211",
+    "code": "AUTO 1212",
     "name": "Decorated basics",
     "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
-      "VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality"
+      "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway"
     ]
   }
 }

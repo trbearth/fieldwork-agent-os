@@ -4822,284 +4822,46 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-12",
+      "mode": "live",
+      "displayDate": "DEC 12, 2026, 12:34 AM EST",
+      "generatedAt": "2026-12-12T05:34:33.852Z",
+      "itemsCollected": 57,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 30
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 9
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 20
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "decorated-basics",
+          "score": 32,
+          "stage": "emerging"
+        },
+        {
+          "id": "quiet-performance",
+          "score": 26,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "768f2d67a83f6afc",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Todd Snyder Spring 2027 Menswear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/todd-snyder",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.163Z",
-      "text": "Todd Snyder Spring 2027 Menswear "
-    },
-    {
-      "id": "798544eb37666ea3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jamie Haller Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/jamiehaller",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Jamie Haller Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "42bb6d911ad85b49",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Beauty Marks: The Best Beauty Looks of the Week",
-      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-september-12",
-      "publishedAt": "2026-09-12T11:35:51.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Beauty Marks: The Best Beauty Looks of the Week From pop world tours to the Venice Film Festival and the start of New York Fashion Week: the best beauty looks of the week are going for glitz."
-    },
-    {
-      "id": "f54ee1a127a77bc8",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From Melania to Michelle: The 9/11 Memorial Ceremonies and Somber FLOTUS Fashion",
-      "url": "https://www.vogue.com/article/melania-trump-michelle-obama-9-11-memorial-ceremonies-flotus-fashion",
-      "publishedAt": "2026-09-12T11:15:55.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "From Melania to Michelle: The 9/11 Memorial Ceremonies and Somber FLOTUS Fashion Current and former first ladies of the United States gathered at ceremonies in Virginia and New York to commemorate the 25th anniversary of the terrorist attacks."
-    },
-    {
-      "id": "0a2dab1911df96a9",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Nicole Kidman and Faith Margaret Make the U.S. Open a Mother-Daughter Moment",
-      "url": "https://www.vogue.com/article/nicole-kidman-and-faith-margaret-us-open",
-      "publishedAt": "2026-09-12T10:40:52.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Nicole Kidman and Faith Margaret Make the U.S. Open a Mother-Daughter Moment From Sydney to the U.S. Open, the mother-daughter duo have been making increasingly frequent appearances together with distinctly individual wardrobes."
-    },
-    {
-      "id": "6fd64a0a1b12e8dd",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Small Bag? No Worries, Says Liana Satenstein",
-      "url": "https://www.vogue.com/article/liana-satenstein-small-bags",
-      "publishedAt": "2026-09-12T10:00:00.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Small Bag? No Worries, Says Liana Satenstein Liana Satenstein on the freedom of carrying little to nothing."
-    },
-    {
-      "id": "41a32085a38f453f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "What to Pack for Hawaii, According to a Vogue Staffer",
-      "url": "https://www.vogue.com/article/what-to-pack-for-hawaii",
-      "publishedAt": "2026-09-12T10:00:00.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "What to Pack for Hawaii, According to a Vogue Staffer Heading to Hawaii? Here’s how to pack for the sun, according to one Vogue staffer—whether you have a destination wedding or a relaxing beach vacation in the works."
-    },
-    {
-      "id": "9f7ec16691ef8172",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "You Don’t Have to Be a Lady to Dress ‘Ladylike’",
-      "url": "https://www.vogue.com/article/jalil-johnson-updated-lady",
-      "publishedAt": "2026-09-12T10:00:00.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "You Don’t Have to Be a Lady to Dress ‘Ladylike’ Jalil Johnson offers his modern interpretation of an outdated term."
-    },
-    {
-      "id": "19b5bd24f1c600e8",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "57 Thoughts I Had While Watching ‘Practical Magic 2’",
-      "url": "https://www.vogue.com/article/57-thoughts-i-had-while-watching-practical-magic-2",
-      "publishedAt": "2026-09-12T09:00:00.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "57 Thoughts I Had While Watching ‘Practical Magic 2’ I feel like Nicole and Sandra were lesbian lovers, not sisters, in the original script for this film franchise."
-    },
-    {
-      "id": "a7a69006ec47d913",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Simkhai Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/jonathan-simkhai",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Simkhai Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "1c7e5ab570dd153d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Rio Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/gypsy-sport",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Rio Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "352382426e8dd776",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Eckhaus Latta Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eckhaus-latta",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Eckhaus Latta Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "9ba001229a207040",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Nomia Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/nomia",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Nomia Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "dc6f265dd6742b6b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Yigal Azrouël Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yigal-azrouel",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Yigal Azrouël Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "144f3d1db976a598",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Kim Shui Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/kim-shui",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Kim Shui Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "f2c24dae9b056b83",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Monse Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/monse",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Monse Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "de30403913d14c01",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Attersee Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/attersee",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.164Z",
-      "text": "Attersee Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "3655e6ea7b77aa38",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Christian Cowan Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/christian-cowan",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.165Z",
-      "text": "Christian Cowan Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "52892671ca1c37c2",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Lafayette 148 New York Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/lafayette-148",
-      "publishedAt": "2026-09-12T15:17:41.000Z",
-      "collectedAt": "2026-09-12T15:19:20.165Z",
-      "text": "Lafayette 148 New York Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "fbd282107c593149",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas' Newest Boat Shoe Has Unc Status",
-      "url": "https://www.highsnobiety.com/p/adidas-originals-barreda-decode/",
-      "publishedAt": "2026-09-12T09:54:00.000Z",
-      "collectedAt": "2026-09-12T15:19:21.596Z",
-      "text": "adidas' Newest Boat Shoe Has Unc Status Tapping into prep heritage and unc-on-the-grill codes, the Three Stripes introduces the adidas Originals Barreda Decode."
-    },
-    {
-      "id": "8f9e81469aeeb0f2",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Why This Artist Built a Bootleg Chanel Store Out of Waste",
-      "url": "https://www.highsnobiety.com/p/chanel-tom-sachs/",
-      "publishedAt": "2026-09-12T13:49:42.000Z",
-      "collectedAt": "2026-09-12T15:19:21.596Z",
-      "text": "Why This Artist Built a Bootleg Chanel Store Out of Waste Tom Sachs' \"Chanel\" store is a commentary on luxury & exclusivity timed to New York Fashion Week — and we went inside for more."
-    },
-    {
-      "id": "0692d0cc56c0f43c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: Carne Bollente",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-carne-bollente",
-      "publishedAt": "2026-09-12T14:06:21.000Z",
-      "collectedAt": "2026-09-12T15:19:23.710Z",
-      "text": "New Arrivals From HBX: Carne Bollente Brand Information: Carne Bollente, led by Hijiri Endo, Theodore Famery, and Agoston Palinko, is a Paris-based brand founded in 2015. The Parisian brand is known for being \"sex-positive;\" a progressive and honest approach to sexuality that champions free expression on all facets of sex through fashion. Carne Bollente couples streetwear and sexual illustrations to boldly challenge sexual taboos that dictate our relationships. Unique in its expressionist foundations, Carne Bollente still boasts collaborations with well-known brands like Ace & Tatem, Agnes B and Undercover to name a few.Price Range: $60.00 USD - $400.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "fe4516cc69c7ad0d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The Nike Air Monarch Trades Leather for Suede in Two Gum-Soled Holiday Colorways",
-      "url": "https://hypebeast.com/2026/9/nike-air-monarch-suede-pack-ib2281-200-ib2281-001-official-images",
-      "publishedAt": "2026-09-12T10:00:33.000Z",
-      "collectedAt": "2026-09-12T15:19:23.710Z",
-      "text": "The Nike Air Monarch Trades Leather for Suede in Two Gum-Soled Holiday Colorways Name: Nike Air Monarch Suede PackColorway: Cacao Wow/Gum Medium Brown, Black/Gum Medium BrownSKU: IB2281-200, IB2281-001MSRP: $100 USDRelease Date: Holiday 2026Nike is giving the Air Monarch a material rework for Holiday 2026, rolling out a two-pair pack that moves the trainer from leather onto suede. The pack pairs a tonal brown “Cacao Wow” build with a “Black” version, and both sit on gum outsoles rather than the model's more familiar white tooling.Suede covers the majority of both uppers, which changes how the Monarch reads more than any panel reshuffle would. Where leather gives the shoe its slick, uniform sheen, the nap here absorbs light and softens the overlays, pushing a trainer built for function toward something closer to a seasonal boot finish.Colour is handled differently across the two. The Cacao Wow pair runs brown from the upper straight through the midsole, so the whole shoe holds one register until the gum tooling arrives underneath. The Black version keeps the upper and midsole dark, which lets the Gum Medium Brown outsole do the work of breaking up the block and reads as the higher-contrast of the two.What the pack does not do is touch the shape; the Monarch's bulky, layered profile is carried over as is. This release keeps the proportions the model has always had and lets the fabrication account for the difference. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "bb56e3de16b91b25",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "House of Errors Packs 1,500,000 Stitches Into the Jacket Leading \"The Paint Collection\"",
-      "url": "https://hypebeast.com/2026/9/house-of-errors-the-paint-collection-release-info",
-      "publishedAt": "2026-09-12T08:00:23.000Z",
-      "collectedAt": "2026-09-12T15:19:23.710Z",
-      "text": "House of Errors Packs 1,500,000 Stitches Into the Jacket Leading \"The Paint Collection\" Summary House of Errors has built its most detailed capsule yet around paint splatters rendered entirely in embroideryThe lead jacket carries 1,500,000 individual stitches while the matching carpenter jeans hold 1,150,000A hoodie, two caps, two knitted rugbys and a tee complete the eight-piece lineup House of Errors has released The Paint Collection, a Fall/Winter 2026 capsule in which every paint splatter is stitched rather than printed or dyed. The London label has scaled up a concept it first tested on a single hero piece from its 6 Year Anniversary collection, expanding it into a full run of garments where the artwork exists as thread.The Embroidered Paint Workwear Jacket sets the benchmark at 1,500,000 individual stitches. Beyond the embroidery, it runs a brown corduroy collar, a YKK zip and bespoke hardware developed for the capsule. The Embroidered Carpenter Jeans follow with 1,150,000 threads and the same custom hardware, putting both halves of the set above a million stitches apiece.The detail work does not stop at the splatter itself. Each paint colour is embroidered with its own contrasting pattern, worked at a scale that only becomes legible when the garment is viewed up close. From a distance the effect reads as a single splash; step closer and the surface breaks into separate textures, which is where the capsule makes its case for embroidery over a printed alternative.Around the two-piece set, the range extends to an Embroidered Paint Hoodie in Grey, two Vintage Paint Caps, a pair of Knitted Wall Paint Rugbys in Cream and Grey, and a Paint Splatter Tee.The Paint Collection is available now via House of Errors. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "4181086dd885f67f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Sacha Baron Cohen to Star in Quentin Tarantino's Debut Stage Play 'The Popinjay Cavalier'",
-      "url": "https://hypebeast.com/2026/9/sacha-baron-cohen-star-quentin-tarantino-debut-stage-play-the-popinjay-cavalier-news",
-      "publishedAt": "2026-09-12T06:00:45.000Z",
-      "collectedAt": "2026-09-12T15:19:23.710Z",
-      "text": "Sacha Baron Cohen to Star in Quentin Tarantino's Debut Stage Play 'The Popinjay Cavalier' Summary Sacha Baron Cohen will star in Quentin Tarantino’s debut West End stage play 'The Popinjay Cavalier'Co-produced by Sonia Friedman Productions and Sony Pictures Entertainment the production is set in 1830s EuropeThe swashbuckling comedy is scheduled to open at an unannounced London venue in spring 2027 Quentin Tarantino and Sacha Baron Cohen are teaming up for The Popinjay Cavalier, marking the director’s first stage play. The upcoming West End production stars Baron Cohen in the title role for his London theater debut.Produced by Sonia Friedman Productions in partnership with Sony Pictures Entertainment, the project is described by producers as a rambunctious comedy of deception and disguise inspired by grand swashbuckling epics of stage and screen. Set in 1830s Europe, the original stage story sees Baron Cohen step into the lead role.The theatrical casting comes ahead of Baron Cohen reprising his signature character in the Amazon MGM feature Ali G Who Iz I? in October. Tarantino’s move into London theater brings together two high-profile creators for an original West End debut.The Popinjay Cavalier is scheduled to open at an as-yet-unannounced West End venue in spring 2027. Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "72c2e00293bd98c6",
       "sourceId": "vogue",
@@ -5233,39 +4995,6 @@
       "text": "Threeasfour Spring 2027 Ready-to-Wear "
     },
     {
-      "id": "7e282cf1f138f54c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Elena Rybakina Wins the US Open Women’s Championship",
-      "url": "https://www.vogue.com/article/elena-rybakina-wins-the-us-open-womens-championship",
-      "publishedAt": "2026-09-12T22:58:22.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Elena Rybakina Wins the US Open Women’s Championship Elena Rybakina is the freshly crowned US Open women’s champion, beating Aryna Sabalenka, 6-4, 5-7, 6-2 in a closely fought match on Saturday."
-    },
-    {
-      "id": "32626c3cfad77ee3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "See the 1972 ‘Vogue’ Story That Inspired Anna Sui’s Dreamy Spring 2027 Collection",
-      "url": "https://www.vogue.com/slideshow/see-the-1972-vogue-story-that-inspired-anna-sui-s-dreamy-spring-2027-collection",
-      "publishedAt": "2026-09-12T22:01:05.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "See the 1972 ‘Vogue’ Story That Inspired Anna Sui’s Dreamy Spring 2027 Collection Enchanted by Howard Gardiner Cushing’s paintings, the designer went down a reseach rabbit hole."
-    },
-    {
-      "id": "561b77e17e92dc62",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Rosalía Is Simply Euphoric Right Now",
-      "url": "https://www.vogue.com/article/rosalia-is-simply-euphoric-right-now",
-      "publishedAt": "2026-09-12T22:00:46.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Rosalía Is Simply Euphoric Right Now The singer reflects upon beauty, emotions, and fragrance before the Calvin Klein New York Fashion Week party."
-    },
-    {
       "id": "b5dbbb23dfe81326",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -5275,17 +5004,6 @@
       "publishedAt": "2026-09-13T15:55:10.000Z",
       "collectedAt": "2026-09-13T15:56:22.918Z",
       "text": "Prabal Gurung Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "c789a9a104bf7c57",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "What Happens After the Runway? Inside the Best Post-Show After-Parties of NYFW",
-      "url": "https://www.vogue.com/article/best-after-show-parties-new-york-fashion-week-september-2026",
-      "publishedAt": "2026-09-12T20:53:55.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "What Happens After the Runway? Inside the Best Post-Show After-Parties of NYFW Thought the fun ended after the model walk finale? Think again. Here’s Vogue’s peek inside the buzziest after-parties of the Spring 2027 season…"
     },
     {
       "id": "647248fd54548921",
@@ -5310,28 +5028,6 @@
       "text": "John Elliott Fall 2026 Menswear "
     },
     {
-      "id": "09dbd9c524fcf32a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "All the Winners From the 2026 Venice Film Festival",
-      "url": "https://www.vogue.com/article/all-the-winners-from-the-2026-venice-film-festival",
-      "publishedAt": "2026-09-12T19:41:29.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "All the Winners From the 2026 Venice Film Festival As the glittering showcase comes to an end, here’s who walked away with the biggest prizes at the 2026 Venice Film Festival"
-    },
-    {
-      "id": "e60936bba4790a75",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Benito Skinner on Embracing “Nasty” Style—and a ’Stache Reveal!—at NYFW",
-      "url": "https://www.vogue.com/slideshow/benito-skinner-calvin-klein-new-york-fashion-week",
-      "publishedAt": "2026-09-12T19:33:45.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Benito Skinner on Embracing “Nasty” Style—and a ’Stache Reveal!—at NYFW “It takes at least five gay men to get me ready for an event,” says the Overcompensating star, who sat front row at Calvin Klein with his famous bestie Mary Beth Barone."
-    },
-    {
       "id": "ae0766077d54940c",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -5354,28 +5050,6 @@
       "text": "Anna Sui Spring 2027 Ready-to-Wear "
     },
     {
-      "id": "2e0d152d0827d8c6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "How Bardia Zeinali and Vittoria Ceretti Brought the Themes of Vogue World: Milano to Surreal Life",
-      "url": "https://www.vogue.com/article/bardia-zeinali-vittoria-ceretti-vogue-world-milano",
-      "publishedAt": "2026-09-12T18:31:25.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "How Bardia Zeinali and Vittoria Ceretti Brought the Themes of Vogue World: Milano to Surreal Life A video preview of Vogue World: Milan captures how technology assists the humanity at the heart of the creative process."
-    },
-    {
-      "id": "72f1a1631aa98761",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Bergdorf Goodman Toasted to 125 Years with a Suitably Glamorous Get-Together",
-      "url": "https://www.vogue.com/slideshow/bergdorf-goodman-125th-anniversary-celebration",
-      "publishedAt": "2026-09-12T18:16:17.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Bergdorf Goodman Toasted to 125 Years with a Suitably Glamorous Get-Together The luxury retailer took over its legendary handbag floor to celebrate its 125th anniversary with a splashy party for the books."
-    },
-    {
       "id": "a3bfc3c3bc583c37",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -5387,17 +5061,6 @@
       "text": "7 For All Mankind Spring 2027 Ready-to-Wear "
     },
     {
-      "id": "27262735674f0fa9",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Calvin Klein and Rosalía Celebrated the Return of Euphoria over Jell-o-Shots at People’s",
-      "url": "https://www.vogue.com/slideshow/rosalia-calvin-klein-euphoria-party-nyfw",
-      "publishedAt": "2026-09-12T17:03:49.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Calvin Klein and Rosalía Celebrated the Return of Euphoria over Jell-o-Shots at People’s Calvin Klein and Calvin Klein Fragrances celebrated the launch of the new iteration of Euphoria with a post-show cocktail party at People's, featuring a special appearance by campaign star Rosalía."
-    },
-    {
       "id": "18abb85519fd21a6",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -5407,17 +5070,6 @@
       "publishedAt": "2026-09-13T15:55:10.000Z",
       "collectedAt": "2026-09-13T15:56:22.918Z",
       "text": "Conner Ives Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "37e350d1bd1b7aee",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "On the Ground at the US Open, Tennis Whites and Neon Brights",
-      "url": "https://www.vogue.com/article/on-the-ground-at-the-2026-us-open-tennis-whites-and-neon-brights",
-      "publishedAt": "2026-09-12T16:00:00.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "On the Ground at the US Open, Tennis Whites and Neon Brights The 1.1 million fans on the grounds and in the stands at the 2026 US Open dressed to impress, whether they showed up in crisp white shirtdresses, neatly pleated skirts or trousers, or tops and accessories in that electric shade of tennis-ball green."
     },
     {
       "id": "4e7fc6ca14941ab1",
@@ -5453,72 +5105,6 @@
       "text": "adidas Made Slippers for Your Next Winter Hike Engineered to tackle freezing conditions without sacrificing aesthetics, the outdoor division presents the adidas Terrex Winter Slip-On COLD.RDY Boots."
     },
     {
-      "id": "43e54abf40c15abc",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas’ Furry Sambas Don’t Bite — They Skate",
-      "url": "https://www.highsnobiety.com/p/adidas-samba-skate-shoe-black-fur/",
-      "publishedAt": "2026-09-12T20:52:34.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "adidas’ Furry Sambas Don’t Bite — They Skate adidas releases a new Samba skate shoe with black fur & purple accents. Here's everything on the spooky season-worthy release."
-    },
-    {
-      "id": "696891ff204e05b3",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas’ New Ostrich-Leather Sneaker Is an Even Bigger Star",
-      "url": "https://www.highsnobiety.com/p/adidas-ultrastar-made-in-germany-ostrich-sneakers/",
-      "publishedAt": "2026-09-12T21:01:23.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "adidas’ New Ostrich-Leather Sneaker Is an Even Bigger Star adidas' Ultrastar sneaker gets another \"Made in Germany\" makeover, this time with ostrich-leather. Here's everything on the luxuriously wild release."
-    },
-    {
-      "id": "3a0ef05dd1889647",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Ultra-Ruggedized Forces Have Never Looked More Delicious",
-      "url": "https://www.highsnobiety.com/p/nike-air-force-1-gore-tex-vibram-baroque-brown/",
-      "publishedAt": "2026-09-12T20:59:49.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "Nike’s Ultra-Ruggedized Forces Have Never Looked More Delicious Nike's Air Force 1 Low GORE-TEX Vibram sneakers are back in a new \"Baroque Brown\" colorway. It's easily the tastiest version of the toughened model yet."
-    },
-    {
-      "id": "1b28f15f382e0555",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "JAIDE's Minty-Fresh Jordan Sneaker Is a Feeling",
-      "url": "https://www.highsnobiety.com/p/jaide-jordan-11-low/",
-      "publishedAt": "2026-09-12T20:58:07.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "JAIDE's Minty-Fresh Jordan Sneaker Is a Feeling The Whitaker Group's JAIDE debuts its Air Jordan 11 Low sneaker collaboration, which lands in a minty colorway. Here's everything on the release."
-    },
-    {
-      "id": "3a409fb046cff7f6",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Flyest Outdoor Boot Is Back Home for the Season",
-      "url": "https://www.highsnobiety.com/p/nike-air-max-goamdome-black-volt/",
-      "publishedAt": "2026-09-12T20:56:20.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "Nike’s Flyest Outdoor Boot Is Back Home for the Season Nike's ACG Air Max Goadome boot returns for the colder seasons in a new street-ready \"Black/Volt\" outfit."
-    },
-    {
-      "id": "b43f2e95ab22c371",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas Just Said Three Stripes, No Laces",
-      "url": "https://www.highsnobiety.com/p/adidas-adizero-evo-sl-laceless/",
-      "publishedAt": "2026-09-12T16:09:00.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "adidas Just Said Three Stripes, No Laces Reimagining its ultra-lightweight running franchise into a slip-on, the Three Stripes unveils the adidas Adizero Evo SL Laceless Collection."
-    },
-    {
       "id": "46bb63a49bb48df5",
       "sourceId": "hypebeast",
       "sourceName": "Hypebeast",
@@ -5550,39 +5136,6 @@
       "publishedAt": "2026-09-13T07:00:19.000Z",
       "collectedAt": "2026-09-13T15:56:25.863Z",
       "text": "Victor Kan Offers a First Look at His Upcoming Timberland Euro Hiker GTX Collaboration Name: Timberland By Victor Kan F26 Euro Hiker GTXSKU: TBCRelease Date: October 2026Following the opening of his Third of June storefront in NYC earlier this year, Victor Kan is continuing his 2026 momentum by teaming up with Timberland for a curated take on the classic Euro Hiker GTX. Slated for an October release, the \"Timberland Curated By Victor Kan F26\" project brings a refined, streetwear-adjacent lens to the brand's rugged outdoor heritage. The collaborative boot preserves the utilitarian DNA of the original Euro Hiker while introducing a premium, weather-ready material construction built to navigate both city sidewalks and unpredictable fall climates.As revealed in the first look images, the silhouette arrives in an earthy, color-blocked palette anchored by a smooth taupe suede upper and breathable grey mesh side panels. A rich burgundy brown suede tongue, detailed with an embossed Timberland tree logo, serves as the shoe’s visual centerpiece, offering a deep pop of color against the neutral base. Functional outdoor elements are heavily emphasized through metallic D-ring hardware, contrasting white rope laces, and a heavy-duty black rubber toe bumper that seamlessly transitions into a chunky black lug outsole. Finished with a subtle lateral GORE-TEX tag indicating a fully waterproof construction, this collaborative Euro Hiker offers a compelling blend of high-end material execution and off-road durability. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "f5705d6ca9d0d87c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "A ‘Diablo’ Animated Series Officially in Development at Netflix",
-      "url": "https://hypebeast.com/2026/9/netflix-new-diablo-animated-series-announcement-info",
-      "publishedAt": "2026-09-13T05:00:38.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "A ‘Diablo’ Animated Series Officially in Development at Netflix Summary Blizzard and Netflix announced a new animated series based on the dark fantasy Diablo franchise.Revealed by Blizzard President Johanna Faries at BlizzCon 2026, the series is set within Sanctuary.Release date is unconfirmed, but the project expands Netflix’s video game adaptation slate. Blizzard Entertainment and Netflix have officially announced that a new animated series based on the dark fantasy video game franchise Diablo is currently in development. Revealed by Blizzard President Johanna Faries during the opening keynote at BlizzCon 2026 in Anaheim, the adaptation marks a major effort to bring the iconic universe of Sanctuary into the world of episodic television.The announcement comes alongside a broader initiative by Blizzard and parent company Microsoft to expand their core gaming intellectual properties across film and television, with Faries teasing that the project is \"just the beginning\" of wider transmedia plans across Blizzard's gaming franchises.Diablo, first launched in 1996, has become a cornerstone of action RPG gaming, known for its atmospheric storytelling, dungeon‑crawling mechanics, and enduring popularity across multiple sequels. The upcoming animated adaptation is expected to draw from the franchise’s rich mythology, including the eternal conflict between the High Heavens and Burning Hells. While specific release dates have not yet been confirmed, the announcement positions the project as a major addition to Netflix’s expanding lineup of game‑to‑screen adaptations, aiming to capture both long‑time fans and new audiences with its dark, immersive world. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "8123838cb610c49d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Seiko 5 Sports Reveals the SKX SNZH in Two Sleek Colorways",
-      "url": "https://hypebeast.com/2026/9/seiko-5-sports-skx-snzh-formal-white-tweed-green-hdb004-hdb005-release-info",
-      "publishedAt": "2026-09-13T04:00:25.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "Seiko 5 Sports Reveals the SKX SNZH in Two Sleek Colorways Summary Seiko expands its 5 Sports lineup with new SKX SNZH models in \"Formal White\" and \"Tweed Green.\"Features crisp white with yellow gold accents and deep green paired with rose gold accents.Pre-orders are open now; shipping begins in October. Seiko has expanded its versatile 5 Sports lineup with two new SKX SNZH references, coming in \"Formal White\" and \"Tweed Green.\" Building on a legacy that traces back to the 1960s and the modernized 1990s SKX evolution, these new models combine everyday practical durability - including enhanced water resistance, durable crystals, and luminous hands and markers - with refined colorways. The \"Formal White\" edition delivers a clean, elevated look with its crisp white dial set against yellow gold-colored accents. In contrast, the \"Tweed Green\" model offers a richer, more distinctive visual profile by pairing a deep green dial and matching bezel with warm rose gold-colored accents.Both models continue the SKX legacy that began in the 1990s, when Seiko modernized its 1960s sports designs with enhanced durability and practicality. True to that heritage, the new releases feature strengthened crystals, luminous hands and markers, and water resistance suited for daily wear. Priced at £340 GBP (approx. $459 USD), the Seiko 5 Sports SKX SNZH “Formal White” and “Tweed Green” are now available for pre‑order through Seikoboutique.co.uk, with deliveries beginning in October. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "ebc0d57d9b617b40",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Song for the Mute and adidas Originals Revisit Heritage Icons for FW26",
-      "url": "https://hypebeast.com/2026/9/song-for-the-mute-adidas-originals-samba-og-sftm-010-sl-72-pro-sftm-011-first-look-release-info",
-      "publishedAt": "2026-09-13T02:00:43.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "Song for the Mute and adidas Originals Revisit Heritage Icons for FW26 Name: Song for the Mute x adidas Originals FW26 CollectionSKU: TBCMSRP: TBCRelease Date: October 16Where to Buy: Song for the Mute, adidasAustralian fashion label Song for the Mute and adidas Originals are reuniting for a Fall/Winter 2026 collection. Expanding on their highly successful partnership, the upcoming release continues to merge adidas' sporting DNA with Song for the Mute’s signature experimental aesthetic and \"slow design\" philosophy.This season, the collaboration spotlights two reimagined classics - the timeless Samba OG SFTM-010 and the newly introduced SL 72 PRO SFTM-011 - alongside a cohesive apparel and accessories capsule. The collection embraces a muted, monochromatic, and earthy color palette that emphasizes raw textures, material contrast, and a naturally worn, nomadic style.Taking a completely new structural approach to an iconic silhouette, the Samba OG SFTM-010 transforms the classic low-top into a versatile, deconstructed staple. The most notable feature of this iteration is its collapsible, crumpled heel, allowing the shoe to be effortlessly worn as a slip-on mule. The upper utilizes a premium mix of soft leather and suede overlays, characterized by minimalist branding and tonal stitching that outline the classic Three Stripes. Grounded by a traditional semi-translucent gum sole that honors the shoe's heritage, the Samba OG SFTM-010 will be available in three understated, earthy colorways - \"Black,\" \"Brown\" and \"Green\" - providing a sophisticated, highly wearable finish.Complementing the relaxed nature of the Samba is the SL 72 PRO SFTM-011, which introduces a modernized, heavily textured take on the vintage runner. Elevating the traditional slim profile, this model features a massive, stacked rocker midsole while the upper employs a patchwork-like construction that blends woven fabric bases with premium suede overlays. Rope laces and naturally faded finishes give the shoe an intentionally weathered, handcrafted feel, seamlessly blending high fashion with everyday utility. The SL 72 PRO arrives in \"Collegiate Green,\" \"Beige\" and \"Off White.\" To round out the footwear, the accompanying apparel line mirrors this artisanal approach, offering track tops, track pants, shorts, tees, and accessories that share the same earthy tones, relaxed fits, and meticulous attention to detail. Click here to view full gallery at Hypebeast"
     },
     {
       "id": "a7795f6357f6e175",
@@ -48615,6 +48168,633 @@
       "publishedAt": "2026-12-10T11:01:34.000Z",
       "collectedAt": "2026-12-11T05:37:15.170Z",
       "text": "'Virgil Abloh: The Codes' Retrospective Exhibition Officially Opens in New York Summary Following its Paris debut, the retrospective exhibition 'Virgil Abloh: The Codes' has opened at The Shed in New York’s Hudson YardsCo-curated by Chloe and Mahfuz Sultan from the 20,000-piece Virgil Abloh Archive, the showcase displays nearly 1,000 objects, including a Mercedes-Benz G-Wagon and Hailey Bieber’s wedding veilOpen to the public from December 10, 2026, through January 18, 2027, the exhibition offers free entry for all students and educators The Virgil Abloh Archive has officially brought Virgil Abloh: The Codes to The Shed in New York’s Hudson Yards. Originally debuting in Paris last October, the retrospective exhibition spans nearly 1,000 objects, garments, and works by the late designer, arriving as the second New York showcase honoring Abloh following 2022’s Virgil Abloh: Figures of Speech.Drawn from the 20,000-piece Virgil Abloh Archive established by his wife, Shannon, the exhibition was co-curated by Chloe and Mahfuz Sultan to reflect Abloh’s design methodology. Additional items not previously on view include a Mercedes-Benz G-Wagon and Hailey Bieber’s “Till Death Do Us Part” veil, displayed alongside video installations, original hard drives, sculptures, and large-scale shelving packed with sneakers, Louis Vuitton jeans, and traffic cones. Visitors can also interact with computers pre-programmed with digital prototypes, offering a continuation of the designer’s ideas.Highlighting Abloh’s alignment with minimalist artist Donald Judd and his community-building ethos, co-curator Chloe shared, “I think the most incredible work of Virgil’s is the way he built community, the way he created spaces for people to connect, work together, be creative, be in a room, learn from each other—often a lot of people who wouldn't necessarily find themselves in the same room, if not for V being that connector.”Virgil Abloh: The Codes is open to the public at The Shed in Hudson Yards from December 10, 2026, to January 18, 2027, with free entry for all students and educators. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f319251b5c64af47",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "8 Best Brightening Serums of 2026 to Deliver Radiant Skin",
+      "url": "https://www.vogue.com/article/brightening-serums",
+      "publishedAt": "2026-12-11T23:22:53.000Z",
+      "collectedAt": "2026-12-12T05:34:29.847Z",
+      "text": "8 Best Brightening Serums of 2026 to Deliver Radiant Skin The best brightening serums use both pigment-reducing and hydrating ingredients to lend skin a luminous look. Shop editor- and dermatologist-approved picks now."
+    },
+    {
+      "id": "f191f0d67ef567da",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Claire Foy on the Timely Messages Inscribed in Danny Boyle’s ‘Ink’",
+      "url": "https://www.vogue.com/article/claire-foy-ink-interview",
+      "publishedAt": "2026-12-11T23:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.847Z",
+      "text": "Claire Foy on the Timely Messages Inscribed in Danny Boyle’s ‘Ink’ Adapted by playwright James Graham from his Tony-winning drama of the same name, “Ink” considers how, under Rupert Murdoch, the British tabloid The Sun transformed modern journalism."
+    },
+    {
+      "id": "d0d6720cb9442f94",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Statement Earrings, Little Silk Pouches and Shimmer! What Vogue Editors Are Wearing to Their Holiday Parties",
+      "url": "https://www.vogue.com/article/vogue-editors-holiday-party-dressing",
+      "publishedAt": "2026-12-11T22:42:47.000Z",
+      "collectedAt": "2026-12-12T05:34:29.847Z",
+      "text": "Statement Earrings, Little Silk Pouches and Shimmer! What Vogue Editors Are Wearing to Their Holiday Parties What do Vogue editors wear to a holiday party? 16 editors share their go-to outfits for the festive season."
+    },
+    {
+      "id": "853c5b3339d4a706",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "We Shopped the Barneys New York Costco Partnership",
+      "url": "https://www.vogue.com/article/barneys-new-york-costco",
+      "publishedAt": "2026-12-11T22:28:02.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "We Shopped the Barneys New York Costco Partnership When rumors of a Barney New York rack at Costco began been circulating, we decided to check it out for ourselves."
+    },
+    {
+      "id": "8ae47422689bf848",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "24 Best Bluemercury Gifts for Any Beauty Lover on Your List",
+      "url": "https://www.vogue.com/article/best-bluemercury-gifts-2026",
+      "publishedAt": "2026-12-11T22:27:19.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "24 Best Bluemercury Gifts for Any Beauty Lover on Your List Shop luxury skin-care sets, fragrances, and expert-backed beauty tools by Dyson, Hourglass, Oribe, and more of the best Bluemercury gifts this season."
+    },
+    {
+      "id": "702b145f06c6771f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best of Lancôme, From Cult Classics to Modern Marvels",
+      "url": "https://www.vogue.com/article/best-lancome-products",
+      "publishedAt": "2026-12-11T22:10:44.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "The Best of Lancôme, From Cult Classics to Modern Marvels Discover the 12 best Lancôme products, from iconic Juicy Tubes and Teint Idole foundation, to beloved fragrances and innovative skin care."
+    },
+    {
+      "id": "50a07a204721f2a8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Inside British Tennis Star Cameron Norrie and Louise Jacobi’s Christmastime Wedding at Kensington Palace",
+      "url": "https://www.vogue.com/slideshow/cameron-norrie-and-louise-jacobi-wedding",
+      "publishedAt": "2026-12-11T19:04:27.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Inside British Tennis Star Cameron Norrie and Louise Jacobi’s Christmastime Wedding at Kensington Palace Seven years after a chance encounter in a New York nightclub, Cameron Norrie and Louise Jacobi celebrated their love with a sunset ceremony at Kensington Palace and a rose-strewn reception at Claridge’s."
+    },
+    {
+      "id": "6e147ba38f0df371",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Kate Middleton and Princess Charlotte Coordinate in Festive Coats With a Nod to Princess Diana",
+      "url": "https://www.vogue.com/article/kate-middleton-princess-charlotte-christmas-coats-12-11-2026",
+      "publishedAt": "2026-12-11T18:53:53.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Kate Middleton and Princess Charlotte Coordinate in Festive Coats With a Nod to Princess Diana At her annual Westminster Abbey carol service, the Princess of Wales wore a bespoke Emilia Wickstead tartan coat dress that recalled a late-’80s Princess Diana favorite."
+    },
+    {
+      "id": "dfd23239bb3facfe",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Amal Clooney Channels Jackie O for an Audience With Pope Leo at the Vatican",
+      "url": "https://www.vogue.com/article/amal-clooney-jackie-o-pope-leo-the-vatican-2026-12-11",
+      "publishedAt": "2026-12-11T17:15:20.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Amal Clooney Channels Jackie O for an Audience With Pope Leo at the Vatican Today, Amal Clooney and her husband, George Clooney, had a private audience with Pope Leo XIV at the Vatican, for which the barrister wore custom Gucci."
+    },
+    {
+      "id": "a94b5ea44ddadee5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Heirlome Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
+      "publishedAt": "2026-12-12T05:30:41.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Heirlome Pre-Fall 2027 "
+    },
+    {
+      "id": "d830119a9314525d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Ashlyn Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
+      "publishedAt": "2026-12-12T05:30:41.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Ashlyn Pre-Fall 2027 "
+    },
+    {
+      "id": "8ffe254c1f2b2fe3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "‘Dune: Part Three’ Is a Big, Overstuffed Blockbuster",
+      "url": "https://www.vogue.com/article/dune-part-three-review",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "‘Dune: Part Three’ Is a Big, Overstuffed Blockbuster Here’s the Vogue verdict on the ambitious conclusion to Denis Villeneuve’s sci-fi franchise."
+    },
+    {
+      "id": "a7b1eedbe7eff791",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "If the Shoe Fits! 15 Party Shoes for Every Holiday Alter Ego",
+      "url": "https://www.vogue.com/article/level-shoes-party-edit",
+      "publishedAt": "2026-12-11T16:58:13.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "If the Shoe Fits! 15 Party Shoes for Every Holiday Alter Ego From crystal-embellished pumps to metallic mules and sumptuous velvet slippers, shop the best party shoes for every holiday personality and festive occasion."
+    },
+    {
+      "id": "ad7cc30337c95987",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "LoveShackFancy Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
+      "publishedAt": "2026-12-12T05:30:41.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "LoveShackFancy Pre-Fall 2027 "
+    },
+    {
+      "id": "1ae7b2d7813f4661",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "I’ll Say It: I’m Jealous of Nathan Fielder and Emma Cline",
+      "url": "https://www.vogue.com/article/i-want-what-they-have-nathan-fielder-and-emma-cline",
+      "publishedAt": "2026-12-11T16:27:45.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "I’ll Say It: I’m Jealous of Nathan Fielder and Emma Cline Neither party has confirmed their relationship, but...going outside together? In December? The most romantic month of the year in New York? It is so on."
+    },
+    {
+      "id": "8c494ffb559f4c4b",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Fforme Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fforme",
+      "publishedAt": "2026-12-12T05:30:41.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Fforme Pre-Fall 2027 "
+    },
+    {
+      "id": "cbe9760ebf7efefc",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Every Prada Spring 2027 Skirt, as Seen on Celebrities",
+      "url": "https://www.vogue.com/article/prada-spring-2027-skirt-celebrity-style-tracker",
+      "publishedAt": "2026-12-11T15:52:58.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Every Prada Spring 2027 Skirt, as Seen on Celebrities When Miuccia Prada and Raf Simons sent 63 skirts down the Prada spring 2027 runway, we in the Vogue office wondered which celebrities would jockey to wear them first. Here, we track them all."
+    },
+    {
+      "id": "cfd51e67a67d7be0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 16 Best Places to Travel in 2027",
+      "url": "https://www.vogue.com/article/where-to-travel-in-2027",
+      "publishedAt": "2026-12-11T14:39:32.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "The 16 Best Places to Travel in 2027 From cliffside Tunisian hideaways and a historic Venetian hotel boom to a once-in-a-century solar eclipse in Luxor, these are the destinations inspiring Vogue editors’ itineraries for the year ahead."
+    },
+    {
+      "id": "235d4e86556701b8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Our Searches, Our Selves: What Did 2026’s Most-Searched Style Terms Say About Fashion?",
+      "url": "https://www.vogue.com/article/most-searched-fashion-2026",
+      "publishedAt": "2026-12-11T14:38:11.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "Our Searches, Our Selves: What Did 2026’s Most-Searched Style Terms Say About Fashion? Data from eBay, The RealReal, Depop, and Google reveal what fashion buzzwords we've been searching for this year."
+    },
+    {
+      "id": "a3b64e3bedfc8d83",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Spring 2027 Jewelry Trends to Shop Next Season",
+      "url": "https://www.vogue.com/article/spring-2027-jewelry-trends",
+      "publishedAt": "2026-12-11T14:01:44.000Z",
+      "collectedAt": "2026-12-12T05:34:29.848Z",
+      "text": "The Spring 2027 Jewelry Trends to Shop Next Season Designers have spoken: Beaded necklaces, starburst earrings, brooches, and shoulder dusters are the jewelry trends to embrace for spring 2027."
+    },
+    {
+      "id": "d0dabde2a146f473",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "PhotoVogue MENA Panorama | The Shortlist",
+      "url": "https://www.vogue.com/article/photovogue-mena-panorama-or-the-shortlist",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "PhotoVogue MENA Panorama | The Shortlist PhotoVogue is proud to present the shortlist of 75 artists selected for MENA Panorama, our regional Open Call dedicated to discovering and celebrating photographers and video makers connected to the Middle East and North Africa."
+    },
+    {
+      "id": "c15a8fe152b90e74",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Lady Gaga Revealed Her Surprise ‘Witcher 4’ Role in Full Vampire Glam",
+      "url": "https://www.vogue.com/article/lady-gaga-revealed-her-surprise-witcher-4-role-in-full-vampire-glam-2026-12-11",
+      "publishedAt": "2026-12-11T13:27:51.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Lady Gaga Revealed Her Surprise ‘Witcher 4’ Role in Full Vampire Glam For a surprise appearance at the Game Awards, Lady Gaga channeled her bloodthirsty character in “The Witcher 4.”"
+    },
+    {
+      "id": "38e9f8a48340df0c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Inside the Season’s Chicest Holiday Parties",
+      "url": "https://www.vogue.com/article/december-fashion-holiday-parties",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Inside the Season’s Chicest Holiday Parties December is here—which means the invitations are stacking up as fast as the shopping bags. The party circuit is in full holiday mode on both coasts, with festive pop-up markets, fundraisers, tree-lighting soirées, and more. Here’s Vogue’s glimpse inside the buzziest nights out of the month."
+    },
+    {
+      "id": "9c0575b3ec71f982",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Move Over Mistletoe—The Hottest Holiday Decoration This Year Is Pomegranates",
+      "url": "https://www.vogue.com/article/pomegranates-holiday-decorating-trend",
+      "publishedAt": "2026-12-11T11:11:04.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Move Over Mistletoe—The Hottest Holiday Decoration This Year Is Pomegranates From candlelit dinner parties to the Chanel runway, designers and florists are trading traditional holly and pine for this ancient symbol of festive maximalism."
+    },
+    {
+      "id": "ffd807efd2417238",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Escape the Winter Blues and Book an Airbnb in Australia",
+      "url": "https://www.vogue.com/article/best-airbnbs-in-australia",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Escape the Winter Blues and Book an Airbnb in Australia Headed down under this winter? The best Airbnbs in Australia offer something for everyone—from city stays to remote homes surrounded by nature."
+    },
+    {
+      "id": "57ecbe05773abf46",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Phil Oh’s Favorite Street Style Photos of 2026",
+      "url": "https://www.vogue.com/slideshow/phil-ohs-2026-in-photos",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Phil Oh’s Favorite Street Style Photos of 2026 With the year winding down, we asked Phil Oh to look through his catalogue of street style photos and pick his favorites."
+    },
+    {
+      "id": "79d3d3c117d24663",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "10 Runway-Inspired Party-Outfits to Try This Holiday Season",
+      "url": "https://www.vogue.com/article/runway-inspired-holiday-party-outfits",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "10 Runway-Inspired Party-Outfits to Try This Holiday Season Too many invites, nothing to wear? Allow these ten runway-inspired looks to serve as the blueprint for your next look. Expect velvet, satin, fringe, and more!"
+    },
+    {
+      "id": "fce949e6951fd535",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next?",
+      "url": "https://www.vogue.com/article/beauty-dealmakers-are-done-overpaying-for-hype-whats-next",
+      "publishedAt": "2026-12-11T10:30:00.000Z",
+      "collectedAt": "2026-12-12T05:34:29.849Z",
+      "text": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next? Beauty dealmaking slowed in 2026, and the brands caught in the middle are paying the price. Investors and executives explain what’s replaced the boom-era premium on buzz, and what that means for 2027."
+    },
+    {
+      "id": "cea5a9d6d23182e0",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas' New Flashy Samba Is Kicking Up a Little Skatepark Dust",
+      "url": "https://www.highsnobiety.com/p/adidas-samba-adv/",
+      "publishedAt": "2026-12-12T01:05:00.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "adidas' New Flashy Samba Is Kicking Up a Little Skatepark Dust Meet the adidas Samba ADV, a skate-ready take on the iconic terrace sneaker, featuring a special-edition design with skateboarder Gui Silva."
+    },
+    {
+      "id": "79a41310c4cfa907",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This Rivian Gift Guide Outfits All of Life’s Side Quests",
+      "url": "https://www.highsnobiety.com/p/rivian-gift-guide/",
+      "publishedAt": "2026-12-11T21:28:45.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "This Rivian Gift Guide Outfits All of Life’s Side Quests Ahead of the 2026 holiday season, Rivian is rolling out a slate of products ideal for anyone in your life who’s perpetually planning a much-needed getaway."
+    },
+    {
+      "id": "be440371119498a9",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "“It Was Never Our Idea. It Was Virgil’s:” How an Unrealized Collab Came to Life",
+      "url": "https://www.highsnobiety.com/p/virgil-mcintosh-mt5-turntable-jim-mollica-the-codes/",
+      "publishedAt": "2026-12-11T18:50:22.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "“It Was Never Our Idea. It Was Virgil’s:” How an Unrealized Collab Came to Life McIntosh President Jim Mollica on transforming a letter from Virgil into a turntable."
+    },
+    {
+      "id": "3027662d0cf4edb0",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Highsnobiety’s Holiday Party Had a Drake Singalong, Hot People, and Lots of Moët",
+      "url": "https://www.highsnobiety.com/p/highsnobiety-the-society-archive-holiday-party-walkers-brat-star-drake/",
+      "publishedAt": "2026-12-11T18:35:20.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "Highsnobiety’s Holiday Party Had a Drake Singalong, Hot People, and Lots of Moët Brat Star performed and Jack Harlow spectated as a downtown creative set snacked on sliders and drank champagne."
+    },
+    {
+      "id": "4af630be5e11bfaa",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas' Daring New Basketball Sneaker Is a Hard(en) Act to Follow",
+      "url": "https://www.highsnobiety.com/p/adidas-harden-volume-11/",
+      "publishedAt": "2026-12-11T17:49:51.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "adidas' Daring New Basketball Sneaker Is a Hard(en) Act to Follow Meet the adidas Harden Volume 11, James Harden's latest signature basketball sneaker, bringing bold style and court-ready performance to the hardwood."
+    },
+    {
+      "id": "485aa74a06824b4c",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Our Staff & Friends Give Really Good Gifts, Here’s Proof.",
+      "url": "https://www.highsnobiety.com/p/our-staff-and-friends-give-really-good-gifts-heres-proof/",
+      "publishedAt": "2026-12-11T17:14:58.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "Our Staff & Friends Give Really Good Gifts, Here’s Proof. From travel-sized fragrance sets to luxury stationary, perfect jeans & scandalous memoirs, here's what Highsnobiety's staff & contributors are gifting this year."
+    },
+    {
+      "id": "a372b75c9011a3cc",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
+      "url": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
+      "publishedAt": "2026-12-11T19:29:23.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town? A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer."
+    },
+    {
+      "id": "d442fd406591cdbd",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This Art Director Just Wants To Dress Like a \"Sopranos\" Extra",
+      "url": "https://www.highsnobiety.com/p/chris-luu-models-own/",
+      "publishedAt": "2026-12-11T16:49:04.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "This Art Director Just Wants To Dress Like a \"Sopranos\" Extra Skater, model, and designer Chris Luu talks about his Paulistano chair, his favorite pants, and his favorite Aussie menswear stores."
+    },
+    {
+      "id": "171e428e6aba6ea1",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-1000-oat/",
+      "publishedAt": "2026-12-11T11:22:01.000Z",
+      "collectedAt": "2026-12-12T05:34:31.204Z",
+      "text": "Nike Serves Up a Bowl of 3D-Printed Oatmeal The Air Max 1000 has been built out in several generations. Refining the sculptural blueprint for better wearability, Nike drops the Nike Air Max 1000.3 Oat."
+    },
+    {
+      "id": "971c35df1c00282f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "UNIQLO and Pokémon Link up for a Pokécology-Inspired UT Capsule Collection",
+      "url": "https://hypebeast.com/2026/12/uniqlo-and-pokemon-link-up-for-a-pokecology-inspired-ut-capsule-collection",
+      "publishedAt": "2026-12-12T04:00:47.000Z",
+      "collectedAt": "2026-12-12T05:34:32.601Z",
+      "text": "UNIQLO and Pokémon Link up for a Pokécology-Inspired UT Capsule Collection Summary UNIQLO UT and Pokémon reconnect for a 10-piece graphic T-shirt collection for SS27.Designs feature Pikachu, Gengar, Ditto, Eevee evolutions, Dragonite and Mega Lucario Z in a \"Pokécology\" aesthetic.Releasing in Japan in late April 2027. UNIQLO has unveiled an early preview of its upcoming Pokémon UT graphic T-shirt collection. Following the second drop earlier this year that celebrated Pokémon’s 30th anniversary through archival watercolor and Game Boy pixel-art graphics, Uniqlo is shifting focus toward \"Pokécology\" for its latest drop.The 10-piece capsule splits evenly between five adult and five kids' silhouettes, allowing fans of all ages to coordinate looks. Adult styles lean heavily into original Kanto-era favorites and biological quirks, highlighting Pikachu, Gengar, Ditto transforming into Psyduck, the symbiotic evolution of Slowpoke, Slowbro, and Shellder, and a silhouette graphic mapping Eevee’s eight evolutionary branches.Meanwhile, the children's lineup pairs matching Eevee evolution silhouettes and Pikachu with newer Pokédex additions and dramatic species interactions. Highlights include Dragonite, Mega Lucario Z from Pokémon Legends: Z-A, and a playful pairing of Corviknight and Tinkaton referencing their rivalry in Pokémon Scarlet and Violet.Adult tees will span sizes XS through 4XL at ¥1,990 JPY (approx. $12 USD), while kids' styles will run in sizes 100 to 160 cm for ¥990 JPY (approx. $6USD). The Pokémon x UNIQLO UT SS27 capsule collection is slated to launch in Japan in late April 2027 via UNIQLO retail stores and online. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "c4b959ff715d8cf0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Breguet Welcomes the Year of the Goat With a Jade and Mother-of-Pearl Classique 7155",
+      "url": "https://hypebeast.com/2026/12/breguet-classique-7155-year-of-the-goat-edition-lunar-new-year-chinese-new-year-2027-7155bh-55-996-08release-info",
+      "publishedAt": "2026-12-12T02:00:19.000Z",
+      "collectedAt": "2026-12-12T05:34:32.601Z",
+      "text": "Breguet Welcomes the Year of the Goat With a Jade and Mother-of-Pearl Classique 7155 Summary Breguet unveils the 28-piece Classique 7155 Chinese New Year 2027 in 18K Breguet gold.Features a green jade and mother-of-pearl marquetry dial with a hand-engraved gold goat.Powered by the ultra-thin 2.4mm Calibre 502.3 with a customizable rotor. Ahead of the 2027 Lunar New Year, Breguet has unveiled a poetic timekeeping tribute to the Year of the Goat: the Classique 7155 Year of the Goat Edition.Limited to 28 individually numbered pieces worldwide, the timepiece celebrates the upcoming zodiac by uniting classical Swiss dress watch proportions with intricate métiers d'art craftsmanship. Housed in a refined 38mm round case crafted from proprietary 18K Breguet gold, the watch embodies understated elegance while honoring traditional Chinese cultural symbolism.Spotlighted on the face of the timepiece is a richly textured artistic dial executed in marquetry of green jadeite and luminous white mother-of-pearl, forming a serene, rolling landscape around a sculpted, hand-engraved 18K Breguet gold goat appliqué. Framing the pastoral composition are twelve cabochon hour markers, classic Breguet Arabic numerals, and signature open-tipped Breguet gold hands for the hours and minutes. Every detail on the dial emphasizes depth and luminosity, pairing the organic sheen of natural gemstones with the warm, bespoke hue of Breguet's signature alloy.Its bezel and caseband are also hand-guilloched with a Chinese water-ripple pattern. The same ripple pattern is repeated on the hand-guilloched gold rotor visible through the sapphire caseback. That rotor powers the self-winding Calibre 502.3, which at just 2.4mm thick, is one of the thinnest movements Breguet has made.Designed and built in-house, the timepiece comes on a green alligator strap with an 18k Breguet gold pin buckle, in a gray box lined with Alcantara and marked with the Chinese character for goat. Priced at 83,500 CHF (approx. $97,684 USD), each of the 28 pieces is numbered and hand-engraved on the caseback. For more information regarding the Breguet Classique 7155 Year of the Goat Edition, head over to Breguet's official website. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "4e5bb591eba19d1f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
+      "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway",
+      "publishedAt": "2026-12-11T23:48:40.000Z",
+      "collectedAt": "2026-12-12T05:34:32.601Z",
+      "text": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway At Vivienne Westwood’s first runway show in Latin America, the dancers had the floor before the models did. On December 10, the British house presented its Spring/Summer 2027 co-ed collection in Mexico City’s Plaza de la República, with the Monumento a la Revolución looming above. La Mexicana, Compañía de Danza Folklórica opened with the Jalisco section of \"Solo Entre Todos\" and \"El Principio\", pairing folkloric dance with contemporary movement as the company marked its 25th anniversary. Under creative director Andreas Kronthaler, the collection took notable cues from a summer spent indoors. Deckchair stripes and bunches of grapes gave the prints a sun-filled familiarity, while pastel tartans softened one of the house’s most recognizable patterns. Traditional suits shared the runway with lopsided, baroque cuts, and hidden corsets cinched short dresses while leaving necklines free. Elsewhere, loose-knit hemp, sheer georgette and Cluny lace kept the clothes easy and breezy for the warmer months ahead. Black set the tone for eveningwear, while pearl white ran through a selection of made-to-order and archival pieces. Couture and treasured gowns shared the lineup with embellished corsets, which walked alongside the season’s shortest hems and a decorated finale wedding gown. Off the runway, Mario Arturo Aguilar Gutiérrez, a third-generation artisan from Iztacalco, gave the Westwood orb a larger-than-life reimagination in a blossoming floral font. Mexico City supplied the hands that remade the house emblem, the dancers who opened the show and, with Mariachi Tenampa playing the finale, the musicians who had the last word.Swipe above for a closer look at the key looks shown during Vivienne Westwood's Mexico City SS27 runway show. View this post on InstagramA post shared by Hypebeast Latinoamérica (@hypebeastlatam) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "78fbe918ebd72bd0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "MF DOOM's \"All Caps\" Powers the Latest 'Avengers: Doomsday' Teaser",
+      "url": "https://hypebeast.com/2026/12/mf-dooms-all-caps-in-new-avengers-doomsday-teaser",
+      "publishedAt": "2026-12-11T23:40:52.000Z",
+      "collectedAt": "2026-12-12T05:34:32.601Z",
+      "text": "MF DOOM's \"All Caps\" Powers the Latest 'Avengers: Doomsday' Teaser Summary Marvel's newest 'Avengers: Doomsday' teaser pays homage to MF DOOM, running a Doctor Doom montage over Madvillain's \"All Caps\" and ending with \"IN ONE WEEK, DOOM ARRIVES.\"It's not the first nod: fans spotted a Latveria memorial reading \"Beloved Son — Malachi von Doom\" in an earlier TV ad, and MF DOOM built his persona around a mask inspired by Doctor Doom.Robert Downey Jr. returns as the villain in the first Avengers film since Endgame, directed by the Russo Brothers, hitting theaters worldwide December 18. Marvel is paying homage to the late MF DOOM. The newest Avengers: Doomsday teaser, released on December 11, runs a 16-second Doctor Doom montage over Madvillain's 2004 track \"All Caps,\" ending with a title card that reads: \"IN ONE WEEK, DOOM ARRIVES.\"Doomsday is the first Avengers film since 2019’s Endgame, which closed out the Infinity Saga and became one of the highest-grossing films ever. Now the MCU's next chapter kicks off with Robert Downey Jr., the man who spent a decade as Tony Stark, returning as its biggest villain. Steering the Avengers’ comeback are the Russo Brothers, Anthony and Joe, the duo behind Captain America: The Winter Soldier, Civil War, Infinity War and Endgame, widely seen as the franchise's peak. They're back for the sequel, and they know exactly what they're doing with the Easter eggs.It's not the first MF DOOM nod. In late November, fans spotted a shot in the film’s TV ad of Steve Rogers kneeling at a stone memorial in Latveria that reads \"Beloved Son — Malachi von Doom.\" Malachi isn't one of Doctor Doom's sons in traditional comic book lore, which made the inscription stand out immediately to fans, though Marvel hasn't confirmed the connection. The link runs deep as MF DOOM, born Daniel Dumile, built his whole persona around a mask inspired by Marvel's Doctor Doom, and he debuted solo with Operation: Doomsday in 1999.Avengers: Doomsday hits theaters worldwide on December 18. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "003bd03d9fccdee6",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+      "publishedAt": "2026-12-11T21:51:52.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News SummaryLouis Vuitton opened its largest store in Hong Kong and BEAMS PLUS debuted a permanent LA shop.Virgil Abloh: The Codes opened in New York, and the 2027 Met Gala named its co-chairs.Dior highlights Irish craft in Dublin, while Princess Diana’s “Revenge Dress” hits $7.2M at auction.Dior Celebrates Irish Savoir-Faire and Heritage for Fall 2027Jonathan Anderson turned his gaze home to Ireland for Dior’s Fall 2027 collection, which was presented at Trinity College Dublin on December 4. Merging his own Irish roots with Christian Dior’s legacy, Anderson enlisted historic mills and home-based artisans across Ireland to craft the collection with the maison. The lineup featured Donegal tweed from Magee 1866, beat-linen from William Clark & Sons, and Deer Park Knitwear alongside shamrock and clover motifs on the Lady Dior bag. Notably, Irish crochet lace, requiring nearly 900 hours of work, grounded the presentation in regional handicraft.'Virgil Abloh: The Codes' Retrospective Exhibition Officially Opens in New YorkFollowing its October debut in Paris, Virgil Abloh: The Codes is now open at The Shed in New York’s Hudson Yards. Co-curated by Chloe and Mahfuz Sultan from the 20,000-piece Virgil Abloh Archive established by his wife, Shannon, the retrospective marks the city’s second major showcase honoring the late designer after 2022’s Figures of Speech. Tracing Abloh’s design methodology, approximately 1,000 garments, objects, and works are on view, including Hailey Bieber’s wedding veil and a Mercedes-Benz G-Wagon. The exhibition runs through January 18, 2027, with free admission for all students and educators.Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson to Co-Chair the 2027 Met GalaThe Metropolitan Museum of Art has tapped Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson to co-chair the 2027 Met Gala alongside Anna Wintour. Scheduled for Monday, May 3, 2027, the annual fundraiser celebrates The Costume Institute’s spring exhibition, extraORDINARY: Fashion and the Poetics of the Everyday. The show examines how designers elevate familiar garments and commonplace materials through construction, craft, and conceptual ingenuity. Guests will interpret the theme through a newly announced “Simply Extraordinary” dress code.Louis Vuitton Unveils Its Biggest Store in the World With 'Visionary Journeys Hong Kong'Louis Vuitton is opening it"
+    },
+    {
+      "id": "76e6de7318cd5e8e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Come Along With Me: All Your Favorite Artists’ Favorite Inspirations Linked at Instagram’s ‘Saved By’ Gallery",
+      "url": "https://hypebeast.com/2026/12/come-along-with-me-all-your-favorite-artists-favorite-inspirations-linked-at-instagrams-saved-by-gallery",
+      "publishedAt": "2026-12-11T18:00:51.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "Come Along With Me: All Your Favorite Artists’ Favorite Inspirations Linked at Instagram’s ‘Saved By’ Gallery Doing something “for the gram” has come to be a kind of proverbial shorthand. Even more so when in Miami. If you’ve ever hit South Beach in December, when the art world makes its annual pilgrimage to Florida, you’re likely no stranger to the installations and larger-than-life experiences that give Art Week its reputation. But the final artwork is only one part of the picture.The unseen, untold creative process behind some of the world’s most influential creatives took over Paradise Plaza last week, courtesy of Saved By, Instagram’s latest exhibition. For the gallery, the platform invited the likes of Nadia Lee Cohen, Willy Chavarria, Tyrell Hampton, Yaeji, Raul Lopez, Pat McGrath, to name a few, to open their personal archives for a rare look at the references and rabbit holes behind their work. I got the chance to experience the show firsthand, and left with a few new obsessions.Life as an editor can put you in a front-row seat on the runway, but more often than not, it’s the unfiltered look into the creative process – the niche interests and unexpected inspirations – that take the cake. We tend to imagine inspiration as it strikes in the studio. Truth is, the image flickering past my feed during a morning commute, or late-night scrolls alone in the kitchen, can be just as key.As it turns out, that curiosity was the same “aha moment” behind Saved By, says Vivian Odior, Meta’s Global Head of Marketing: “The more we talked to artists and makers — people who really put things out into the world — the more we heard that Saved, and Instagram, became a home for the things they eventually built. That's a story we really want to tell.”The space itself was envisioned as a real-life moodboard, with a large-scale installation of cascading, oversized prints and screens cutting through the center. Among the opening shots was a menagerie of Polly Pocket stilettos by Seoul-based designer Yi Young Yeoung, saved by photographer Sophia Wilson; and a gritty VHS-shot close-up by Sheet Noise, the curator for Henri Alexander Levy’s Parisian Anti Public Library, hailing from Willy Chavarria.The references themselves were compelling in range, spanning art, design, fashion, music, and even memes. It’s a testament to the current state of creativity, unbounded by medium, discipline, and industry. The Saves I’m stealing include works by New York artists Taylor Simmons and De"
+    },
+    {
+      "id": "e5b8c363189816f8",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "British Rapper JD Cliffe on What It Takes to Be Unpredictable in Music",
+      "url": "https://hypebeast.com/2026/12/end-salomon-acs-pro-jd-cliffe-interview",
+      "publishedAt": "2026-12-11T14:58:29.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "British Rapper JD Cliffe on What It Takes to Be Unpredictable in Music There aren’t many artists capable of blending indie rock with grime. JD Cliffe, however, is making it his musical identity. Heralded as the UK’s first “grindie” artist, JD Cliffe has pioneered the newly coined genre through singles like “BUSS YOUR HEAD,” “Bad Company” and one of his biggest tracks this year, “WAY U MOVE,” which sampled BodyRockers’ 2005 hit “I Like The Way You Move.” Having surpassed one million streams on Spotify, the single has ignited a widespread appetite for noughties-inspired music – something the breakthrough rapper is set on fulfilling.A large part of JD Cliffe’s signature sound comes down to his upbringing in London. From witnessing the rise of grime and indie music, the rapper’s taste became a melting pot of genres, which he went on to channel into his own music. “I like the idea of bringing worlds together that might not traditionally sit next to each other,” he said to Hypebeast. “It's about making music that feels energetic, unpredictable and doesn't really fit into one clear category.”In an intimate campaign celebrating the launch of END.’s latest collaboration with Salomon, JD Cliffe shares a glimpse into his story as an artist. The film, shot by Fonzie Jones, is split into three chapters, highlighting the influence, expression and journey behind his career. With the new ACS Pro inspired by the duality of the outdoors and city, the visuals draw a parallel between the rapper’s journey and the sneaker’s overarching spirit of exploration. “I like the balance between technical, functional pieces and way more expressive styling. There's something interesting about taking a model traditionally associated with the outdoors and putting it into an everyday streetwear context,” he reflected on the sneaker. Read the exclusive interview with JD Cliffe below. Hypebeast: Tell us a bit about how exploration shapes your creative process. JD Cliffe: Exploration shapes my creativity in a bunch of ways. A lot of my ideas come from just being outside and taking in what's happening around me. I don't really like putting myself in a box creatively. I think some of my best ideas come when I'm doing something completely unrelated to music. The new campaign takes place across contrasting locations. What unexpected places do you go to for inspiration? Late-night chicken spots, the night bus, being on the tube. There's something really inspiring about everyday life in London. You s"
+    },
+    {
+      "id": "ce8d05dbfe7e8627",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Bentley Unveils the TORCAL and Limited-Edition TORCAL FRGMT COMMISSION in Japan",
+      "url": "https://hypebeast.com/2026/12/bentley-hiroshi-fujiwara-torcal-interview",
+      "publishedAt": "2026-12-11T14:37:40.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "Bentley Unveils the TORCAL and Limited-Edition TORCAL FRGMT COMMISSION in Japan Last month, British luxury automaker Bentley unveiled its first-ever all-electric vehicle, the TORCAL. At the launch event in Tokyo, Japan, the brand also premiered footage of the TORCAL FRGMT COMMISSION, a bespoke model designed by newly appointed Global Brand Ambassador Hiroshi Fujiwara. The day marked both a bold step into electrification for the marque and the debut of a limited-edition model infused with the perspective of FRGMT.The TORCAL serves as a four-door SUV with a broad yet sleek silhouette. Measuring approximately five meters in length, it houses Bentley’s first all-electric powertrain, delivering a maximum output of 888 PS, peak torque of 1,350 Nm, and a 0–100 km/h sprint in 2.9 seconds. It offers a maximum range of around 600 km and supports rapid charging up to 400 kW. Yet what left the strongest impression at the event was the discussion around “how to design an electric vehicle as a true Bentley.” During the design presentation, the team explained that while many modern EVs can feel like electronic appliances, Bentley has always built cars that stir emotion. Preserving that distinct character in the electric era was a central challenge in its development.That philosophy is immediately apparent in the car’s profile. The design began from the side view: large wheels, balanced body-to-cabin proportions, a short front overhang, and an elongated bonnet line which come together to create proportions unmistakably recognizable as a Bentley. Up front, the grille — though no longer functionally required for an EV — remains as the face of the brand, reinterpreting the spirit of the iconic Continental GT for the modern era.At the rear, a tapered cabin and muscular haunches create a poised stance that appears to store energy even at a standstill, a form the design team calls the “Resting Beast.” A diamond motif runs continuously from the grille through the lamps and into the interior, unifying the entire vehicle.Inside, cutting-edge technology isn’t flaunted through an excess of screens. The dashboard incorporates Bentley’s signature wing-inspired architecture, with clean surfaces highlighting the tactile richness of leather, wool, wood, and aluminum. Physical switches are retained on the center console and steering wheel, valuing both digital clarity and mechanical tactility. New material options are also introduced, including automotive merino wool developed in partners"
+    },
+    {
+      "id": "85985c89b9b50309",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Maserati Charts Its Next Era With the Tridente Concept and a Resurrected Levante",
+      "url": "https://hypebeast.com/2026/12/maserati-tridente-concept-emotional-modernity-levante-2028",
+      "publishedAt": "2026-12-11T09:51:06.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "Maserati Charts Its Next Era With the Tridente Concept and a Resurrected Levante Summary Maserati unveils the Tridente gull-wing concept alongside a revived 2028 Levante SUV.Both models showcase tactile “Emotional Modernity” styling and Nettuno V6 power.Italian craftsmanship anchors the lineup alongside Chinese EV partnerships. Unveiled in Modena to celebrate the centenary of its iconic emblem, Maserati’s Tridente concept establishes a bold new design language dubbed “Emotional Modernity”. Rejecting screen-heavy interiors, the monolithic four-seat coupé treats technology as a subtle enhancer, placing sculptural form and tactile craftsmanship first. An unconventional four-door gull-wing layout opens into a warm russet leather cabin inspired by Giorgetto Giugiaro’s 1971 Boomerang, where turning a mechanical key deploys flush side mirrors and a retractable display. Finished in hand-applied, three-layer Blu Nettuno paint, the exterior pairs solid-milled Trident badges and airbrushed red rear extractors, honoring the marque’s 1926 Targa Florio victory, with founder Alfieri Maserati’s signature milled into the side sill. Underpinning the concept is a F1-derived V6 Nettuno with all-wheel drive, alongside confirmation of a forthcoming V8 Nettuno for limited Bottega Maserati builds.Maserati is reviving the Levante flagship SUV for 2028 to spearhead its return to the luxury E-segment and more than double global market coverage. Built on an evolved platform architecture, the next-generation model sharpens its stance with a shark-nose front fascia, sculpted fenders, muscular haunches, slim lighting signatures, and a tilting central touchscreen. Alongside a Nettuno twin-turbo V6 hybrid powertrain, upcoming pure electric and range-extended variants are going to be made in collaboration with Chinese manufacturers, while Modena and Cassino remain central to Maserati’s Italian engineering and craftsmanship. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "03688015d8b170e4",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "'Dune: Part Three' Debuts With a 78% Rotten Tomatoes Score Ahead of Theatrical Release",
+      "url": "https://hypebeast.com/2026/12/dune-part-three-debuts-78-percent-rotten-tomatoes-score-ahead-of-theatrical-release",
+      "publishedAt": "2026-12-11T09:45:17.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "'Dune: Part Three' Debuts With a 78% Rotten Tomatoes Score Ahead of Theatrical Release Summary Denis Villeneuve’s 'Dune: Part Three' has debuted with a 78% score on Rotten Tomatoes based on 89 critic reviewsWhile ranking below 'Dune' (83%) and 'Dune: Part Two' (92%), the finale still more than doubles David Lynch’s 1984 adaptation (36%) and outpaces HBO’s 'Dune: Prophecy' (64%)Starring Timothée Chalamet, Zendaya, Anya Taylor-Joy, and Robert Pattinson, the film arrives in theaters on December 18, 2026 Denis Villeneuve’s Dune: Part Three has debuted with a 78% critics' score on Rotten Tomatoes ahead of its theatrical release. Based on 89 reviews, the rating marks the lowest score in Villeneuve’s sci-fi trilogy—trailing 2021’s Dune (83%) and 2024’s Dune: Part Two (92%), as well as 2003’s Frank Herbert's Children of Dune (80%)—while still more than doubling David Lynch’s 1984 version (36%) and surpassing HBO’s Dune: Prophecy (64%).Described by Villeneuve as a “free adaptation” of Frank Herbert’s novel Dune: Messiah—opening with a 15-minute battle sequence—the finale has drawn praise for its visual spectacle, Hans Zimmer’s score, and performances from Timothée Chalamet, Zendaya, Anya Taylor-Joy, and Robert Pattinson as Scytale. However, some critics noted that compressing major book beats affects dialogue and emotional depth, particularly surrounding Zendaya’s Chani.Rounding out the cast are Jason Momoa, Javier Bardem, Rebecca Ferguson, Charlotte Rampling, Ida Brooke, and Nakoa-Wolf Momoa. While Villeneuve concludes his run on the franchise before turning his attention to James Bond, the universe continues with season 2 of HBO’s Dune: Prophecy, expected in 2027.Dune: Part Three will be released in theaters on December 18, 2026. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ce5bddbdff75db14",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "James Cameron Inks Exclusive Film and TV Deal With Skydance",
+      "url": "https://hypebeast.com/2026/12/james-cameron-inks-exclusive-film-tv-deal-with-skydance-announcement",
+      "publishedAt": "2026-12-11T09:34:35.000Z",
+      "collectedAt": "2026-12-12T05:34:32.602Z",
+      "text": "James Cameron Inks Exclusive Film and TV Deal With Skydance Summary James Cameron and his production company Lightstorm have signed an exclusive overall partnership with Skydance spanning film and televisionUnder the pact, the filmmaker will develop, write, and produce original projects while directing two event-scale theatrical tentpolesThe deal follows Skydance’s $111 billion USD takeover of Warner Bros. Discovery and a recent first-look pact with Leonardo DiCaprio’s Appian Way Skydance has officially entered an exclusive overall partnership with filmmaker James Cameron and his company Lightstorm, spanning both motion pictures and television. Under the agreement, the Titanic and Avatar director will develop, write, and produce original stories while directing two event-scale theatrical tentpoles conceived for the big screen, with specific project details currently remaining under wraps.\"I believe in David’s vision for a new Hollywood, which is breath-taking in scope and informed by advanced technical innovation on the one hand, and the timeless core principles of storytelling on the other,\" Cameron said in a statement regarding Skydance chairman and CEO David Ellison. \"David and I share an absolute commitment to movie-making for movie theaters, and to the creation of deeply human stories that move the world.\" Ellison echoed the sentiment, calling Cameron “a generational talent behind some of the most iconic films of our time” and highlighting their shared goal of putting next-generation creative tools in the hands of artists.Having directed four films over the past 30 years—including three $2 billion USD global blockbusters in Titanic, Avatar, and Avatar: The Way of Water, alongside his $1.5 billion USD hit Avatar: Fire and Ash—Cameron noted that Lightstorm plans an unmatched decade of productivity across premium cinema and event streaming series. While it remains unclear what the pact means for Disney and 20th Century’s slated releases for Avatar 4 and Avatar 5, the partnership arrives as Skydance ramps up output following its $111 billion USD takeover of Warner Bros. Discovery and a legal commitment to releasing 30 theatrical movies per year, joining recent deals with Leonardo DiCaprio’s Appian Way, Matt and Ross Duffer, Will Smith, James Mangold, Jon M. Chu, Issa Rae, and Jessica Biel. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "714b46e071857810",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Trapstar Brings \"Doomsday\" to the Streets With a Three-Piece Sneaker Collection",
+      "url": "https://hypebeast.com/2026/12/trapstar-marvel-doomsday-collaboration-release-info",
+      "publishedAt": "2026-12-11T09:18:46.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Trapstar Brings \"Doomsday\" to the Streets With a Three-Piece Sneaker Collection Name: Trapstar Doomsday Tri-Speed 3000, Cyclops, Black PantherMSRP: TBCRelease Date: December 17Where to Buy: TrapsterTrapstar and Marvel are joining forces once again, this time to debut an all-new three-sneaker capsule ahead of Avengers: Doomsday. Following the momentum of the West London imprint's recent Spider-Man and The Punisher footwear drops, the latest collection builds on their ongoing creative partnership, translating comic-book iconography through Trapstar's contemporary street sensibility.Leading the lineup is the Doomsday Tri-Speed 3000, which reimagines Trapstar’s established runner silhouette with layered construction, technical sportswear references, and an industrial edge across metallic silver, broad emerald green, dark grey, and black accents. Joining the hero pair are two distinct character-driven silhouettes: the Cyclops arrives dressed in a saturated, all-over red colorway, while the Black Panther opts for a stealthier aesthetic, pairing an iridescent finish with black patent detailing for a shifting interplay of light, depth, and texture.The Trapstar x Marvel footwear collection is slated to launch online via the official Trapstar webstore on December 17. Official pricing details are expected to be announced soon. View this post on InstagramA post shared by Trapstar London (@trapstarlondon) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "41f890d77567c7bd",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Seoul Ease Meets Tokyo Camo in the Debut AAPE and emis Collection",
+      "url": "https://hypebeast.com/2026/12/seoul-ease-meets-tokyo-camo-in-the-debut-aape-and-emis-collection",
+      "publishedAt": "2026-12-11T09:08:18.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Seoul Ease Meets Tokyo Camo in the Debut AAPE and emis Collection Tokyo streetwear staple AAPE BY A BATHING APE® is teaming up with Seoul-based fashion and lifestyle label emis to debut their first-ever collaboration. Merging Tokyo’s unmistakable streetwear DNA with Seoul’s contemporary, Y2K-inflected casualwear, the debut AAPE × emis capsule delivers a vibrant, ready-to-wear lineup built for daily rotation.Visually, the collection grounds itself in a playful fusion of both brands’ distinctive codes. AAPE’s unmistakable Moonface emblem and classic camouflage patterns, reimagined in signature green and vibrant pink, intertwine with emis’s recognizable oval logo and heart motif. Standout pieces include full-zip hoodies in both camo colorways, accented with oversized “emis” chest lettering and co-branded heart-Moonface patches.Alongside the hoodies, the tops range introduces camo long-sleeve tees stamped with oval “emis” graphics on the front and back, as well as crisp white short-sleeve tees finished with subtle co-branded chest emblems for easy layering.On the lower half, the capsule delivers relaxed, wide-leg indigo and washed-gray denim detailed with AAPE Moonface pocket motifs, paired with statement pink denim pieces that tie back to the drop’s palette. Rounding out the lineup is a versatile range of headwear and carryalls, featuring co-branded baseball caps (in white, khaki, pink, and camo), a textured white knit beanie, camo and suede shoulder bags, and heart-shaped bag charms. Shot against gritty retro-urban interiors and street-graffiti backdrops, the accompanying campaign highlights how both labels’ silhouettes come together seamlessly.The AAPE × emis collaboration officially launches on December 17. The collection will be available at select AAPE stores, emis flagship locations, and official online platforms. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "b97303072db8fcac",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Volt Accents Highlight the Returning Nike Air VaporMax Plus \"Just Do It\"",
+      "url": "https://hypebeast.com/2026/12/nike-air-vapormax-plus-just-do-it-ja5336-010-official-look-release-info",
+      "publishedAt": "2026-12-11T09:00:22.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Volt Accents Highlight the Returning Nike Air VaporMax Plus \"Just Do It\" Summary Nike is bringing back the Air VaporMax Plus \"Just Do It\" in a Black, White, and Volt colorwayUpdating the silhouette's classic heel detail, the pair replaces the familiar Tuned Air badge with a \"JDI\" emblem alongside slogan hits on the tongues, insoles, and spare lacesPriced at $220 USD, the sneaker is set to launch soon via Nike.com and select retailers Name: Nike Air VaporMax Plus \"Just Do It\"Colorway: Black/White-VoltSKU: JA5336-010MSRP: $220 USDRelease Date: December 2026Where to Buy: NikeNike is set to bring back the Air VaporMax Plus \"Just Do It\", returning in a Black, White, and Volt colorway. Originally debuting in 2018—when Nike combined the instantly recognizable upper of the then-20-year-old Air Max Plus with VaporMax Air pods underneath—the altered profile has since built a dedicated following of its own.Longtime fans of the Air Max Plus will spot a subtle update at the heel on this upcoming edition. Rather than featuring the familiar Tuned Air badge, the heel emblem has been reworked to read “JDI. Rounding out the theme, Nike extends the “Just Do It” motif across several finishing details. The slogan appears on the tongue labels, bright insoles, and spare laces, punctuating the Black, White, and Volt design atop the signature VaporMax Air pod tooling.The Nike Air VaporMax Plus \"Just Do It\" will be coming soon via Nike.com and select retailers for $220 USD. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "555e97f07e9988d0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Summon Dark Magic With the 1,421-Piece LEGO Marvel Doctor Doom Collectors’ Edition",
+      "url": "https://hypebeast.com/2026/12/summon-dark-magic-with-the-1421-piece-lego-marvel-doctor-doom-collectors-edition",
+      "publishedAt": "2026-12-11T08:56:15.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Summon Dark Magic With the 1,421-Piece LEGO Marvel Doctor Doom Collectors’ Edition Summary The 15-inch Doctor Doom figure arrives as an 18+ build.It includes 1,421 pieces, a fabric cape and hood, and swappable arm poses.Pre-order opens now ahead of March 1, 2027 release. LEGO is expanding its Sets for Adults lineup, officially pulling the cover off its latest Marvel centerpiece: the LEGO Marvel Doctor Doom Collectors’ Edition. Geared toward adult builders with an 18+ rating, the 1,421-piece model recreates the central Super Villain from Marvel Studios’ Avengers: Doomsday as an intricately detailed display figure.Specially decorated bricks capture Doom’s facial features, while genuine textile elements, including a cape, hood, and arm ribbon, bring added cinematic authenticity to his silhouette. Builders can adjust the head, hands, and fingers, or reconnect his arms to switch between his iconic cross-armed power stance and a spellcasting pose equipped with green conjuring flames in either hand.Standing over 15 inches tall, the finished model showcases on a stand complete with a nameplate and a Doctor Doom LEGO minifigure. Available for $150 USD, Collectors can pre-order the LEGO Marvel Doctor Doom Collectors’ Edition now at LEGO.com, ahead of its official release in March 1, 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "690d9c4000f78aa9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Dunk and Egg Face a Drought in the Teaser Trailer for 'A Knight of the Seven Kingdoms' Season 2",
+      "url": "https://hypebeast.com/2026/12/hbo-max-dunk-egg-a-knight-of-the-seven-kingdoms-season-2-teaser-trailer-release-info",
+      "publishedAt": "2026-12-11T08:41:31.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Dunk and Egg Face a Drought in the Teaser Trailer for 'A Knight of the Seven Kingdoms' Season 2 Summary HBO has released the first trailer for Season 2 of 'A Knight of the Seven Kingdoms', starring Peter Claffey and Dexter Sol AnsellAdapting George R. R. Martin’s novella 'The Sworn Sword', the new installment adds Lucy Boynton, Babou Ceesay, and Peter Mullan to the castFollowing an Emmy-nominated debut season, the 'Game of Thrones' prequel premieres on February 21 HBO has officially released the first trailer for Season 2 of A Knight of the Seven Kingdoms, bringing back Peter Claffey as Ser Duncan the Tall and Dexter Sol Ansell as Aegon “Egg” Targaryen. Set roughly 100 years before the events of Game of Thrones—planting itself between House of the Dragon and the flagship series in the franchise’s timeline—the follow-up finds Westeros’ favorite knight and squire stuck in a drought as they embark on another smaller-scale, lighthearted adventure.Renewed for a second season before its series premiere even aired, the show is based on Game of Thrones author George R. R. Martin’s series of novellas, The Tales of Dunk and Egg. Following a debut season adapted from The Hedge Knight—which earned Emmy nominations for best drama series, cinematography, fantasy/sci-fi costumes, music composition, production design, sound editing, visual effects, and stunt performance—Season 2 adapts The Sworn Sword.Joining returning leads Claffey and Ansell for the upcoming chapter are three new additions to the ensemble. Lucy Boynton (A Cruel Love: The Ruth Ellis Story, Bohemian Rhapsody) joins the cast as Lady Rohanne, alongside Babou Ceesay (Alien: Earth, Damilola, Our Loved Boy) as Ser Bennis and Peter Mullan (Ozark, I Swear) as Ser Eustace Osgrey.A Knight of the Seven Kingdoms Season 2 premieres on February 21 via HBO. Read more at Hypebeast"
+    },
+    {
+      "id": "a084fad76dc5b01c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat",
+      "url": "https://hypebeast.com/2026/12/asap-rocky-puma-straycat-drop-2-406724-03-release-info",
+      "publishedAt": "2026-12-11T08:30:50.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat Name: A$AP Rocky x PUMA StraycatColorway: TBCSKU: 406724-03MSRP: $150 USDRelease Date: Available nowWhere to Buy: PUMAA$AP Rocky and PUMA have released the second drop of the Straycat, putting the trail-ready silhouette in all black and adding tougher technical upgrades. The colorway plays on the idea of the unlucky black cat, a nod to the shoe's name, while the build leans hard into rally racing and outdoor references.The outsole is the headline feature this time. Vibram supplies its enhanced compound rubber with a tire-inspired tread pattern, and the sole wraps up the sides of the shoe in the aggressive style of rally footwear. PUMA notes that this is Vibram's first true co-branded outsole, marked with a small cat near the toe.Up top, Rocky's version uses hand-distressed materials across a mix of textures, so the pair looks broken in from the start. A double lacing system adds a technical touch and a distinctive look, while reflective 3M accents catch the light against the all-black base.The design goes back to the PUMA Archive, which Rocky has regularly drawn on since becoming the brand's Creative Director more than three years ago. On one of his recent visits, he picked out the 2005 Ouninpohja Explorador II, a trail model with rally racing in its DNA, and brought its tire tread and rugged outdoor details into the Straycat. Fans have already seen the shoe in action, since Rocky wore it on stage during his latest US and international tour.The second drop also includes a racing-inspired sweatsuit and matching accessories, extending the motorsport theme beyond the footwear.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "14501cc4b4fbf7d5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+      "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date",
+      "publishedAt": "2026-12-11T08:30:14.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection Summary Columbia and Star Wars debut a rugged, screen-accurate outerwear capsule.Technical pieces celebrate the Andor series and Rogue One’s 10th anniversary.Items range from $45 to $600 USD and release December 16. Columbia is diving back into the Star Wars archives for its latest technical outerwear capsule, honoring both the acclaimed Andor series and the 10th anniversary of Rogue One. Rather than relying on loud graphic branding, the collection doubles down on screen-accurate Rebel tailoring and rugged outdoor utility, translating the franchise’s lived-in aesthetic into functional everyday layers.Leading the lineup are two $600 heavyweights: the Morlana One Jacket, modeled after Cassian’s gritty Season 1 opening silhouette, and the 10-Year Anniversary Edition Captain Cassian Jedha Parka, a waterproof reissue upgraded with Omni-Heat Infinity thermal-reflective lining and hidden Aurebesh messaging. For sharper tactical styling, the $500 Coruscant Jacket channels Season 2 espionage with waterproof-breathable construction and lenticular interior patches, while the $350 Ring of Kafrene Jacket adds custom chest comms detailing.Rounding out the outerwear are the $200 Yavin 4 Jacket, the thermal-lined $200 Eadu Flight Vest, and a standout deep cut: the $150 Keef Girgo Narkina 5 Half Zip Wind Jacket, stamped with prison cell coordinates from Cassian’s Season 1 incarceration. Complementary essentials, including the $150 Aldhani Throw Blanket, graphic tees, and the $45 Stardust Ball Cap, complete the range.The Star Wars x Columbia Cassian Andor Collection drops December 16 via Columbia’s webstore. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ea2703c4aa8fdbd5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "\"Doom Demands Your Silence\": The Russo Brothers Plead With Fans Not to Spoil 'Avengers: Doomsday'",
+      "url": "https://hypebeast.com/2026/12/doom-demands-your-silence-the-russo-brothers-plead-with-fans-not-to-spoil-avengers-doomsday",
+      "publishedAt": "2026-12-11T08:26:51.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "\"Doom Demands Your Silence\": The Russo Brothers Plead With Fans Not to Spoil 'Avengers: Doomsday' Summary Directors Joe and Anthony Russo have shared an open letter on Instagram urging audiences not to spoil 'Avengers: Doomsday' ahead of its theatrical debutCalling back to their 'Avengers: Endgame' campaign from seven years ago, the filmmakers describe the upcoming entry as a beginning packed with secrets hidden even from cast and crewMarking Robert Downey Jr.’s return to the MCU as Doctor Doom, the film opens in theaters on December 18 alongside Denis Villeneuve’s 'Dune: Part Three' Marvel Studios directors Joe and Anthony Russo have urged audiences not to spoil Avengers: Doomsday ahead of its theatrical debut. Shared to their joint Instagram page on Wednesday morning as early screenings get underway and the cast celebrates its premiere around the world, the letter appeals “to the greatest fans in the world” so everyone can experience the same surprises and “same edge-of-your-seat moments” in theaters.“Seven years ago, we asked you to keep a secret and not spoil Avengers: Endgame for each other. Well, you did it. Millions of you sat through Endgame’s final moments without knowing what was coming, and you gave that gift to each other,” the Russo brothers wrote. “Now we have to ask you to do it again.” Underscoring the stakes of the rollout, they continued, “Doomsday is not an ending. It’s a beginning. A beginning that can only be experienced once. Some of the moments in this film have been protected for years. We carefully and diligently hid them from cast members and from our crew. We protected those secrets for audiences, in a theater, seeing them together for the first time. And now that time is here.”Concluding with the directive, “Doom demands your silence. Please keep the secrets of Avengers: Doomsday,” the plea arrives ahead of Robert Downey Jr.’s return to the MCU as the villain Doctor Doom following his years as Tony Stark/Iron Man. Joining him are returning stars and superhero teams from across the multiverse—including the Avengers, Wakandans, New Avengers, Fantastic Four, and X-Men—who unite to stop Doom and prevent the multiverse from collapsing.Avengers: Doomsday releases in theaters on December 18, opening the same day as Denis Villeneuve’s Dune: Part Three.&nbsp;View this post on Instagram&nbsp;A post shared by The Russo Brothers (@therussobrothers) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "303bd66308a73ee2",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\"",
+      "url": "https://hypebeast.com/2026/12/invincible-vans-lx-authentic-crash-work-release-info",
+      "publishedAt": "2026-12-11T08:20:53.000Z",
+      "collectedAt": "2026-12-12T05:34:32.603Z",
+      "text": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\" Name: INVINCIBLE x Vans LX Authentic “Crash Work”Colorway: NavySKU: TBCMSRP: TBCRelease Date: December 19Where to Buy: INVINCIBLE, VansINVINCIBLE and Vans have reunited for their third collaboration, reworking the LX Authentic from the Vans Premium line into a workwear-inspired pair called \"Crash Work.\" The Taiwanese label keeps the layered construction from its earlier Vans projects and roughs up the classic low-top with exposed stitching and paint marks.The double-layered build that has defined the partnership is back, but this time the inside is different. In place of the paisley monogram and checkerboard prints used on the previous two releases, INVINCIBLE lines the shoe in Hickory striped twill, a fabric long associated with work clothing.The upper is where the \"Crash Work\" idea shows most. Threads are deliberately left loose along the canvas, and multicolored splatters are scattered across the panels, so the pair looks like it has already put in a few shifts. These are intentional design choices, meant to make the shoe look as if it came straight off a work-in-progress bench rather than out of a fresh box.Taking the LX Authentic apart and building it back up lets INVINCIBLE fold workwear references and material experimentation into one of Vans' most recognizable silhouettes. The result keeps the familiar Authentic profile while giving it a rougher surface than anything the pair has released together before.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
     }
   ]
 }

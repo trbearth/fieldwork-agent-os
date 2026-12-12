@@ -1,16 +1,26 @@
-# Fieldwork Daily Signal — 2026-12-11
+# Fieldwork Daily Signal — 2026-12-12
 
 Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
 ## 1. Decorated basics
 
-**emerging · score 26 · confidence 22% · youth 46%**
+**emerging · score 32 · confidence 26% · youth 49%**
 
 Decorated basics is appearing across 1 independent public source.
 
-1 observation · 1 independent source · -67% seven-day velocity
+2 observations · 1 independent source · +0% seven-day velocity
 
-- [VITURE’s New ‘Cyberpunk: Edgerunners 2’ XR/AR Glasses Let You Dial Out Reality](https://hypebeast.com/2026/12/viture-luma-cyber-ultra-xr-ar-glassescyberpunk-edgerunners-2-collectors-edition-release-info) — Hypebeast, Dec 10
+- [Vivienne Westwood Took Over Mexico City With Its First Latin American Runway](https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway) — Hypebeast, Dec 11
+
+## 2. Quiet performance
+
+**emerging · score 26 · confidence 20% · youth 54%**
+
+Quiet performance is appearing across 1 independent public source.
+
+1 observation · 1 independent source · +0% seven-day velocity
+
+- [Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection](https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date) — Hypebeast, Dec 11
 
 ## Method note
 
