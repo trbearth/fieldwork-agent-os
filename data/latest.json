@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-12",
+    "id": "2026-12-13",
     "mode": "live",
-    "displayDate": "DEC 12, 2026, 12:34 AM EST",
-    "generatedAt": "2026-12-12T05:34:33.852Z",
-    "itemsCollected": 57,
+    "displayDate": "DEC 12, 2026, 11:09 PM EST",
+    "generatedAt": "2026-12-13T04:09:12.937Z",
+    "itemsCollected": 28,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -24,8 +24,28 @@
       }
     ]
   },
-  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
+    {
+      "id": "quiet-performance",
+      "name": "Quiet performance",
+      "stage": "emerging",
+      "score": 43,
+      "confidence": 19,
+      "youthRelevance": 54,
+      "direction": "up",
+      "thesis": "Quiet performance is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 0 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +100% seven-day velocity",
+      "citations": [
+        {
+          "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+          "source": "Hypebeast",
+          "date": "Dec 11",
+          "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
+        }
+      ]
+    },
     {
       "id": "decorated-basics",
       "name": "Decorated basics",
@@ -45,26 +65,6 @@
           "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway"
         }
       ]
-    },
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 26,
-      "confidence": 20,
-      "youthRelevance": 54,
-      "direction": "flat",
-      "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
-          "source": "Hypebeast",
-          "date": "Dec 11",
-          "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
-        }
-      ]
     }
   ],
   "cooling": {
@@ -72,15 +72,15 @@
     "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
-    "title": "Decorated basics moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
+    "title": "Quiet performance moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1212",
-    "name": "Decorated basics",
-    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
+    "code": "AUTO 1213",
+    "name": "Quiet performance",
+    "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
     "objects": [
-      "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway"
+      "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection"
     ]
   }
 }

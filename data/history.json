@@ -4859,284 +4859,46 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-13",
+      "mode": "live",
+      "displayDate": "DEC 12, 2026, 11:09 PM EST",
+      "generatedAt": "2026-12-13T04:09:12.937Z",
+      "itemsCollected": 28,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 30
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 9
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 20
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "quiet-performance",
+          "score": 43,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 32,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "72c2e00293bd98c6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Area Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/area",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "Area Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "65a1297a31668f74",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Powered by Matcha and Hometown Spirit, Hayes Warner Hypes up Kaia Gerber at Khaite",
-      "url": "https://www.vogue.com/slideshow/hayes-warner-khaite-new-york-fashion-week-diary",
-      "publishedAt": "2026-09-13T13:59:19.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "Powered by Matcha and Hometown Spirit, Hayes Warner Hypes up Kaia Gerber at Khaite It was a homecoming twice-over for New York-raised Hayes Warner, who sat front row of Khaite’s spring 2027 show, which was opened by her “The Shards” co-star."
-    },
-    {
-      "id": "c93874890eccfefa",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Dressed Stars of the Week Perfected Texture and Silhouette",
-      "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-alex-consani-chase-infiniti-anne-hathaway",
-      "publishedAt": "2026-09-13T13:27:45.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "The Best Dressed Stars of the Week Perfected Texture and Silhouette Between New York Fashion Week and international film festivals, there were no shortage of great red carpet looks this week."
-    },
-    {
-      "id": "2dfd9f1793f3f434",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "James Veloria Has a New Downtown Location but the Same Heart (And Heart Wall)",
-      "url": "https://www.vogue.com/article/james-veloria-has-a-new-downtown-location-but-the-same-heart",
-      "publishedAt": "2026-09-13T12:40:29.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "James Veloria Has a New Downtown Location but the Same Heart (And Heart Wall) Goodbye, East Broadway mall; hello, Henry Street! James Veloria 2.0 marks a new chapter for the NYC's vintage hotspot, one of which founders Collin James Weber and Brandon Veloria Giordano have always dreamed."
-    },
-    {
-      "id": "953a7e75e75411e6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From the Archives: Catch George Clooney if You Can",
-      "url": "https://www.vogue.com/article/from-the-archives-catch-him-if-you-can",
-      "publishedAt": "2026-09-13T12:00:00.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "From the Archives: Catch George Clooney if You Can In “The Perfect Storm,” George Clooney is the perfect leading man, but Lisa DePaulo goes in pursuit of the real thing."
-    },
-    {
-      "id": "cb89c2233c5c2863",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "What’s a Fall Must-Have? Fashion’s Top Retail Buyers Share Their Predictions",
-      "url": "https://www.vogue.com/article/fall-retailer-predictions-2026",
-      "publishedAt": "2026-09-13T10:00:00.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "What’s a Fall Must-Have? Fashion’s Top Retail Buyers Share Their Predictions Fashion’s top retail buyers, from Nordstrom, Net-a-Porter, and more, predict the season’s bestsellers. Shop them here first."
-    },
-    {
-      "id": "237e2024157efc5f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "10 New York Fashion Week Outfits to Recreate Now",
-      "url": "https://www.vogue.com/article/fashion-week-trends",
-      "publishedAt": "2026-09-13T10:00:00.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "10 New York Fashion Week Outfits to Recreate Now From cool everyday looks to statement ensembles, recreate the season’s top fashion week outfits, inspired by the street style scene at New York Week."
-    },
-    {
-      "id": "81641bb827ecdd57",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Zendaya Makes a Dramatic Return to the Pixie Cut",
-      "url": "https://www.vogue.com/article/zendaya-makes-a-dramatic-return-to-the-pixie-cut",
-      "publishedAt": "2026-09-13T09:58:50.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "Zendaya Makes a Dramatic Return to the Pixie Cut After months of goddess-like lengths, Zendaya has graduated from the bixie to a fully fledged, romantic and curly pixie cut."
-    },
-    {
-      "id": "dc0dedc73d3ee4cc",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Jennifer Lawrence Nails the Transeasonal Style Formula",
-      "url": "https://www.vogue.com/article/jennifer-lawrence-nails-the-transeasonal-style-formula",
-      "publishedAt": "2026-09-13T09:51:38.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "Jennifer Lawrence Nails the Transeasonal Style Formula With a teal knit, pearl slip, and boat shoes, Jennifer Lawrence offers a masterclass in dressing for that tricky stretch between summer and fall."
-    },
-    {
-      "id": "3a0254107f37140a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "15 Dashing Pictures of a Young Hugh Grant",
-      "url": "https://www.vogue.com/slideshow/vintage-pictures-of-hugh-grant",
-      "publishedAt": "2026-09-13T09:00:00.000Z",
-      "collectedAt": "2026-09-13T15:56:22.917Z",
-      "text": "15 Dashing Pictures of a Young Hugh Grant In the wake of his 66th birthday, we revisit some dapper vintage pictures of the one and only Mr. Hugh Grant."
-    },
-    {
-      "id": "60a2b284eccd758a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Elena Velez Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/elena-velez",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Elena Velez Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "a5710fb040c55e45",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Threeasfour Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/threeasfour",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Threeasfour Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "b5dbbb23dfe81326",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Prabal Gurung Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/prabal-gurung",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Prabal Gurung Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "647248fd54548921",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Ashlyn Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/ashlyn",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Ashlyn Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "851234437ebc4452",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "John Elliott Fall 2026 Menswear",
-      "url": "https://www.vogue.com/fashion-shows/fall-2026-menswear/john-elliot-co",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "John Elliott Fall 2026 Menswear "
-    },
-    {
-      "id": "ae0766077d54940c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Tibi Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tibi",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Tibi Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "6167ec68cc2e549f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Anna Sui Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/anna-sui",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Anna Sui Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "a3bfc3c3bc583c37",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "7 For All Mankind Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/7-for-all-mankind",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "7 For All Mankind Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "18abb85519fd21a6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Conner Ives Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/conner-ives",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Conner Ives Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "4e7fc6ca14941ab1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Altuzarra Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/altuzarra",
-      "publishedAt": "2026-09-13T15:55:10.000Z",
-      "collectedAt": "2026-09-13T15:56:22.918Z",
-      "text": "Altuzarra Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "b00188e680b547ce",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Pharrell’s Latest adidas Is One Strange Looking Water Shoe",
-      "url": "https://www.highsnobiety.com/p/adidas-pw-water-moc/",
-      "publishedAt": "2026-09-13T10:03:00.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "Pharrell’s Latest adidas Is One Strange Looking Water Shoe Pharrell Williams and adidas team up on the PW Water Moc, a futuristic take on the classic water shoe with a bold yellow, black, and silver colorway."
-    },
-    {
-      "id": "610b1258058d0ef1",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "adidas Made Slippers for Your Next Winter Hike",
-      "url": "https://www.highsnobiety.com/p/adidas-terrex-winter-slip-on-cold-rdy-boots/",
-      "publishedAt": "2026-09-13T09:54:00.000Z",
-      "collectedAt": "2026-09-13T15:56:24.345Z",
-      "text": "adidas Made Slippers for Your Next Winter Hike Engineered to tackle freezing conditions without sacrificing aesthetics, the outdoor division presents the adidas Terrex Winter Slip-On COLD.RDY Boots."
-    },
-    {
-      "id": "46bb63a49bb48df5",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The Globe-Trotter x Aston Martin Aramco F1 Luggage Collection Drops Globally",
-      "url": "https://hypebeast.com/2026/9/globe-trotter-aston-martin-aramco-formula-one-team-collection-release-info",
-      "publishedAt": "2026-09-13T09:00:14.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "The Globe-Trotter x Aston Martin Aramco F1 Luggage Collection Drops Globally Summary Globe-Trotter partners with the Aston Martin Aramco F1 Team on a 100-piece limited luggage collection.Features black Vulcanised Fibreboard, Aston Martin Green accents, lime stitching and houndstooth nylon lining.Available now online, at the London flagship, and in select global stores. Globe-Trotter has unveiled a new limited-edition collaboration with the Aston Martin Aramco Formula One™ Team, continuing its partnership with the motorsport brand through a collection that merges British craftsmanship with racing performance. Limited to just 100 pieces worldwide, the collection is designed for collectors and travelers who value precision, technical detail, and the allure of motorsport. Drawing inspiration from the team’s Formula One car, the cases feature black Vulcanised Fibreboard accented with Aston Martin Green and Lime, with green leather detailing, lime stitching, and bespoke wheels branded in Aston Martin Green.The collection's centerpiece suitcase is constructed from signature Black Vulcanised Fibreboard, accented with striking Aston Martin Green corners and vibrant lime stitching and edge inking. Automotive-inspired details continue across the exterior with custom wheel caps featuring co-branded Globe-Trotter x Aston Martin Green caps. Inside, the case features a durable nylon lining woven with a modernized British houndstooth pattern in the racing team's colors, finished with a co-branded logo patch and an individually numbered stainless steel plaque. Expanding the lineup, the release also includes a Charcoal Grey Leather Passport Sleeve and matching Luggage Tag detailed with coordinating green accents.Handcrafted by skilled artisans in Hertfordshire, England, the Globe-Trotter x Aston Martin Aramco Formula One™ Team collection represents an exclusive, highly collectible capsule. The 100-piece limited run is available globally through Globe-Trotter’s official website as well as its flagship boutiques in London (Burlington Arcade), Paris, and Kobe. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "7e65e11eaa5bc517",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Take a First Look at Patta and Crocs’ Classic Clog Collab",
-      "url": "https://hypebeast.com/2026/9/take-a-first-look-at-patta-and-crocs-classic-clog-collab",
-      "publishedAt": "2026-09-13T08:00:52.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "Take a First Look at Patta and Crocs’ Classic Clog Collab Name: Patta x Crocs Classic ClogSKU: TBCRelease Date: TBCPatta has joined forces with Crocs to deliver a heavy-duty, utilitarian update to the iconic Classic Clog. Revealed via an early look on Instagram by Patta co-founder Guillaume Schmidt, the upcoming collaboration drastically reworks the casual slip-on for more demanding urban and outdoor environments.At the core of this transformation is the integration of a rugged Vibram rubber outsole, elevating the typically lightweight foam silhouette with an aggressive, trail-ready foundation. This unexpected three-way partnership seamlessly merges Patta’s signature street-level edge with the unmatched grip and durability of Vibram tooling, pushing the Classic Clog into an entirely new functional footwear category.Based on the initial teaser images, the collaborative clog arrives in a muted camo-print, paired with embellishments and a strap in black. Custom Patta branding replaces the standard Crocs logo on the pivot rivets and the adjustable heel strap, subtly marking the Amsterdam imprint's presence on the shoe. Bold, statement-like Patta Jibbitz adorn the upper, including a sculptural piece emulating a brick wall, emblazoned with \"Patta\" alongside the words \"TEAR DOWN THE WALL.\" Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "fb5d168c45528912",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Victor Kan Offers a First Look at His Upcoming Timberland Euro Hiker GTX Collaboration",
-      "url": "https://hypebeast.com/2026/9/timberland-curated-by-victor-kan-f26-euro-hiker-gtx-first-look-info",
-      "publishedAt": "2026-09-13T07:00:19.000Z",
-      "collectedAt": "2026-09-13T15:56:25.863Z",
-      "text": "Victor Kan Offers a First Look at His Upcoming Timberland Euro Hiker GTX Collaboration Name: Timberland By Victor Kan F26 Euro Hiker GTXSKU: TBCRelease Date: October 2026Following the opening of his Third of June storefront in NYC earlier this year, Victor Kan is continuing his 2026 momentum by teaming up with Timberland for a curated take on the classic Euro Hiker GTX. Slated for an October release, the \"Timberland Curated By Victor Kan F26\" project brings a refined, streetwear-adjacent lens to the brand's rugged outdoor heritage. The collaborative boot preserves the utilitarian DNA of the original Euro Hiker while introducing a premium, weather-ready material construction built to navigate both city sidewalks and unpredictable fall climates.As revealed in the first look images, the silhouette arrives in an earthy, color-blocked palette anchored by a smooth taupe suede upper and breathable grey mesh side panels. A rich burgundy brown suede tongue, detailed with an embossed Timberland tree logo, serves as the shoe’s visual centerpiece, offering a deep pop of color against the neutral base. Functional outdoor elements are heavily emphasized through metallic D-ring hardware, contrasting white rope laces, and a heavy-duty black rubber toe bumper that seamlessly transitions into a chunky black lug outsole. Finished with a subtle lateral GORE-TEX tag indicating a fully waterproof construction, this collaborative Euro Hiker offers a compelling blend of high-end material execution and off-road durability. Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "a7795f6357f6e175",
       "sourceId": "vogue",
@@ -48795,6 +48557,314 @@
       "publishedAt": "2026-12-11T08:20:53.000Z",
       "collectedAt": "2026-12-12T05:34:32.603Z",
       "text": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\" Name: INVINCIBLE x Vans LX Authentic “Crash Work”Colorway: NavySKU: TBCMSRP: TBCRelease Date: December 19Where to Buy: INVINCIBLE, VansINVINCIBLE and Vans have reunited for their third collaboration, reworking the LX Authentic from the Vans Premium line into a workwear-inspired pair called \"Crash Work.\" The Taiwanese label keeps the layered construction from its earlier Vans projects and roughs up the classic low-top with exposed stitching and paint marks.The double-layered build that has defined the partnership is back, but this time the inside is different. In place of the paisley monogram and checkerboard prints used on the previous two releases, INVINCIBLE lines the shoe in Hickory striped twill, a fabric long associated with work clothing.The upper is where the \"Crash Work\" idea shows most. Threads are deliberately left loose along the canvas, and multicolored splatters are scattered across the panels, so the pair looks like it has already put in a few shifts. These are intentional design choices, meant to make the shoe look as if it came straight off a work-in-progress bench rather than out of a fresh box.Taking the LX Authentic apart and building it back up lets INVINCIBLE fold workwear references and material experimentation into one of Vans' most recognizable silhouettes. The result keeps the familiar Authentic profile while giving it a rougher surface than anything the pair has released together before.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "8212615b1f8d9c3d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How Amal and George Clooney Got Ready to Meet the Pope",
+      "url": "https://www.vogue.com/article/how-amal-and-george-clooney-got-ready-to-meet-the-pope-2026-12-12",
+      "publishedAt": "2026-12-12T23:36:13.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "How Amal and George Clooney Got Ready to Meet the Pope From a papal audience to a Christmas concert at the Vatican, the couple’s longtime hairstylist and makeup artist Dimitris Giannetos breaks down a special trip to Rome."
+    },
+    {
+      "id": "0d232b53378a8d92",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Goodbye, Blonde! How Bella Hadid Went Chocolate Suede Brunette",
+      "url": "https://www.vogue.com/article/bella-hadid-chocolate-suede-brunette",
+      "publishedAt": "2026-12-12T22:58:14.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "Goodbye, Blonde! How Bella Hadid Went Chocolate Suede Brunette Bella Hadid says goodbye to her golden blonde hair and opts for something darker this fall: chocolate suede. Colorist Jacob Schwartz shares the breakdown."
+    },
+    {
+      "id": "1858eddf5da0c64b",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Inside OBB’s Star-Studded Holiday Party, Featuring a Surprise Set by Justin Bieber",
+      "url": "https://www.vogue.com/slideshow/obb-10th-anniversary-holiday-party-justin-bieber-performance",
+      "publishedAt": "2026-12-12T21:16:13.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "Inside OBB’s Star-Studded Holiday Party, Featuring a Surprise Set by Justin Bieber Michael and Lauren Ratner welcomed Hollywood’s finest—including Hailey Bieber, Kendall Jenner, and Tate McRae—to their Beverly Hills home turned winter wonderland with a Rhode storefront and acoustic performance by Justin Bieber."
+    },
+    {
+      "id": "ec06ed2f0a33c71f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Zendaya and Timothée Chalamet Leave Arrakis and Enter The Matrix",
+      "url": "https://www.vogue.com/article/zendaya-and-timothee-chalamet-leave-arrakis-and-enter-the-matrix-2026-12-12",
+      "publishedAt": "2026-12-12T17:08:38.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "Zendaya and Timothée Chalamet Leave Arrakis and Enter The Matrix Is that Paul and Chani or Neo and Trinity? The “Dune: Part Three” costars appear to be method dressing for another sci-fi franchise."
+    },
+    {
+      "id": "fdfc6ca46cb67d28",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Place We Carry by Mehrdad Mosaferi",
+      "url": "https://www.vogue.com/article/the-place-we-carry-by-mehrdad-mosaferi",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "The Place We Carry by Mehrdad Mosaferi Iranian photographer Mehrdad Mosaferi turns his analogue camera toward his own family in Bandar Abbas, offering a personal and intimate perspective on life in a region often seen through the lens of conflict."
+    },
+    {
+      "id": "ccd0cee62d4d3de5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Skip Cherry or Burgundy, This Is the Perfect Holiday Red Nail Polish",
+      "url": "https://www.vogue.com/article/brickhouse-red-nails-trend",
+      "publishedAt": "2026-12-12T12:18:09.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "Skip Cherry or Burgundy, This Is the Perfect Holiday Red Nail Polish A vampy red is a Christmas go-to at the nail salon—consider the understated and chic shade in town for the holidays, which Selena Gomez has down. Enter: brick red nails."
+    },
+    {
+      "id": "06abf6fd48975b1a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Bride Wore The Row and Phoebe Philo for Her Intimate Roman Wedding in a 16th-Century Cloister",
+      "url": "https://www.vogue.com/slideshow/olivia-lugarini-and-alexander-shoukas-wedding",
+      "publishedAt": "2026-12-12T12:14:30.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "The Bride Wore The Row and Phoebe Philo for Her Intimate Roman Wedding in a 16th-Century Cloister Olivia Lugarini and Alexander Shoukas chose Rome for their wedding weekend, which included a welcome lunch at an authentic trattoria and a ceremony within an old convent overlooking the Eternal City’s skyline."
+    },
+    {
+      "id": "57e4d8526a55643d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Meghan Markle Puts a Royal Spin on Pumpkin Spice Latte Dressing",
+      "url": "https://www.vogue.com/article/meghan-markle-puts-a-royal-spin-on-pumpkin-spice-latte-dressing-2026-12-12",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "collectedAt": "2026-12-13T04:09:08.891Z",
+      "text": "Meghan Markle Puts a Royal Spin on Pumpkin Spice Latte Dressing For an Invictus Games event with Prince Harry in England, the Duchess of Sussex added a little cinnamon to her winter wardrobe."
+    },
+    {
+      "id": "b5a0ae71a753a92e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Nobody Does High-Low Dressing Quite Like Crown Princess Victoria of Sweden",
+      "url": "https://www.vogue.com/article/high-low-dressing-crown-princess-victoria-of-sweden-2026-12-12",
+      "publishedAt": "2026-12-12T11:53:50.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "Nobody Does High-Low Dressing Quite Like Crown Princess Victoria of Sweden For the Nobel Prize ceremony in Stockholm, Swedish royal Princess Victoria paired recycled sequins from the high street with a tiara of Napoleonic provenance."
+    },
+    {
+      "id": "b4e90a659ff5f55a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A Chaotic Host’s Crash Course in Holiday Party Etiquette",
+      "url": "https://www.vogue.com/article/a-chaotic-hosts-crash-course-in-holiday-party-etiquette",
+      "publishedAt": "2026-12-12T11:31:40.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "A Chaotic Host’s Crash Course in Holiday Party Etiquette “When Vogue asked me to weigh in on seasonal manners, I figured it was a prank,” writes Zoe Dubno. “So I outsourced the assignment to my grandmother and my chicest friends.”"
+    },
+    {
+      "id": "ef20d01d9f634444",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-12",
+      "publishedAt": "2026-12-12T11:22:26.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "Beauty Marks: The Best Beauty Looks of the Week From Florence Pugh’s crystal-studded eyes to star-dyed hair and the gilded manicures at Dior, this week’s beauty looks had us seeing stars."
+    },
+    {
+      "id": "081126e204835c21",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "It’s Sweater Weather! Get Cozy the Street Style Way",
+      "url": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
+      "publishedAt": "2026-12-12T11:00:00.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "It’s Sweater Weather! Get Cozy the Street Style Way See how street stylers make knits the foundation of a winter wardrobe."
+    },
+    {
+      "id": "4d0a3d5706cd32e5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 16 Best Airbnbs in Miami, From South Beach to Coconut Grove",
+      "url": "https://www.vogue.com/article/best-airbnbs-in-miami",
+      "publishedAt": "2026-12-12T11:00:00.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "The 16 Best Airbnbs in Miami, From South Beach to Coconut Grove I need of a warm weather getaway? Here are the best Airbnbs in Miami to book, from luxe condos to expansive villas."
+    },
+    {
+      "id": "74f919da8cb1fdbf",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Blake Lively Wears Every Shade of Chocolate in the Box",
+      "url": "https://www.vogue.com/article/blake-lively-wears-every-shade-of-chocolate-in-the-box-2026-12-12",
+      "publishedAt": "2026-12-12T10:41:22.000Z",
+      "collectedAt": "2026-12-13T04:09:08.892Z",
+      "text": "Blake Lively Wears Every Shade of Chocolate in the Box Even in head-to-toe neutrals, Blake Lively is ever the maximalist, stepping out in stompy boots and all the textures for a New York winter’s day."
+    },
+    {
+      "id": "6846a0aba9259799",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike's Swaggy Dunk-Flavored Skate Shoe Knows Ball",
+      "url": "https://www.highsnobiety.com/p/nike-sb-code-58-black-deep-royal-blue/",
+      "publishedAt": "2026-12-12T22:05:39.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "Nike's Swaggy Dunk-Flavored Skate Shoe Knows Ball Nike SB's Code 58 sneaker gets a new clean \"Black/Deep Royal Blue\" colorway, calling back to the model's basketball influences."
+    },
+    {
+      "id": "5ad2ad4acfcfe172",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas’ Luxe Military Sneaker Fell Flat (Complimentary)",
+      "url": "https://www.highsnobiety.com/p/adidas-bw-lo-pro-shoes/",
+      "publishedAt": "2026-12-12T22:22:12.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "adidas’ Luxe Military Sneaker Fell Flat (Complimentary) The adidas BW Army went Lo Pro, becoming a luxe flat-soled sneaker for the latest release."
+    },
+    {
+      "id": "832c6bf67204dd86",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas’ Suave “Jeans” Shoe Isn’t What You’d Expect",
+      "url": "https://www.highsnobiety.com/p/adidas-jeans-shoes/",
+      "publishedAt": "2026-12-12T22:27:36.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "adidas’ Suave “Jeans” Shoe Isn’t What You’d Expect adidas brings back the Jeans model, a 1980s casual sneaker wrapped in...suede? That's right."
+    },
+    {
+      "id": "c2c220ee310f49c5",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s Ruggedized Air Forces Have the Mind of a Winter Hiker",
+      "url": "https://www.highsnobiety.com/p/nike-air-force-1-carbon-green/",
+      "publishedAt": "2026-12-12T22:16:14.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "Nike’s Ruggedized Air Forces Have the Mind of a Winter Hiker Nike's Air Force 1 Low \"Carbon Green\" is a rugged remix featuring ripstop uppers & hiker-coded details."
+    },
+    {
+      "id": "ca06a085311e69f6",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s Most Underrated Dad Shoe Got a Mean Upgrade",
+      "url": "https://www.highsnobiety.com/p/nike-p-9000-sneakers/",
+      "publishedAt": "2026-12-12T22:17:30.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "Nike’s Most Underrated Dad Shoe Got a Mean Upgrade Nike reveals the P-9000, a follow-up to the P-6000 dad sneaker with even more retro runner sauce."
+    },
+    {
+      "id": "a207e544a2263ced",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "AVIREX Made a Leather Jacket for Your Feet",
+      "url": "https://www.highsnobiety.com/p/avirex-adidas-bw-army/",
+      "publishedAt": "2026-12-12T15:29:00.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "AVIREX Made a Leather Jacket for Your Feet Stepping outside its usual terrace-based remit, adidas teams up with legendary flight-jacket outfitter AVIREX for the AVIREX x adidas BW Army."
+    },
+    {
+      "id": "446fe79d17ddffdf",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Jordan Brings Back Its Most Iconic Space Jam Look",
+      "url": "https://www.highsnobiety.com/p/nike-air-jordan-11-retro-og-space-jam/",
+      "publishedAt": "2026-12-12T13:14:01.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "Jordan Brings Back Its Most Iconic Space Jam Look The Air Jordan 11 Retro OG Space Jam is back, bringing its iconic black and Varsity Royal colorway back into rotation."
+    },
+    {
+      "id": "3f33ab1e93a9ad1a",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
+      "url": "https://www.highsnobiety.com/p/adidas-f50-sala/",
+      "publishedAt": "2026-12-12T08:09:00.000Z",
+      "collectedAt": "2026-12-13T04:09:10.216Z",
+      "text": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up Meet adidas' F50 Sala, an indoor soccer sneaker that brings a fresh dose of style to the court with its sleek leather upper and retro-inspired design."
+    },
+    {
+      "id": "0407242ac647eea3",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027",
+      "url": "https://hypebeast.com/2026/12/drake-nocta-nike-air-max-bw-black-iw7854-001-first-look-release-info",
+      "publishedAt": "2026-12-13T03:19:28.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027 Summary Drake’s NOCTA imprint and Nike are teaming up to revive the 1991 Air Max BW silhouette in a \"Black\" colorwayConstructed with a black leather upper and contrasting White Swooshes, the pair swaps standard Air Max heel lettering for NOCTA branding alongside Metallic Silver insolesPriced at $150 USD, the NOCTA x Nike Air Max BW \"Black\" is expected to release in Spring 2027 Name: NOCTA x Nike Air Max BW \"Black\"Colorway: Black/White-Cobalt Tint-Metallic SilverSKU: IW7854-001MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are joining forces to bring back the NOCTA x Nike Air Max BW \"Black\" in Spring 2027. Marking Drake’s first collaborative take on the 1991 running silhouette, the release shifts away from the imprint’s usual focus on new designs and basketball-inspired models like the NOCTA Glide and Modmax.Staying largely faithful to the original blueprint of a model rarely featured in Nike’s standard retro rotation, the sneaker is constructed from black leather broken up by crisp White Swooshes. Subtle co-branded updates appear at the back, where NOCTA branding replaces the usual Air Max lettering on the heels, while Metallic Silver insoles—a familiar detail carried over from previous NOCTA drops—complete the interior.Having maintained a loyal following for decades—particularly in Europe, where the silhouette gained traction well beyond its running roots—the Air Max BW returns under Drake’s endorsement to rekindle interest among newer sneaker buyers.The NOCTA x Nike Air Max BW \"Black\" is expected to release in Spring 2027 for $150 USD. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "27f8b9bfd3332bd9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Claire Danes and Ewan McGregor Confront Hit-and-Run Suspicions in Hulu and A24's 'The Spot' Trailer",
+      "url": "https://hypebeast.com/2026/12/claire-danes-ewan-mcgregor-hulu-a24-the-spot-trailer-release-info",
+      "publishedAt": "2026-12-13T02:24:47.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "Claire Danes and Ewan McGregor Confront Hit-and-Run Suspicions in Hulu and A24's 'The Spot' Trailer Summary Hulu has released the official trailer for its upcoming drama series 'The Spot', starring Claire Danes and Ewan McGregorProduced by A24 and 20th Television with Ed Solomon as showrunner and Ariel Kleiman directing, the story centers on a surgeon and her husband confronting suspicions over a child's hit-and-run deathCo-starring Daveed Diggs, Michael Patrick Thornton, and Macon Blair, the series premieres on January 13, 2027, followed by weekly episodes through March 3 Hulu has officially released the trailer for The Spot, an upcoming drama series starring Claire Danes and Ewan McGregor. Produced with A24 serving as the lead studio alongside 20th Television, the thriller reunites Danes with writer, executive producer, and showrunner Ed Solomon following their collaboration on the 2023 HBO Max limited series Full Circle.According to the official logline, The Spot follows “a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child’s hit-and-run death. Their quest for truth spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.”Joining Danes—who is also prepping Season 2 of Netflix’s The Beast in Me following roles in Fleishman Is in Trouble, The Essex Serpent, and Homeland—and McGregor—who most recently starred in the Paramount+ limited drama A Gentleman in Moscow—are Daveed Diggs, Michael Patrick Thornton, and Macon Blair. Behind the camera, Ariel Kleiman directs and executive produces alongside Solomon and Robin Sweet.The Spot premieres on Hulu on January 13, 2027, with new episodes releasing weekly on Wednesdays ahead of the season finale on March 3. Read more at Hypebeast"
+    },
+    {
+      "id": "fa16e052beb82542",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
+      "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
+      "publishedAt": "2026-12-13T01:39:28.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong Summary Willo Perron of Perron Studios has designed the relocated sacai Landmark store in Hong Kong, which opened on December 9Building on his work for sacai’s Beijing and Selfridges locations, Perron transforms exterior construction hardware into sculptural interior fixturesThe opening introduces two exclusive unisex garments alongside early releases from the Spring/Summer 2027 collections sacai has officially relocated its sacai Landmark store in Hong Kong, unveiling an industrial-meets-fluid space designed by creative polymath Willo Perron of Perron Studios alongside a duo of opening-exclusive garments. Building upon the architectural language Perron established for the brand’s Beijing Taikoo Li Sanlitun flagship and Selfridges location, the boutique reinterprets its fixture system through curved forms extending to the façade.Inside, structural exterior hardware—including junction parts, spider fittings, and connective components—is recontextualized as sculptural display elements. A pleated wall introduces fluid geometry against rigid glass and steel fixtures, while Persian rug accents add warmth and texture. “We often overlook the omnipresence of everyday building materials that surround us. I wanted to take these familiar elements and give them a new life, exploring how something designed purely for utility can take on an entirely different character. It’s a nod to Chitose’s history and approach to reinterpreting and hybridizing familiar forms in unexpected ways,” said Perron.Marking the relocation, the store debuts two unisex exclusives: the blue Denim x Grosgrain Jacket (HKD 10,500) and the black and white Cotton Jersey Polo Shirt (HKD 3,400). Visitors also receive early access to select pieces from the Women’s Spring 2027 Collection and the Men’s Spring & Summer 2027 Collection, THE NEW CLASSICS, which splices traditional tailoring like a Brooks Brothers-honoring blazer with functional chin ties.The relocated sacai Landmark store opened on December 9 at Shop B17 & B20, First Basement Floor, Landmark Atrium, 15 Queen's Road Central, Central, operating daily from 10:30 to 19:30. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "601a626335c3d946",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+      "url": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+      "publishedAt": "2026-12-12T10:00:13.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby Name: Engineered Garments x Paraboot William “Bril Noir Leather,” Engineered Garments x Paraboot William “Vel Congo Suede”Colorway: Bril Noir Leather, Marron – Vel Congo SuedeSKU: TBCMSRP: $740 USDRelease Date: Available nowWhere to Buy: Nepenthes, ParabootParaboot and Engineered Garments have unveiled the \"William,\" an FW26 collaboration that combines two Paraboot classics, the double monk strap and the wingtip derby, into a single shoe. The design began with a simple question from the Engineered Garments side: what would it look like if they were designing from inside Paraboot?That question shaped the whole design. Instead of adding a few details to an existing Paraboot model, the William takes the twin buckled straps of the double monk and pairs them with the perforated brogue detailing and wingtip toe of a derby. It reads as a dressy shoe at first glance, but having both styles in one shoe makes it look slightly unexpected, in the way Engineered Garments usually reworks familiar pieces.The base keeps the formula from the duo's previous projects. A Norwegian welt joins the upper to a rubber lug sole, giving the refined top half a heavier, more rugged base. By keeping that sole unit, the William stays clearly part of the ongoing partnership even as the upper takes a new direction.The shoe comes in two colorways. \"Bril Noir Leather\" is a black leather version that suits the formal side of the design, while \"Marron – Vel Congo Suede\" swaps in brown suede for a softer, more casual take on the same shape.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "0da699112856335e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Anthony Joshua Defeats Tyson Fury by Majority Decision to Become a Three-Time Heavyweight World Champion",
+      "url": "https://hypebeast.com/2026/12/anthony-joshua-defeats-tyson-fury-by-majority-decision-become-three-time-heavyweight-boxing-world-champion",
+      "publishedAt": "2026-12-12T08:00:46.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "Anthony Joshua Defeats Tyson Fury by Majority Decision to Become a Three-Time Heavyweight World Champion Summary Anthony Joshua defeated longtime rival Tyson Fury by majority decision after 12 rounds at Cardiff’s Principality StadiumScored 114-114 by Michael Alexander and 116-112 by both John Latham and Steve Gray, the victory secures the vacant WBA 'super' world titleBecoming a three-time heavyweight world champion, Joshua joins Muhammad Ali, Lennox Lewis, and Evander Holyfield in the history books Anthony Joshua has defeated longtime British boxing rival Tyson Fury via majority decision at Cardiff’s Principality Stadium, claiming the vacant WBA \"super\" world title to become a three-time heavyweight world champion. Taking place in the early hours of Saturday, December 12, 2026, in front of 74,000 fans, the victory places Joshua alongside Muhammad Ali, Lennox Lewis, and Evander Holyfield as a three-time champion.Nearly 10 years in the making—following years of traded insults, failed contract negotiations, and stuttering tune-ups earlier this year—the bout officially got underway at 1:35 a.m. local time after the stadium erupted into a chorus of \"Sweet Caroline.\" Despite sky-high expectations surrounding the heavyweight clash, the 12-round contest proved to be a grueling, sapping affair that fell short of igniting into the fireworks many anticipated.After a positive start, Joshua relied on disciplined boxing skills to outwit and outpoint Fury across the distance. While judge Michael Alexander scored the contest even at 114-114, judges John Latham and Steve Gray both turned in cards of 116-112 in favor of Joshua to seal the decision.Fury vs. Joshua is now available to stream globally via Netflix. Read more at Hypebeast"
+    },
+    {
+      "id": "c1630e71cd574f4b",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Celebrates Lunar New Year 2027 With \"Year of the Goat\" Moon Shoe",
+      "url": "https://hypebeast.com/2026/12/nike-celebrates-lunar-new-year-2027-with-year-of-the-goat-moon-shoe",
+      "publishedAt": "2026-12-12T06:00:10.000Z",
+      "collectedAt": "2026-12-13T04:09:11.686Z",
+      "text": "Nike Celebrates Lunar New Year 2027 With \"Year of the Goat\" Moon Shoe Name: Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY”Colorway: Multi-colorSKU: JF1981-112, JF1980-660MSRP: TBCRelease Date: February 2027Where to Buy: NikeNike is reaching back to its earliest archives for the 2027 Lunar New Year, prepping a two-piece Nike Moon Shoe collection for February 2027. Originally unveiled in 1972, the legendary silhouette stands as Nike's oldest sneaker and the first model in the brand's history to adopt the signature grid-patterned rubber Waffle outsole, a design that earned its moniker from the lunar crater-like footprints it left behind when running.Updated with modern technology for contemporary wear, the celebratory Chinese New Year pack arrives in two contrasting palettes. The first pair leans into festive heritage with a bold \"Campus Red/Tar Black/Black/Campus Red\" colorway, while the second opts for a cleaner aesthetic dressed in \"Natural White/Brandy White/Metallic Silver/Natural White.\"Pricing has yet to be announced, but the Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” is expected to release via Nike and select Retailers in February 2027. Click here to view full gallery at Hypebeast"
     }
   ]
 }
