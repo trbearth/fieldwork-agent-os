@@ -1,8 +1,18 @@
-# Fieldwork Daily Signal — 2026-12-13
+# Fieldwork Daily Signal — 2026-12-14
 
-Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
+Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
-## 1. Quiet performance
+## 1. Decorated basics
+
+**emerging · score 45 · confidence 31% · youth 52%**
+
+Decorated basics is appearing across 1 independent public source.
+
+3 observations · 1 independent source · +50% seven-day velocity
+
+- [Bag Charms Are Having a Moment. But What If Yours Had an Attitude?](https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude) — Hypebeast, Dec 13
+
+## 2. Quiet performance
 
 **emerging · score 43 · confidence 19% · youth 54%**
 
@@ -11,16 +21,6 @@ Quiet performance is appearing across 1 independent public source.
 1 observation · 1 independent source · +100% seven-day velocity
 
 - [Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection](https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date) — Hypebeast, Dec 11
-
-## 2. Decorated basics
-
-**emerging · score 32 · confidence 26% · youth 49%**
-
-Decorated basics is appearing across 1 independent public source.
-
-2 observations · 1 independent source · +0% seven-day velocity
-
-- [Vivienne Westwood Took Over Mexico City With Its First Latin American Runway](https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway) — Hypebeast, Dec 11
 
 ## Method note
 

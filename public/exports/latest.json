@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-13",
+    "id": "2026-12-14",
     "mode": "live",
-    "displayDate": "DEC 12, 2026, 11:09 PM EST",
-    "generatedAt": "2026-12-13T04:09:12.937Z",
-    "itemsCollected": 28,
+    "displayDate": "DEC 13, 2026, 10:34 PM EST",
+    "generatedAt": "2026-12-14T03:34:21.832Z",
+    "itemsCollected": 34,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -24,8 +24,28 @@
       }
     ]
   },
-  "summary": "Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
+    {
+      "id": "decorated-basics",
+      "name": "Decorated basics",
+      "stage": "emerging",
+      "score": 45,
+      "confidence": 31,
+      "youthRelevance": 52,
+      "direction": "up",
+      "thesis": "Decorated basics is appearing across 1 independent public source.",
+      "whyNow": "3 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "3 observations · 1 independent source · +50% seven-day velocity",
+      "citations": [
+        {
+          "title": "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?",
+          "source": "Hypebeast",
+          "date": "Dec 13",
+          "url": "https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude"
+        }
+      ]
+    },
     {
       "id": "quiet-performance",
       "name": "Quiet performance",
@@ -45,42 +65,22 @@
           "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
         }
       ]
-    },
-    {
-      "id": "decorated-basics",
-      "name": "Decorated basics",
-      "stage": "emerging",
-      "score": 32,
-      "confidence": 26,
-      "youthRelevance": 49,
-      "direction": "flat",
-      "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
-          "source": "Hypebeast",
-          "date": "Dec 11",
-          "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway"
-        }
-      ]
     }
   ],
   "cooling": {
-    "name": "Decorated basics",
-    "reason": "2 mentions this week versus 2 in the prior seven-day window."
+    "name": "No reliable cooling signal",
+    "reason": "More history is required."
   },
   "prediction": {
-    "title": "Quiet performance moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
+    "title": "Decorated basics moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1213",
-    "name": "Quiet performance",
-    "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
+    "code": "AUTO 1214",
+    "name": "Decorated basics",
+    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
-      "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection"
+      "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?"
     ]
   }
 }

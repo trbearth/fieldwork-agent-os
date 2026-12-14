@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-13",
+    "id": "social-2026-12-14",
     "mode": "live",
-    "generatedAt": "2026-12-13T04:09:23.528Z",
-    "postsCollected": 27,
+    "generatedAt": "2026-12-14T03:34:31.602Z",
+    "postsCollected": 28,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -44,11 +44,11 @@
       "id": "washed-tailoring",
       "name": "Washed tailoring",
       "stage": "emerging",
-      "score": 67,
-      "confidence": 60,
-      "youthRelevance": 62,
-      "velocity": -9,
-      "evidence": "10 public posts · 1 network · 7-day comparison",
+      "score": 72,
+      "confidence": 62,
+      "youthRelevance": 63,
+      "velocity": 0,
+      "evidence": "11 public posts · 1 network · 7-day comparison",
       "citations": [
         {
           "title": "I have a challenge for sewing mastodon, specifically: - sewing patterns - romantic/trad goth - mensw",
@@ -66,8 +66,8 @@
           "network": "Mastodon"
         },
         {
-          "title": "Valet 1.22 is out. New since 1.18: • Seasons: winter skin in spring, light tan in autumn, and mixing",
-          "url": "https://mstdn.social/@flaneurscafe/117694599168921134",
+          "title": "This week I audited Valet, my style-advice tool, against its own written principles: Z3 proofs where",
+          "url": "https://mstdn.social/@flaneurscafe/117779757267891517",
           "network": "Mastodon"
         }
       ]
@@ -109,7 +109,7 @@
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "27 observations"
+      "reason": "28 observations"
     },
     {
       "id": "bluesky",
