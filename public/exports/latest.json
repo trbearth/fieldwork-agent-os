@@ -1,21 +1,21 @@
 {
   "run": {
-    "id": "2026-12-14",
+    "id": "2026-12-15",
     "mode": "live",
-    "displayDate": "DEC 13, 2026, 10:34 PM EST",
-    "generatedAt": "2026-12-14T03:34:21.832Z",
-    "itemsCollected": 34,
+    "displayDate": "DEC 15, 2026, 04:51 AM EST",
+    "generatedAt": "2026-12-15T09:51:47.167Z",
+    "itemsCollected": 60,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 30
+        "count": 29
       },
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 9
+        "count": 11
       },
       {
         "source": "Hypebeast",
@@ -30,13 +30,13 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 45,
-      "confidence": 31,
+      "score": 54,
+      "confidence": 29,
       "youthRelevance": 52,
       "direction": "up",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "3 mentions this week versus 2 in the prior seven-day window.",
-      "evidence": "3 observations · 1 independent source · +50% seven-day velocity",
+      "whyNow": "3 mentions this week versus 0 in the prior seven-day window.",
+      "evidence": "3 observations · 1 independent source · +100% seven-day velocity",
       "citations": [
         {
           "title": "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?",
@@ -76,7 +76,7 @@
     "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1214",
+    "code": "AUTO 1215",
     "name": "Decorated basics",
     "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
