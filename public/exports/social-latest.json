@@ -2,8 +2,8 @@
   "run": {
     "id": "social-2026-12-16",
     "mode": "live",
-    "generatedAt": "2026-12-16T05:46:13.978Z",
-    "postsCollected": 26,
+    "generatedAt": "2026-12-16T20:56:13.807Z",
+    "postsCollected": 27,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -44,11 +44,11 @@
       "id": "washed-tailoring",
       "name": "Washed tailoring",
       "stage": "emerging",
-      "score": 62,
-      "confidence": 58,
-      "youthRelevance": 61,
-      "velocity": -25,
-      "evidence": "9 public posts · 1 network · 7-day comparison",
+      "score": 70,
+      "confidence": 60,
+      "youthRelevance": 69,
+      "velocity": 0,
+      "evidence": "10 public posts · 1 network · 7-day comparison",
       "citations": [
         {
           "title": "Valet 1.36 is out, a menswear colour and outfit tool: • The \"tonal column\" is now measured on jacket",
@@ -66,8 +66,8 @@
           "network": "Mastodon"
         },
         {
-          "title": "The open parka frames a blue Oxford shirt, a green-and-navy striped tie and two gold buttons on the ",
-          "url": "https://mastodon.social/@seoul_trad/117788028077357353",
+          "title": "It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra",
+          "url": "https://pixelfed.social/p/DavidHilbert1205/1038769813845605458",
           "network": "Mastodon"
         }
       ]
@@ -109,7 +109,7 @@
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "26 observations"
+      "reason": "27 observations"
     },
     {
       "id": "bluesky",

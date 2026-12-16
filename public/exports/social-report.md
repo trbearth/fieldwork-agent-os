@@ -13,14 +13,14 @@
 
 ## 2. Washed tailoring
 
-**emerging · score 62 · confidence 58% · youth 61%**
+**emerging · score 70 · confidence 60% · youth 69%**
 
-9 public posts · 1 network · 7-day comparison
+10 public posts · 1 network · 7-day comparison
 
 - [Valet 1.36 is out, a menswear colour and outfit tool: • The "tonal column" is now measured on jacket](https://mstdn.social/@flaneurscafe/117738853554361069) — Mastodon
 - [Valet 1.33. Since 1.25 the theme has been honesty about what Valet knows. Your skin is now read as a](https://mstdn.social/@flaneurscafe/117732985454614465) — Mastodon
 - [This week I audited Valet, my style-advice tool, against its own written principles: Z3 proofs where](https://mstdn.social/@flaneurscafe/117779757267891517) — Mastodon
-- [The open parka frames a blue Oxford shirt, a green-and-navy striped tie and two gold buttons on the ](https://mastodon.social/@seoul_trad/117788028077357353) — Mastodon
+- [It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra](https://pixelfed.social/p/DavidHilbert1205/1038769813845605458) — Mastodon
 
 ## 3. Decorated basics
 
@@ -35,7 +35,7 @@
 
 ## Network status
 
-- **mastodon:** ready — 26 observations
+- **mastodon:** ready — 27 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.
