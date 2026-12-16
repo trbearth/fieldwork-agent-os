@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-15",
+    "id": "2026-12-16",
     "mode": "live",
-    "displayDate": "DEC 15, 2026, 04:51 AM EST",
-    "generatedAt": "2026-12-15T09:51:47.167Z",
-    "itemsCollected": 60,
+    "displayDate": "DEC 16, 2026, 12:46 AM EST",
+    "generatedAt": "2026-12-16T05:46:05.091Z",
+    "itemsCollected": 49,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,17 +15,43 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 11
+        "count": 9
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 20
+        "count": 18
       }
     ]
   },
-  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
+    {
+      "id": "quiet-performance",
+      "name": "Quiet performance",
+      "stage": "emerging",
+      "score": 58,
+      "confidence": 38,
+      "youthRelevance": 65,
+      "direction": "up",
+      "thesis": "Quiet performance is appearing across 2 independent public sources.",
+      "whyNow": "2 mentions this week versus 0 in the prior seven-day window.",
+      "evidence": "2 observations · 2 independent sources · +100% seven-day velocity",
+      "citations": [
+        {
+          "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+          "source": "Hypebeast",
+          "date": "Dec 11",
+          "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
+        },
+        {
+          "title": "Nike's Next Waterproof Air Max Is a Chocolate-Covered Treat",
+          "source": "Highsnobiety",
+          "date": "Dec 15",
+          "url": "https://www.highsnobiety.com/p/nike-air-max-95-gore-tex-baroque-brown/"
+        }
+      ]
+    },
     {
       "id": "decorated-basics",
       "name": "Decorated basics",
@@ -45,26 +71,6 @@
           "url": "https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude"
         }
       ]
-    },
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 43,
-      "confidence": 19,
-      "youthRelevance": 54,
-      "direction": "up",
-      "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 0 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · +100% seven-day velocity",
-      "citations": [
-        {
-          "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
-          "source": "Hypebeast",
-          "date": "Dec 11",
-          "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
-        }
-      ]
     }
   ],
   "cooling": {
@@ -72,15 +78,16 @@
     "reason": "More history is required."
   },
   "prediction": {
-    "title": "Decorated basics moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
+    "title": "Quiet performance moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test quiet performance in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1215",
-    "name": "Decorated basics",
-    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
+    "code": "AUTO 1216",
+    "name": "Quiet performance",
+    "thesis": "A deliberately small, evidence-checking batch built around quiet performance.",
     "objects": [
-      "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?"
+      "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+      "Nike's Next Waterproof Air Max Is a Chocolate-Covered Treat"
     ]
   }
 }

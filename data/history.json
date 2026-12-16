@@ -4970,482 +4970,46 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-16",
+      "mode": "live",
+      "displayDate": "DEC 16, 2026, 12:46 AM EST",
+      "generatedAt": "2026-12-16T05:46:05.091Z",
+      "itemsCollected": 49,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 29
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 9
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 18
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "quiet-performance",
+          "score": 58,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 54,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "a6cabbf389263498",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Palomo Spain Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/palomo-spain",
-      "publishedAt": "2026-09-16T16:29:44.000Z",
-      "collectedAt": "2026-09-16T16:32:26.754Z",
-      "text": "Palomo Spain Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "ff6052155470a28a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Watch Vogue Cover Star Michael B. Jordan in “The Fitting”",
-      "url": "https://www.vogue.com/article/final-fitting-michael-b-jordan",
-      "publishedAt": "2026-09-16T16:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "Watch Vogue Cover Star Michael B. Jordan in “The Fitting” The fitting before a major shoot can be demanding, it can be vulnerable—but when Michael B. Jordan stopped by the Adelphi ahead of his October 2026 Vogue cover shoot, the intimacy was on another level."
-    },
-    {
-      "id": "caca50fcbf200097",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Meet the Chrome Hearts Collector Who Amassed a Collection So Large He Had to Open His Own Store",
-      "url": "https://www.vogue.com/article/chrome-hearts-raphael-badalov-byraph-store",
-      "publishedAt": "2026-09-16T15:57:08.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "Meet the Chrome Hearts Collector Who Amassed a Collection So Large He Had to Open His Own Store Raphael Badalov is 22-years-old but a die-hard Chrome Hearts fan that has collected the brand and has opened a store to sell some of its most beloved items."
-    },
-    {
-      "id": "9e7bf866475b6fd9",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Anne Hathaway Embarks on an Odyssey of Maternity Style—From Below-the-Bump ’Fits to Bespoke Gowns",
-      "url": "https://www.vogue.com/slideshow/anne-hathaway-the-odyssey-maternity-style",
-      "publishedAt": "2026-09-16T15:39:15.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "Anne Hathaway Embarks on an Odyssey of Maternity Style—From Below-the-Bump ’Fits to Bespoke Gowns ‘The Odyssey’ may be over, but Anne Hathaway’s maternity style is just getting started."
-    },
-    {
-      "id": "2d6d5915218f47a6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Why Would Fashion Ever Ban Sheep Wool?",
-      "url": "https://www.vogue.com/article/why-would-fashion-ever-ban-wool",
-      "publishedAt": "2026-09-16T15:27:21.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "Why Would Fashion Ever Ban Sheep Wool? Having moved the needle on fur and leather, Peta protestors are now calling on fashion to phase out sheep wool from clothing. But questions remain over whether the industry could — and should — do so."
-    },
-    {
-      "id": "32b6f972cbb33e25",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "“Foundation Nails” Are No-Makeup Makeup For Your Nails",
-      "url": "https://www.vogue.com/article/foundation-nails",
-      "publishedAt": "2026-09-16T15:20:07.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "“Foundation Nails” Are No-Makeup Makeup For Your Nails How to get the latest clean girl manicure, which is inspired by a luminous foundation."
-    },
-    {
-      "id": "88eb9651b12cc703",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Bride Wore Vintage ’90s Valentino and Her Grandmother’s Bracelet for Her Beachside Wedding in Mexico",
-      "url": "https://www.vogue.com/slideshow/sarah-istel-and-david-shay-wedding",
-      "publishedAt": "2026-09-16T15:14:37.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "The Bride Wore Vintage ’90s Valentino and Her Grandmother’s Bracelet for Her Beachside Wedding in Mexico Sarah Istel married David Shay in a Los Cabos wedding weekend that featured disco, tacos, beach partying, and plenty of sentimental touches."
-    },
-    {
-      "id": "fdd245461ab9b674",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "113 Bride-Worthy Looks From the NYFW Spring 2027 Runways",
-      "url": "https://www.vogue.com/slideshow/spring-2027-fashion-month-bridal-inspiration",
-      "publishedAt": "2026-09-16T14:58:12.000Z",
-      "collectedAt": "2026-09-16T16:32:26.755Z",
-      "text": "113 Bride-Worthy Looks From the NYFW Spring 2027 Runways The New York Fashion Week spring 2027 runways are full of pieces that are perfect for a wedding wardrobe. See the best bridal looks from the shows this season."
-    },
-    {
-      "id": "babe09940056698c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Why Brown Ballet Flats Are the Chicest Fall Shoe Trend to Embrace",
-      "url": "https://www.vogue.com/article/best-brown-ballet-flats",
-      "publishedAt": "2026-09-16T14:27:43.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Why Brown Ballet Flats Are the Chicest Fall Shoe Trend to Embrace From The Row and Staud to Cos and Aeyde, shop the best brown ballet flats to wear with all your fall looks."
-    },
-    {
-      "id": "9137e87d880a5ea5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Kim Kardashian and Ludovic de Saint Sernin Will Release a Skims Collaboration",
-      "url": "https://www.vogue.com/article/kim-kardashian-ludovic-de-saint-sernin-skims-collaboration",
-      "publishedAt": "2026-09-16T14:26:46.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Kim Kardashian and Ludovic de Saint Sernin Will Release a Skims Collaboration “The pieces we made are really classic and simple designs,” says Kardashian. “It has the Ludovic sex element to it, mixed with the simplicity of Skims.”"
-    },
-    {
-      "id": "81629813991429f3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Stella Jean Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stella-jean",
-      "publishedAt": "2026-09-16T16:29:44.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Stella Jean Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "34c009793a8af16f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Exclusive: Lena Dunham Is a Mother! The Sweet, Singular Story of How She Prepared",
-      "url": "https://www.vogue.com/article/lena-dunham-shopping-for-baby-october-2026",
-      "publishedAt": "2026-09-16T14:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Exclusive: Lena Dunham Is a Mother! The Sweet, Singular Story of How She Prepared Anxiously awaiting the birth of her child via surrogate, Lena Dunham turned to one thing she could control: building the infant wardrobe of her dreams."
-    },
-    {
-      "id": "e0905fcbc3a21e55",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "LuxExperience Returns Net-a-Porter and Mr Porter to Growth",
-      "url": "https://www.vogue.com/article/luxexperience-returns-net-a-porter-and-mr-porter-to-growth",
-      "publishedAt": "2026-09-16T13:01:20.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "LuxExperience Returns Net-a-Porter and Mr Porter to Growth With a focus on top-tier customers, full-price selling and improved engagement, the retail group has now successfully achieved quarterly growth across all segments."
-    },
-    {
-      "id": "149f08838c70d909",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "BCBGMaxAzria Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bcbg-max-azria",
-      "publishedAt": "2026-09-16T16:29:44.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "BCBGMaxAzria Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "1fb8ab52556a2a77",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Michael B. Jordan on ‘The Thomas Crown Affair’ and How He Doesn’t Think of Himself as a Movie Star | Vogue’s October 2026 Cover Story",
-      "url": "https://www.vogue.com/article/michael-b-jordan-october-cover-2026-interview",
-      "publishedAt": "2026-09-16T12:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Michael B. Jordan on ‘The Thomas Crown Affair’ and How He Doesn’t Think of Himself as a Movie Star | Vogue’s October 2026 Cover Story See inside Michael B. Jordan’s cover story for Vogue’s October 2026 issue."
-    },
-    {
-      "id": "f7dd2de6e07bb6f1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "9 Adorable Photos of a (Very) Young Michael B. Jordan",
-      "url": "https://www.vogue.com/slideshow/9-adorable-photos-of-a-very-young-michael-b-jordan",
-      "publishedAt": "2026-09-16T12:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "9 Adorable Photos of a (Very) Young Michael B. Jordan In celebration of Jordan’s October 2026 Vogue cover, we revisit some of his very earliest years onscreen, when he was still a leading man in the making."
-    },
-    {
-      "id": "f4d4f672e152dabc",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Bella Hadid Packed Her Best Vintage for a New York Fashion Week Return",
-      "url": "https://www.vogue.com/article/bella-hadid-vintage-looks-new-york-fashion-week",
-      "publishedAt": "2026-09-16T10:15:37.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Bella Hadid Packed Her Best Vintage for a New York Fashion Week Return After nearly two years away from NYFW, Bella Hadid returned to Manhattan with a suitcase full of archival Prada, Valentino, and Ralph Lauren."
-    },
-    {
-      "id": "2bfdb8e60a2789cf",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Dario Vitale Appointed Creative Director of Emporio Armani",
-      "url": "https://www.vogue.com/article/dario-vitale-appointed-creative-director-of-emporio-armani",
-      "publishedAt": "2026-09-16T10:04:54.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "Dario Vitale Appointed Creative Director of Emporio Armani Vitale, who exited Versace after just one season, becomes the first external designer ever appointed to lead an Armani line."
-    },
-    {
-      "id": "d5ea043567a58283",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "8 Cabins to Rent for a Cozy Fall Weekend Getaway",
-      "url": "https://www.vogue.com/article/best-cabins-to-rent-for-fall",
-      "publishedAt": "2026-09-16T10:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.756Z",
-      "text": "8 Cabins to Rent for a Cozy Fall Weekend Getaway From Vermont to Maine, we pulled eight cabins to rent for your next autumn trip. Between modernist structures and classically rustic cottages, this list has something for every traveler."
-    },
-    {
-      "id": "cb4e97c7ea182279",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "35+ Best Cocktail Dresses for Weddings and Beyond",
-      "url": "https://www.vogue.com/article/best-cocktail-dress-styles",
-      "publishedAt": "2026-09-16T10:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.757Z",
-      "text": "35+ Best Cocktail Dresses for Weddings and Beyond Shop the best cocktail dresses to be the best dressed at any event or wedding (second to the bride, of course)."
-    },
-    {
-      "id": "63fbd62684e25106",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Alo’s Handbag Collection Enters Its Second Chapter",
-      "url": "https://www.vogue.com/article/alo-handbags",
-      "publishedAt": "2026-09-16T10:00:00.000Z",
-      "collectedAt": "2026-09-16T16:32:26.757Z",
-      "text": "Alo’s Handbag Collection Enters Its Second Chapter A comprehensive guide to the handbag line from lifestyle brand Alo, a debut collection of luxury handbags, handcrafted in beautiful leather."
-    },
-    {
-      "id": "8b652c712829fa89",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Markarian Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/markarian",
-      "publishedAt": "2026-09-16T16:29:44.000Z",
-      "collectedAt": "2026-09-16T16:32:26.757Z",
-      "text": "Markarian Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "fc137585f8354f7e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Staud Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/staud",
-      "publishedAt": "2026-09-16T16:29:44.000Z",
-      "collectedAt": "2026-09-16T16:32:26.757Z",
-      "text": "Staud Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "45be94bf69447cc1",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "McDonald's Served Up the Tastiest Ball Shoe of the Season",
-      "url": "https://www.highsnobiety.com/p/adidas-crazy-energy-mcdonalds/",
-      "publishedAt": "2026-09-16T16:09:00.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "McDonald's Served Up the Tastiest Ball Shoe of the Season adidas honors the annual showcase with a bold performance retro, introducing the adidas Crazy Energy McDonald’s All American."
-    },
-    {
-      "id": "0b605e08daaedd2e",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Photographer Colin Dodgson Made a Book About Nothing. That’s the Point.",
-      "url": "https://www.highsnobiety.com/p/colin-dodgson-photographer-earthquake-weather/",
-      "publishedAt": "2026-09-16T14:50:09.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "Photographer Colin Dodgson Made a Book About Nothing. That’s the Point. The photographer's new book, Earthquake Weather, draws unexpected connections between otherwise disparate subjects."
-    },
-    {
-      "id": "504cee9c1c642329",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "PUMA and KWN Awaken the Senses At NYFW",
-      "url": "https://www.highsnobiety.com/p/puma-and-kwn-awaken-the-senses-at-nyfw/",
-      "publishedAt": "2026-09-16T13:56:53.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "PUMA and KWN Awaken the Senses At NYFW Puma took over listening space Silence Please for New York Fashion Week, where they hosted an evening dedicated to the five senses with British rapper KWN and Canadian R&B singer Mustafa."
-    },
-    {
-      "id": "65ced10f9949dfdd",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "How To Run Like A Local In: Berlin",
-      "url": "https://www.highsnobiety.com/p/zalando-run-like-a-local-berlin/",
-      "publishedAt": "2026-09-16T13:20:06.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "How To Run Like A Local In: Berlin RUN LIKE A LOCAL: Berlin edition. Runner Biel shares his favorite routes, coffee stops, and recovery spots for the BMW Berlin Marathon, powered by Zalando."
-    },
-    {
-      "id": "059c29e955bf98c7",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Air Max 95 Goes Nude",
-      "url": "https://www.highsnobiety.com/p/nike-air-max-95-sneaker-nude/",
-      "publishedAt": "2026-09-16T12:53:03.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "Nike’s Air Max 95 Goes Nude Nike's nude-toned Air Max 95 sneaker is a neutral take on one of the Swoosh's best sneakers to date."
-    },
-    {
-      "id": "db19f8d66575deea",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "New Balance’s New Skate Shoe Is Having a Shell of a Time",
-      "url": "https://www.highsnobiety.com/p/new-balance-numeric-480-x-civil/",
-      "publishedAt": "2026-09-16T10:16:14.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "New Balance’s New Skate Shoe Is Having a Shell of a Time New Balance’s Numeric 480 gets a clam-inspired makeover through its first collaboration with Rhode Island skate shop Civil."
-    },
-    {
-      "id": "c22d80b321e6cf19",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "To Society Archive, Nostalgia Tastes Like Ice-Cold Lemonade and a PB&J",
-      "url": "https://www.highsnobiety.com/p/society-archive-runway/",
-      "publishedAt": "2026-09-16T13:19:32.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "To Society Archive, Nostalgia Tastes Like Ice-Cold Lemonade and a PB&J Society Archive is the hip downtown-cool clothing label quite literally making new clothes from vintage by recreating old-school classics with new-school craft."
-    },
-    {
-      "id": "70b262d3a9525d51",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "This Designer Label Helped Make On Cool. Next? Its Own Shoe",
-      "url": "https://www.highsnobiety.com/p/paf-sneaker/",
-      "publishedAt": "2026-09-16T10:09:12.000Z",
-      "collectedAt": "2026-09-16T16:32:28.275Z",
-      "text": "This Designer Label Helped Make On Cool. Next? Its Own Shoe The Korean streetwear label Post Archive Faction's great On shoes were just a practice run for its first-ever, incredibly artful sneaker release."
-    },
-    {
-      "id": "5d7ddc58b9374f17",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "MODMNT's FW26 Collection Turns Military Archives Into a Modular Wardrobe",
-      "url": "https://hypebeast.com/2026/9/modmnts-fw-2026-collection-turns-military-release-info",
-      "publishedAt": "2026-09-16T14:41:08.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "MODMNT's FW26 Collection Turns Military Archives Into a Modular Wardrobe Summary MODMNT (by NANGA) has begun rolling out its 2026 Fall/Winter collection, 'Beautifully Unpredictable,' featuring modular, military/outdoor-inspired pieces.Made predominantly in Japan, using Spanish duck down, the designs blend British and U.S. military references with an original plaid pattern.The collection releases in stages starting Friday, September 18. MODMNT, a brand developed by NANGA CO., LTD., one of Japan's leading outdoor brands, has begun delivering its 2026 Fall/Winter collection.Taking its name from \"Modulement,\" a coined term born from the combination of “Module”, “Mode”, “Equipment”, and “Element”, MODMNT reinterprets outdoor, military, and vintage elements through a contemporary lens. By redefining the contemporary wardrobe through a modular philosophy, each piece is like a tool that can be freely selected, expanded, and combined.This season, MODMNT presents 'Beautifully Unpredictable.' The collection translates the free-form processes of layering, removing, adding, and rearranging into its designs, proposing a layered style in which combining different parts creates varying looks.The core liner down series introduces a new \"Navy\" colorway, designed to be worn both on its own and layered with other pieces. Among the outerwear, the lineup includes the MK Jacket, which combines details from British Royal Air Force jackets, the U.S. military's M-41 and CWU-36/P, and airborne trooper gear; the MF Jacket, inspired by the M-65 field jacket; a hooded shirt based on a U.S. Navy smock; and the MAG Pants, based on U.S. military helicopter crew pants and featuring large side-zip pockets.The collection also incorporates the brand's own original check pattern construction, expressing MODMNT's distinctive design language through both color palette and pattern. With the exception of some accessories, the items are produced domestically in Japan, and the down products use Spanish duck down, reflecting the brand's long-cultivated down manufacturing expertise.The MODMNT 2026 Fall/Winter collection will be released in stages starting Friday, September 18. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "5ff6a148cdcb8cf9",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Hublot and Jeff Koons Reframe Contemporary Art With Two Radical Timepiece Collaborations",
-      "url": "https://hypebeast.com/2026/9/hublot-jeff-koons-collaboration-collection-release-info",
-      "publishedAt": "2026-09-16T13:00:45.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "Hublot and Jeff Koons Reframe Contemporary Art With Two Radical Timepiece Collaborations Summary Hublot partners with Jeff Koons to launch two art-driven limited-edition timepieces.The Classic Fusion Balloon Dog features \"puffed\" 3D geometry in steel and colored aluminum.The MP-14 Origin debuts Hublot’s first automatic central tourbillon inside a sapphire case. Hublot has announced a major partnership with world-renowned contemporary artist Jeff Koons, bringing his iconic sculptural language into the world of horology. Both Koons and Hublot share a philosophy of transforming tension into harmony and material into meaning, making this partnership a natural extension of their creative DNA. The collaboration introduces two standout models that merge Koons’ playful yet precise artistry with Hublot’s technical mastery: the Classic Fusion Balloon Dog by Jeff Koons and the MP‑14 Origin by Jeff Koons Sapphire Titanium.The Classic Fusion Balloon Dog by Jeff Koons reinterprets Hublot’s sleek dress-sports design language through the lens of the artist’s famous Celebration series sculpture. To mimic the internal tension and air-inflated volume of balloon animals, every surface of the 42mm case, bezel, dial, and sapphire crystal has been re-engineered with convex, \"puffed\" forms using 5-axis CNC milling. Decorative codes abound: a rubber-molded crown styled like a balloon’s inflation valve, a flexible rubber \"dog tail\" extending at 10:30, 3D Super-LumiNova indices, and a seconds hand featuring a miniature Balloon Dog counterweight. Powered by the automatic HUB1710 calibre with a custom rounded tungsten rotor, the edition is limited to 200 pieces per execution across three colorways - mirror-polished stainless steel, red anodized aluminum, and blue anodized aluminum - retailing at $25,100 USD.Pushing high horology into radical territory, the MP-14 Origin by Jeff Koons Sapphire Titanium acts as an experimental laboratory of mechanical art inspired by the cosmic birth of time. Housed in a 44mm octagonal transparent sapphire box case that requires over 534 hours of precision machining, the watch presents a gravitational architecture where concentric 18K white gold rings, set with 202 baguette diamonds and blue sapphires, orbit a central core.Protected by a translucent blue-varnished sapphire dome evoking Koons’ Gazing Ball works, the timepiece debuts Hublot’s first automatic central tourbillon. The system is driven by the 594-component, peripheral-rotor HUB9014 movement, u"
-    },
-    {
-      "id": "78d7f1741bef4c6e",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Jeremy Fall and Shake Shack Take Over the Original Madison Square Park Stand for One Morning Only",
-      "url": "https://hypebeast.com/2026/9/shake-shack-jeremy-fall-one-day-only-event-madison-square-park-announcement-info",
-      "publishedAt": "2026-09-16T13:00:07.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "Jeremy Fall and Shake Shack Take Over the Original Madison Square Park Stand for One Morning Only Summary Shake Shack and chef Jeremy Fall have built a two-item breakfast menu that reinterprets his Short Order and Drugstore projectsThe collaboration runs for a single morning at Shake Shack's original Madison Square Park location and nowhere elseA \"Breakfast Chopped Cheese\" and an \"Orange Dream Smoothie\" make up the entire lineup, each co-created with Shack Executive Chef John Karangis Shake Shack and chef Jeremy Fall have linked for a one-day-only breakfast collaboration at the burger chain's original Madison Square Park location, translating two of Fall's projects into a pair of morning specials. The menu draws on Drugstore, his all-day concept, and Short Order, his street-side breakfast show, reworking both through Shake Shack's kitchen.The savory half of the menu comes from the Short Order side. The Breakfast Chopped Cheese reworks the New York bodega staple with Shack breakfast sausage, applewood-smoked bacon, and American cheese chopped together on the grill, the same technique that defines a classic chopped cheese. It is finished with hard-boiled eggs, lettuce, tomato, and onion, stacked on a toasted double potato bun, with a house-made deviled egg sauce served on the side for dipping.The drink leans into the Drugstore concept and its nostalgic streak. The Orange Dream Smoothie starts from Shake Shack's house-made vanilla custard and blends in an all-organic lineup of orange juice, mango, cauliflower, vanilla collagen, maple syrup, vanilla extract, coconut cream, and orange zest. The result is engineered to echo the flavor of an orange creamsicle, folding a functional-ingredient list into a deliberately throwback profile.Both items were co-created by Shake Shack Executive Chef John Karangis and Fall, and neither is sticking around. The collaboration is a strictly limited affair, available for a two-hour window at a single location before it disappears for good, making it a one-morning-only outing rather than a rollout with a second act.The Shake Shack x Jeremy Fall breakfast menu is available Tuesday, September 22 from 8 to 10 a.m., exclusively at the Madison Square Park Shake Shack. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "0121f5580b93439d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "LAYERED Taps Collina Strada for a Whimsically Expressive Home Collection",
-      "url": "https://hypebeast.com/2026/9/layered-taps-collina-strada-for-a-whimsically-expressive-home-collection",
-      "publishedAt": "2026-09-16T12:25:58.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "LAYERED Taps Collina Strada for a Whimsically Expressive Home Collection Summary LAYERED x Collina Strada debut home collection of four rugs and two sofas.Designs feature signature pink/green tones, plaid and sculptural flower rugs.Hand‑tufted craftsmanship emphasizes organic forms, individuality, and tactile storytelling. Swedish design house LAYERED has partnered with New York-based fashion label Collina Strada to release a landmark home furnishing collection. This collaboration marks a significant milestone for both brands, serving as LAYERED’s first partnership with a fashion designer and Collina Strada’s inaugural foray into interior design products.The collaboration comprises four hand-tufted rugs and two sofas, spanning models like the Rosso Garden and Rosso Plaid, that translate the intuitive energy of contemporary ready-to-wear into enduring homewares. Anchored by Taymour’s signature pink and green tones, the designs directly reference Collina Strada’s brand history and previous fashion iterations. For instance, one rug pattern is lifted directly from the floor of the label’s New York flagship store, while another design prominently features the distinct plaid showcased on the brand's FW26 runway. The collection also introduces two flower-shaped sculptural rugs, such as the Petal Olive Plum, which utilize organic forms to challenge traditional room geometry and bring a dynamic, natural fluidity to the space.Each rug is hand‑tufted by two to three artisans over several days, with pile heights and edges hand‑carved to capture the spontaneity of a fashion sketch. This meticulous process ensures every piece carries unique variations, echoing Collina Strada’s ethos of imperfection as beauty. To further mimic the tactile structure of hand-drawn fashion illustrations, the pile heights and edges of the rugs are individually hand-carved, ensuring unique textural variations across every piece. This LAYERED x Collina Strada collection is available now us.layeredinterior.com. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "aafb9cb15823c071",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Dario Vitale Appointed Creative Director of Emporio Armani and Giorgio Armani Accessories",
-      "url": "https://hypebeast.com/2026/9/dario-vitale-emporio-armani-creative-director-giorgio-armani-accessories-announcement",
-      "publishedAt": "2026-09-16T12:21:34.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "Dario Vitale Appointed Creative Director of Emporio Armani and Giorgio Armani Accessories Summary Armani Group has officially named Dario Vitale as the creative director of Emporio Armani and Giorgio Armani AccessoriesThe appointment marks the first external design lead hired across the brand following founder Giorgio Armani's passing in 2025Vitale previously led design teams at Miu Miu for 14 years before a brief tenure as creative director at Versace Emporio Armani has officially appointed Dario Vitale as its new creative director, effective immediately. Vitale will also assume the role of creative director for Giorgio Armani Accessories, marking the first time the Armani Group has brought in an external creative leader to steer one of its primary fashion lines.The appointment represents a major generational shift for the Italian fashion house following the passing of founder Giorgio Armani in September 2025. Vitale arrives at the house after a brief tenure at Versace and a 14-year career at Miu Miu under Miuccia Prada, where he served as design director of ready-to-wear and head of image. His extensive experience guiding Miu Miu through rapid growth will inform his direction at Emporio Armani, which was originally established in 1981 as a youthful, metropolitan brand.The transition comes as Armani Group's designated creative heirs, Silvana Armani and Leo Dell'Orco, prepare to showcase their final co-ed presentation for Emporio Armani on September 24, 2026. Vitale will step into his dual role immediately to construct a new chapter for the label ahead of his official debut runway collection for the Fall/Winter 2027 season. View this post on InstagramA post shared by Emporio Armani (@emporioarmani) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "951eb9a1732089bd",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "USM and Symbol Audio Open The Doors to a \"Record Shop\" in London",
-      "url": "https://hypebeast.com/2026/9/usm-symbol-audio-record-shop-london-design-festival",
-      "publishedAt": "2026-09-16T11:44:17.000Z",
-      "collectedAt": "2026-09-16T16:32:29.668Z",
-      "text": "USM and Symbol Audio Open The Doors to a \"Record Shop\" in London Swiss furniture favorite USM has transformed its London store into a record shop, filled with pieces from its Symbol Audio collaboration. Installed as part of this week's London Design Festival (which runs until Sunday, September 20) the \"USM Record Store\" takes over the Marylebone space, paying homage to the connection between design and music through talks, performances, and other activations. Pieces from the existing Symbol collaboration, first launched in 2024, are dotted around – from record stands, to a DJ booth, and vinyl crates to display cabinets. “We’ve held USM in high-regard here at Symbol for a long time, not only for their incredible product, but the clarity of their vision for the world of furniture,\" Walker Tovin, Symbol's brand director said at the time of the first launch. \"The opportunity to work with their legendary catalog of components has been an exciting privilege that we've enjoyed from start to finish.\"In addition, the newest pieces from the collection, which launched in the US earlier this year, will be presented in the UK for the first time. These come in the form of Speaker Module, which are designed to intergrate with the wider system. All of this takes place within the context of a working record shop, which has been curated in collaboration with The Vinyl Factory, where visitors will be able to look through a wide collection of new and old vinyl, while grabbing a coffee (from a bespoke USM coffee bar, of course) from local roaster Origin. USM X Symbol Audio's Record Shop is on view during London Design Festival 2026, and was one of our must-see selections for the week. Check the rest out here. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "00ce14f716a7f74d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "WORKSOUT Puts Its All-over Cartoon Graphics on the Vans Premium Authentic",
-      "url": "https://hypebeast.com/2026/9/worksout-puts-its-all-over-cartoon-graphics-on-the-vans-premium-authentic",
-      "publishedAt": "2026-09-16T11:37:52.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "WORKSOUT Puts Its All-over Cartoon Graphics on the Vans Premium Authentic Name: WORKSOUT x Vans Premium Authentic “WORKGU SAN?”Colorway: White, BlueSKU: TBCMSRP: TBCRelease Date: September 17Where to Buy: WORKSOUTSouth Korean select shop WORKSOUT is teaming up with Vans to release a playful, collaborative take on the Premium Authentic silhouette, officially dubbed the \"WORKGU SAN?\" pack. Scheduled to launch exclusively at WORKSOUT Aoyama in Japan on September 17, 2026, this partnership reimagines the classic canvas sneaker through a whimsical lens.Built around the thematic concept of finding \"unexpected fun encountered in a boring everyday life,\" the design brings a lighthearted, contemporary twist to the heritage footwear model. The release draws heavily on WORKSOUT's distinct brand identity, seamlessly merging Vans' elevated Premium series construction with the Korean label's signature playful energy.Coming in crisp white and navy blue colorways, both iterations feature a custom, all-over graphic print spread across the canvas upper, showcasing WORKSOUT’s cartoon dog mascot, \"WORKGU,\" intertwined with distinctive lettering and the brand's logo. Adding to the detailing, the sneakers are equipped with thick white rope laces threaded through matching white eyelets, alongside traditional Vans branding on the lateral tag and heel spoiler. The shoes are anchored by a classic white vulcanized rubber midsole, which sits above a standout semi-translucent outsole that boldly displays WORKSOUT branding underneath, completing the thoughtful and meticulously detailed finish. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "d93a25b62fa91110",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "KOZABURO Revives Rare 1950s Bandana Art for SS27",
-      "url": "https://hypebeast.com/2026/9/kozaburo-spring-summer-2027-collection-new-york-fashion-week",
-      "publishedAt": "2026-09-16T11:24:55.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "KOZABURO Revives Rare 1950s Bandana Art for SS27 Summary KOZABURO marks 10 years with an SS27 collection inspired by mid-century blues, Ganges River memories, and living fabrics that age over time.Archival 1950s cosmic bandana prints, washed terrycloth fleece and sumi ink-dyed linen-cotton elevate relaxed silhouettes.10-year washed denim debuts on the 1960s-inspired Rockaway Jacket, while unstructured suiting introduces fluid Balloon and Skirt Pants. Nostalgia isn’t just a theme for Kozaburo Akasaka — it’s the engine driving his brand toward its 10-year milestone. Presented at New York Fashion Week, the KOZABURO Spring/Summer 2027 collection, titled “ Beat,” channels the quiet weight of memory, tracing a line from an adolescent voyage to the Ganges River back to long nights sifting through vintage shop racks. Anchored by the raw, soul-stirring heritage of mid-century American blues, the lineup discards rigid structures in favor of fluid, living garments. Cool grays, icy blues and sumi ink dyes set a contemplative tone, specifically engineered to fade, shift, and record the wearer’s journey over time.Americana roots run deep throughout the collection, pulling directly from Akasaka’s personal closet to build a dialogue between past and present. The centerpiece is a cosmic, Indian-crafted bandana print derived from a rare 1950s uncut sheet, sweeping across airy Camp Collar shirts, Koikuchi tops, and unisex Skirt Pants built for summer ease. Athletic nostalgia also gets a thoughtful overhaul through 1940s-style terrycloth fleece. Retro details take center stage, from \"afterhood\" sweatshirts with post-applied hoods to cardigans fitted with split \"boxer\" pockets, seamlessly paired with flowy Jax sweatshorts.Denim, long the spine of the KOZABURO identity, undergoes a dramatic aging process for SS27. Moving away from the dense, unyielding raw textiles of recent seasons, the fabric arrives heavily washed down to mimic ten solid years of wear, softening rigid indigo and charcoal into sun-faded baby blues and muted grays. Archival workwear makes a bold return via the debut Rockaway Jacket - a boxy homage to 1960s utility gear featuring period-accurate small o-ring zippers - complemented by the relaxed cut of the new Short Dexter Pants.Rounding out the presentation is an ambitious reinterpretation of tailoring that completely rejects stiff formality. Utilizing a crisp, highly drapable linen-cotton blend dyed in sumi black and rich indigo, the brand introduces suits de"
-    },
-    {
-      "id": "82b4e21d3525b5af",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Timberland Collaborates With Japanese Rapper Kohjiya for an Elevated Field Boot",
-      "url": "https://hypebeast.com/2026/9/timberland-kohjiya-waterproof-field-boots-release-info",
-      "publishedAt": "2026-09-16T10:43:50.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "Timberland Collaborates With Japanese Rapper Kohjiya for an Elevated Field Boot Name: Timberland x Kohjiya Waterproof Field BootsColorway: TBCSKU: TBCMSRP: ¥30,800 JPY (approx. $199 USD)Release Date: September 26Where to Buy: TimberlandTimberland has partnered with Japanese artist Kohjiya to release a limited-edition Waterproof Field Boot, available from September 26, 2026, at Timberland Boutique Tokyo and Timberland Shibuya PARCO.Retaining the robust, weather-ready construction that made the Field Boot famous, this premium iteration elevates the standard silhouette through deeply personal, customized detailing. The heel of the boot features intricate engravings that pay homage to the artist's roots: his signature \"KJ\" logo, inspired by his personal necklace charm, alongside a dove motif that serves as a symbol of his hometown, Nagasaki. Further cementing the boot's commemorative nature, the original hangtag is stamped with \"TIMELESS,\" referencing the title of Kohjiya’s debut full-length album released earlier in April 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "85c4290d9a4c3589",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Veronica Leoni Redefines American Minimalism for Calvin Klein Spring 2027",
-      "url": "https://hypebeast.com/2026/9/calvin-klein-spring-2027-collection-runway-show-veronica-leoni-new-york-fashion-week",
-      "publishedAt": "2026-09-16T10:07:31.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "Veronica Leoni Redefines American Minimalism for Calvin Klein Spring 2027 Summary Veronica Leoni presented Calvin Klein’s Spring 2027 collection at Terminal Warehouse, showcasing a refined take on American Minimalism.Silhouettes featured elongated proportions, bold color accents, and a custom check pattern inspired by Georgia O'Keeffe.The lineup balanced crisp tailoring and bias-cut dresses with silk cady baseball shirts, laser-cut suede and structural origami bags. Calvin Klein's Spring 2027 runway show marked Creative Director Veronica Leoni’s continued exploration of American Minimalism, presented at the historic Terminal Warehouse in New York City. Set against the industrial 1891 architecture, the runway integrated three floor sculptures by Walter De Maria, creating a space where audience and models moved in parallel alongside a soundtrack by Kid Harpoon featuring Laurie Anderson and Solange. The atmosphere reflected Leoni’s ethos of \"discipline of removal,\" centering the relation between design and the body with precise, purposeful restraint.The mood was sleek, disciplined and sensual, with silhouettes elongated, narrowed, or cinched to emphasize structure and movement. Foundational pieces such as coats, shirts, trousers, pencil skirts and slips were reworked with crisp tailoring and bias cuts, creating garments that balanced precision with fluidity. Evening dresses emerged from slip and t‑shirt forms, while extra‑fine silk knits and color‑blocked baseball shirts carried forward Calvin Klein’s American sportswear vernacular.The range highlighted tailoring in cotton and lightweight wool, including a slim three‑button suit with the ease of a t‑shirt and a broader‑shouldered jacket designed for layering. Denim, leather, and laser‑cut suede added texture, while delicate flashes of underwear reinforced the brand’s sensual minimalism. The palette moved through whites and blacks into scarlet, bright yellow, royal blue, cherry, and citron, with a check inspired by Georgia O’Keeffe’s wardrobe providing a subtle nod to artistic heritage.Accessories were purposeful and sculptural, from metal headbands and pointed scarves to enlarged bags in sleek or slouchy forms, including a new triangular origami‑like shape. Standout looks included bias‑cut evening slips, sharply tailored cotton suits and silk cady baseball shirts that merged sport and elegance. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "aaa2e721c89e72bd",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Kurono Tokyo Unveils the Calendrier Small Batch Release in Saxe Blue",
-      "url": "https://hypebeast.com/2026/9/kurono-tokyo-calendrier-small-batch-release-info",
-      "publishedAt": "2026-09-16T10:00:45.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "Kurono Tokyo Unveils the Calendrier Small Batch Release in Saxe Blue Summary Kurono Tokyo unveils the Calendrier Small Batch Release (SBR) in glossy saxe blue.Features applied chrome Arabic indices via electroforming and triple calendar display.Limited online release on September 24, 2026, priced at $2,380 USD. Independent Japanese watch brand Kurono Tokyo has announced the Calendrier Small Batch Release (SBR), an off-calendar model born from master watchmaker Hajime Asaoka’s personal creative inspiration and fondness for saxe blue. Conceived to make efficient use of unallocated components and movements, Small Batch Releases are produced in intentionally lower-than-usual quantities. The new timepiece revisits Asaoka’s earlier triple-calendar concept - which debuted in salmon pink - to bring his long-considered saxe blue dial vision to reality.The standout feature of the Calendrier SBR is its applied Arabic indices, crafted using electroforming rather than traditional stamping. This technique allows for sharper, more intricate shapes, producing a striking contrast between the luminous chrome indices and the rich saxe blue dial. The watch retains the triple calendar complication, displaying day, date and month — all powered by the reliable Miyota 9122 automatic movement with a 40‑hour power reserve. Measuring 38 mm in diameter and 10 mm thick, the stainless‑steel case is paired with a calf leather strap, sapphire box crystal, and water resistance to 5 ATM, ensuring both elegance and practicality.The Calendrier SBR will be available for purchase exclusively online on September 24, 2026, at 11 p.m. JST, priced at $2,380 USD. Deliveries are expected to begin in late October 2026. Ahead of the release, Kurono will host previews at its Aoyama and Shanghai salons, allowing enthusiasts to experience the watch in person. As a one‑time production run, the Calendrier SBR will not be repeated, underscoring its rarity and appeal to collectors who value Asaoka’s blend of traditional craftsmanship and personal creative whim. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "08e08fe1dc8eeb32",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Jessica Chastain Plays Dual Roles in Blumhouse's Unsettling 'Other Mommy' Trailer",
-      "url": "https://hypebeast.com/2026/9/jessica-chastain-universal-pictures-blumhouse-other-mommy-new-horror-thriller-trailer-release-info",
-      "publishedAt": "2026-09-16T09:55:13.000Z",
-      "collectedAt": "2026-09-16T16:32:29.669Z",
-      "text": "Jessica Chastain Plays Dual Roles in Blumhouse's Unsettling 'Other Mommy' Trailer Summary Universal Pictures and Blumhouse Atomic Monster have released the official trailer for Rob Savage's psychological horror film 'Other Mommy'Produced by James Wan the story stars Jessica Chastain in a dual role alongside Jay Duplass and Arabella Olivia ClarkAdapted from Josh Malerman's novel Incidents Around the House the film opens exclusively in theaters on October 9, 2026 Universal Pictures and Blumhouse Atomic Monster have officially released the new trailer for Other Mommy, an upcoming psychological horror feature directed by Rob Savage (Host, The Boogeyman) and produced by James Wan (Saw, Insidious, The Conjuring). Adapted from Josh Malerman's bestselling novel Incidents Around the House, the story follows a young girl who forms a chilling bond with an entity masquerading as her mother.The film features Academy Award winner Jessica Chastain in a dual performance, portraying both eight-year-old Bela's protective mother and \"Other Mommy,\" a terrifying entity manifesting inside the family home. Arabella Olivia Clark plays Bela, while Jay Duplass stars as her father, Daddo. The supporting cast is rounded out by Dichen Lachman (Severance), Arian Moayed (Succession), and screen legend Karen Allen (Indiana Jones).Written for the screen by WGA Award winner Nathan Elston (Succession), Other Mommy centers on the psychological terror of a child manipulated by a supernatural force seeking access to her heart. Executive produced by Michael Clear, Judson Scott, Rob Savage, Josh Malerman, and Ryan Lewis, the project brings together two of modern horror's premier creative minds.Other Mommy releases exclusively in theaters on October 9, 2026. Read more at Hypebeast"
-    },
     {
       "id": "37405e2fc6379f50",
       "sourceId": "vogue",
@@ -5733,17 +5297,6 @@
       "text": "Bella Hadid Isn’t Ready To Let Go of Her Summer Staples Bella Hadid might be back in New York, but she isn’t quite ready to surrender the last vestiges of summer dressing."
     },
     {
-      "id": "61056d09fac19156",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "London Fashion Week Cheat Sheet: Spring/Summer 2027",
-      "url": "https://www.vogue.com/article/london-fashion-week-cheat-sheet-spring-summer-2027",
-      "publishedAt": "2026-09-17T05:00:00.000Z",
-      "collectedAt": "2026-09-17T16:37:44.503Z",
-      "text": "London Fashion Week Cheat Sheet: Spring/Summer 2027 With plenty of new names on the schedule and an Alexander McQueen homecoming, SS27 could be a landmark London Fashion Week."
-    },
-    {
       "id": "4cadd73170f96774",
       "sourceId": "highsnobiety",
       "sourceName": "Highsnobiety",
@@ -5854,17 +5407,6 @@
       "text": "Nike Readied Its Most Athletic Trail Shoe with Pickle Juice Nike's GOATEK ACG Picklejus sneaker is a trail shoe with the futuristic ethos of a ultra-chic runner."
     },
     {
-      "id": "d158f7686a9236d5",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "You Have to Look Closer at Olivier Rogers",
-      "url": "https://www.highsnobiety.com/p/olivier-rogers-brand/",
-      "publishedAt": "2026-09-16T22:19:05.000Z",
-      "collectedAt": "2026-09-17T16:37:45.805Z",
-      "text": "You Have to Look Closer at Olivier Rogers Olivier Rogers' clothing demands closer inspection. Glimpse too quickly at Rogers' elegant tracksuits or tailored jackets and miss the beautiful details."
-    },
-    {
       "id": "a51a569a1cafa166",
       "sourceId": "highsnobiety",
       "sourceName": "Highsnobiety",
@@ -5876,17 +5418,6 @@
       "text": "Collina Strada’s Electric Storm King Acid Trip The brand bussed the fashion crowd to Beacon, New York, for a SS27 show that felt like summer camp."
     },
     {
-      "id": "77c2b3e64963e2d8",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Why Do a Runway Show After 13 Years of Not Being a Runway Brand?",
-      "url": "https://www.highsnobiety.com/p/6397-brand-interview/",
-      "publishedAt": "2026-09-16T21:42:50.000Z",
-      "collectedAt": "2026-09-17T16:37:45.805Z",
-      "text": "Why Do a Runway Show After 13 Years of Not Being a Runway Brand? 6397 has been around for 13 years but its runway debut felt fresh, like a new look for an old friend, marked by incredibly wearable clothes & a great theme."
-    },
-    {
       "id": "48d982009dc50f74",
       "sourceId": "highsnobiety",
       "sourceName": "Highsnobiety",
@@ -5896,28 +5427,6 @@
       "publishedAt": "2026-09-17T08:26:09.000Z",
       "collectedAt": "2026-09-17T16:37:45.806Z",
       "text": "This Air Max Plus Has the Power of the Op-Op Fruit Paying homage to Trafalgar D. Water Law, the Swoosh transforms the Nike Air Max Plus into the One Piece x Nike Air Max Plus Ope Ope."
-    },
-    {
-      "id": "91519ecd95a151b0",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Afield Out Enters Jurassic World",
-      "url": "https://www.highsnobiety.com/p/afield-out-enters-jurassic-world/",
-      "publishedAt": "2026-09-16T21:16:31.000Z",
-      "collectedAt": "2026-09-17T16:37:45.806Z",
-      "text": "Afield Out Enters Jurassic World The darker side of Jurassic World comes to life in Afield Out's latest capsule collection."
-    },
-    {
-      "id": "84d279d14ef3adbe",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Drake’s Neglected Nike Line Deserves Some Respect",
-      "url": "https://www.highsnobiety.com/p/drake-nike-nocta/",
-      "publishedAt": "2026-09-16T17:06:36.000Z",
-      "collectedAt": "2026-09-17T16:37:45.806Z",
-      "text": "Drake’s Neglected Nike Line Deserves Some Respect The Drake-backed NOCTA Nike sub-label's greatest strength is that you can’t tell it's related to Drake at all, which is why we should respect it more."
     },
     {
       "id": "7cd1a27697f2e437",
@@ -48400,6 +47909,545 @@
       "publishedAt": "2026-12-15T06:00:19.000Z",
       "collectedAt": "2026-12-15T09:51:45.906Z",
       "text": "INFINITI’s Q50S Returns in 2027 With a Twin-Turbo V6 and a Manual Summary INFINITI revives the Q50S sedan as North America’s Nissan Skyline twin.It features a twin-turbo V6, rear-wheel drive, and a manual option.Built in Japan, it launches across the U.S. and Canada in 2027. The iconic performance nameplate is officially back, with INFINITI confirming the all-new Q50S sports sedan for 2027. Serving as the North American twin version of the Nissan Skyline, the Q50S arrives as a rear-wheel-drive machine engineered around mechanical engagement and the pure joy of driving.Grounded in over two decades of heritage, the Q50S carries forward the driver-focused formula of the G35, G37, Q50, and 400-horsepower Red Sport 400. “There are cars you remember for what they did, and cars you remember for how they made you feel. G35, G37 and Q50 earned a special place with enthusiasts because they put the driver first,” said Eric Ledieu, vice president of INFINITI Americas. “With the new Q50S, we’re writing the next chapter of that story. This is INFINITI returning to its roots and reconnecting with its performance DNA.”Under the hood is a 3.0-liter twin-turbocharged V6 engine sending power exclusively to the rear wheels. Like the Skyline, the Q50S lets buyers choose between a 9-speed automatic or a 6-speed manual transmission. Full specifications, pricing, and availability will be announced closer to the sedan’s official launch.Built at Nissan’s Tochigi plant in Japan, the Q50S launches in the United States and Canada in 2027. View this post on InstagramA post shared by INFINITI Global (@infiniti) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "c9999b5b1ce22e21",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Fashion’s Biggest Business Lessons of 2026",
+      "url": "https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "Fashion’s Biggest Business Lessons of 2026 Fifteen of fashion’s buzziest and busiest new talents break down their biggest business lessons from 2026."
+    },
+    {
+      "id": "e1fd609b36f6cdd6",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Will This Be the Winter We Don’t Need a Coat?",
+      "url": "https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "Will This Be the Winter We Don’t Need a Coat? This year’s super El Niño is causing weird weather all over the world, including an abnormally warm winter in parts of the US. It’s another sign that brands need to rethink seasons in the era of climate change."
+    },
+    {
+      "id": "328cff9a32acbf13",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Festive...ish! Holiday Nails for People Who Hate Holiday Nails",
+      "url": "https://www.vogue.com/article/subtle-holiday-nails",
+      "publishedAt": "2026-12-16T02:18:06.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "Festive...ish! Holiday Nails for People Who Hate Holiday Nails No candy canes, fir trees, or miniature reindeer were involved in the making of these Christmas-time manicures."
+    },
+    {
+      "id": "403e1aa4ed5284d0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "See the Royal Family’s Christmas Cards Throughout History",
+      "url": "https://www.vogue.com/slideshow/british-royal-christmas-cards-throughout-history",
+      "publishedAt": "2026-12-15T22:01:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "See the Royal Family’s Christmas Cards Throughout History The Duke and Duchess of Sussex just shared their Christmas card for 2026, featuring a cozy family portrait with Prince Archie and Princess Lilibet in the English countryside. From Princess Mary to Prince William and Kate Middleton, here are royal Christmas cards throughout history."
+    },
+    {
+      "id": "5088869c9bf83522",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Meghan Markle and Prince Harry Share a Cozy Family Holiday Card: See the Photo Here",
+      "url": "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "Meghan Markle and Prince Harry Share a Cozy Family Holiday Card: See the Photo Here See a new photo of the Duke and Duchess of Sussex celebrating their first English countryside Christmas with Prince Archie and Princess Lilibet—and all the details on Meghan Markle’s festive holiday wardrobe."
+    },
+    {
+      "id": "5d712806bedb369a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 15 Best Pop Culture Moments of 2026",
+      "url": "https://www.vogue.com/article/best-pop-culture-moments-of-2026",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "The 15 Best Pop Culture Moments of 2026 What a year, guys. What a year. (And it's not even over yet!)"
+    },
+    {
+      "id": "ee163f41b9131d65",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The New JW Anderson Store Is Not About Fashion, It’s About Living a Beautiful Life",
+      "url": "https://www.vogue.com/article/jw-anderson-store-new-york",
+      "publishedAt": "2026-12-15T21:43:51.000Z",
+      "collectedAt": "2026-12-16T05:46:01.098Z",
+      "text": "The New JW Anderson Store Is Not About Fashion, It’s About Living a Beautiful Life Ceramics and housewares fill out the designer's New York flagship—and reveal something about the creative process."
+    },
+    {
+      "id": "24f16636d11c42dd",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "For ‘Werwulf’ Costume Designer Linda Muir, the Devil Is in the Details",
+      "url": "https://www.vogue.com/article/werwulf-costume-design-linda-muir-interview",
+      "publishedAt": "2026-12-15T21:31:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "For ‘Werwulf’ Costume Designer Linda Muir, the Devil Is in the Details Reuniting with Robert Eggers for a fifth time, Muir talks to Vogue about combing through medieval manuscripts and battling relentless Dartmoor rain to outfit the director’s latest grueling historical horror."
+    },
+    {
+      "id": "4f343522b8a5f2ff",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Rachel Comey Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/rachel-comey",
+      "publishedAt": "2026-12-16T05:45:47.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Rachel Comey Pre-Fall 2027 "
+    },
+    {
+      "id": "7e0d3d80afe0248d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Lily-Rose Depp Goes Full Cruella de Vil in Brand-New Chanel",
+      "url": "https://www.vogue.com/article/lily-rose-depp-brand-new-chanel-metiers-dart-2027-werwulf-2026-12-15",
+      "publishedAt": "2026-12-15T19:48:34.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Lily-Rose Depp Goes Full Cruella de Vil in Brand-New Chanel Call her Slayyyter the way Lily-Rose Depp is breaking out the brand-new Chanel$."
+    },
+    {
+      "id": "28bed19ef53d4327",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Over 30 Superhero Stars Turned Out for Marvel’s Larger-Than-Life Avengers: Doomsday World Premiere",
+      "url": "https://www.vogue.com/slideshow/marvel-avengers-doomsday-world-premiere-los-angeles",
+      "publishedAt": "2026-12-15T19:43:35.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Over 30 Superhero Stars Turned Out for Marvel’s Larger-Than-Life Avengers: Doomsday World Premiere Robert Downey Jr., Pedro Pascal, Florence Pugh, and more Marvel stars hit the green carpet at the Avengers: Doomsday world premiere in Los Angeles."
+    },
+    {
+      "id": "4240cacdc66c1b0d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "20+ Designer Travel Bags for All Your 2027 Adventures",
+      "url": "https://www.vogue.com/slideshow/best-designer-travel-bags",
+      "publishedAt": "2026-12-15T19:31:12.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "20+ Designer Travel Bags for All Your 2027 Adventures Looking for the best designer travel bags? Options from Balenciaga, The Row, Coach, and more make style on the go look stylish—shop our favorites, here."
+    },
+    {
+      "id": "6f2cb87a07c42eca",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Inside 'Emily in Paris: The Last Runway,' the Final Fête of the Netflix Hit Series",
+      "url": "https://www.vogue.com/article/inside-emily-in-paris-the-last-runway-the-final-fete-of-the-netflix-hit-series",
+      "publishedAt": "2026-12-15T18:56:33.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Inside 'Emily in Paris: The Last Runway,' the Final Fête of the Netflix Hit Series In honor of the sixth and final season, costume designer Marylin Fitoussi put on an opulent runway composed of 68 unique looks."
+    },
+    {
+      "id": "03c233c27f76d88d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Austin Butler and Michael B. Jordan Are Already Our 2028 Crushes",
+      "url": "https://www.vogue.com/article/austin-butler-michael-b-jordan-miami-vice-85",
+      "publishedAt": "2026-12-15T18:53:03.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Austin Butler and Michael B. Jordan Are Already Our 2028 Crushes The duo are currently shooting Miami Vice ’85—and do we really have to wait two years for it? Heat up our screens now!"
+    },
+    {
+      "id": "6d240287a46383d6",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Zendaya’s Body Is the Outfit—Kind Of",
+      "url": "https://www.vogue.com/article/zendaya-issey-miyake-breastplate-dune-part-three",
+      "publishedAt": "2026-12-15T17:57:20.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Zendaya’s Body Is the Outfit—Kind Of The star’s latest fashion home-run is a sculptural Issey Miyake bodice."
+    },
+    {
+      "id": "88ce7e18dc940baa",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How ‘Mrs. Dalloway’ Teaches Us the Power of Hats",
+      "url": "https://www.vogue.com/article/mrs-dalloway-virginia-woolf-hats",
+      "publishedAt": "2026-12-15T17:02:25.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "How ‘Mrs. Dalloway’ Teaches Us the Power of Hats “I believe that hats are the most emotional accessory that one can wear,” says New York City milliner Gigi Burris."
+    },
+    {
+      "id": "669ee9b37f6901a0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Samuel Hine and Emma Kate Sayer’s “80s Opulence” NYC Wedding Went From City Hall to a Chinese Restaurant",
+      "url": "https://www.vogue.com/slideshow/samuel-hine-and-emma-kate-sayer-wedding",
+      "publishedAt": "2026-12-15T16:58:16.000Z",
+      "collectedAt": "2026-12-16T05:46:01.099Z",
+      "text": "Samuel Hine and Emma Kate Sayer’s “80s Opulence” NYC Wedding Went From City Hall to a Chinese Restaurant From the fall 2009 Balenciaga courthouse look to the bespoke Dunhill dinner jacket—and a dance floor DJed by The Dare—the Calvin Klein merchandising director and New York Magazine senior men’s style editor threw a quintessentially New York celebration."
+    },
+    {
+      "id": "ef4dd5edcf018418",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How Do You Updo? Holiday Hair Inspiration, See On Stylish Women Across New York City",
+      "url": "https://www.vogue.com/article/holiday-updos-2026",
+      "publishedAt": "2026-12-15T16:41:33.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "How Do You Updo? Holiday Hair Inspiration, See On Stylish Women Across New York City “This isn’t the updo from your prom era,” says hairstylist Monique Francis. “Now, the goal is looking effortlessly chic, which means letting go of perfection.”"
+    },
+    {
+      "id": "67774eab12b8738f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Philo)",
+      "url": "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15",
+      "publishedAt": "2026-12-15T16:25:25.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Philo) When it comes to bundled-up holiday dressing—or cozy clothes in general—follow Rihanna’s lead and zhuzh up your sweatpants with some high-octane styling."
+    },
+    {
+      "id": "3cde8f69e7e30025",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "These Vogue-Approved Totes Are the Best Work Bags for Women",
+      "url": "https://www.vogue.com/article/best-work-bags-for-women",
+      "publishedAt": "2026-12-15T16:07:17.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "These Vogue-Approved Totes Are the Best Work Bags for Women Shop Vogue’s guide to the best work bags for women, from classic canvas carryalls to sleek leather totes, from L.L. Bean, Coach, The Row, Khaite, and more."
+    },
+    {
+      "id": "fce8dc1b5dbcff3f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Half-Sandals, McQueen Armadillos, Summer Boots: The Year in Shoes",
+      "url": "https://www.vogue.com/article/year-in-shoes-2026",
+      "publishedAt": "2026-12-15T15:38:53.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "Half-Sandals, McQueen Armadillos, Summer Boots: The Year in Shoes From wild trends to buzzy VIP archive pulls, we take a look at the hottest shoe moments in 2026."
+    },
+    {
+      "id": "faeca1fedc219602",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Kite Cut Engagement Rings: Everything to Know About the Unusual Geometric Diamond",
+      "url": "https://www.vogue.com/article/kite-cut-engagement-rings-guide",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "Kite Cut Engagement Rings: Everything to Know About the Unusual Geometric Diamond With its sharp diamond shape, kite cut engagement rings are some of the rarest in the world. Experts share everything you should know about this pointed stone."
+    },
+    {
+      "id": "85a9fbe6ed34cdc0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "10+ Best Handbags of 2026— Go-To Purses for Work, Weekends & More",
+      "url": "https://www.vogue.com/article/everyday-handbags",
+      "publishedAt": "2026-12-15T13:29:41.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "10+ Best Handbags of 2026— Go-To Purses for Work, Weekends & More Looking for the best handbags? We asked Vogue editors to share their go-to purses for work, weekend, and beyond. Shop our top picks from The Row, Toteme, and more."
+    },
+    {
+      "id": "748b4ed569605719",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Bowie, Rabanne, and Teddy Boys: Inside the Costumes—and the Beauty—of Greta Gerwig’s ‘Narnia: The Magician’s Nephew’",
+      "url": "https://www.vogue.com/article/greta-gerwig-narnia-magicians-nephew-costumes-makeup",
+      "publishedAt": "2026-12-15T13:07:35.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "Bowie, Rabanne, and Teddy Boys: Inside the Costumes—and the Beauty—of Greta Gerwig’s ‘Narnia: The Magician’s Nephew’ For their latest collaboration with Greta Gerwig, Jacqueline Durran and Ivana Primorac looked to everything from British youth subcultures to space-age fashion to reimagine C.S. Lewis’s fantastical world."
+    },
+    {
+      "id": "c79184b7cce5e61c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Perfect Poetry of ‘Mrs. Dalloway’’s Opening Lines",
+      "url": "https://www.vogue.com/article/the-perfect-poetry-of-mrs-dalloways-opening-lines",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "The Perfect Poetry of ‘Mrs. Dalloway’’s Opening Lines “The opening page—vivacious, dreamy, subtle, eviscerated—is a blueprint or instruction manual in how to read the novel, and what the reader can expect,” Cynthia Zarin writes of “Mrs. Dalloway”’s famous first lines."
+    },
+    {
+      "id": "5b763753072391c6",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Guardians of the Sea: Inside the World of Japan’s Ama Divers",
+      "url": "https://www.vogue.com/article/guardians-of-the-sea-an-intimate-portrait-of-the-ama-divers-of-osatsu",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "Guardians of the Sea: Inside the World of Japan’s Ama Divers In the Japanese fishing village of Osatsu, female freedivers in their 70s and 80s are fighting to preserve a 5,000-year-old model of sustainable fishing in rapidly warming waters."
+    },
+    {
+      "id": "f874e8892c4c51d1",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "On the Podcast: Why Danielle Frankel Is Your Favorite Celebrity’s Favorite Bridal Designer",
+      "url": "https://www.vogue.com/article/on-the-podcast-why-danielle-frankel-is-your-favorite-celebritys-favorite-bridal-designer",
+      "publishedAt": "2026-12-15T12:57:12.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "On the Podcast: Why Danielle Frankel Is Your Favorite Celebrity’s Favorite Bridal Designer On today’s episode of “The Run-Through,” Vogue contributor and Over the Moon founder Alexandra Macon interviews Danielle Frankel Hirsch."
+    },
+    {
+      "id": "ecb989b3fd848f64",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best Eyeshadow for Older Women, According to Celebrity Makeup Artists",
+      "url": "https://www.vogue.com/article/eyeshadow-for-older-women",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "The Best Eyeshadow for Older Women, According to Celebrity Makeup Artists Makeup artists say the best eyeshadow for mature skin is one that’s creamy and made with hydrating ingredients for a crease-free look. Shop their top picks."
+    },
+    {
+      "id": "efbd912b4684b424",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 20 Best Wedding Guest Bags to Carry All Your Essentials",
+      "url": "https://www.vogue.com/article/best-wedding-guest-bags",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "collectedAt": "2026-12-16T05:46:01.100Z",
+      "text": "The 20 Best Wedding Guest Bags to Carry All Your Essentials From sleek shoulder bags to beaded pouches, these wedding guest bags have you covered for all future events."
+    },
+    {
+      "id": "64ff7023cb4e4dc3",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "It Took a “Thunderstorm” To Make a New Balance Dad Shoe This Good",
+      "url": "https://www.highsnobiety.com/p/new-balance-991v2-made-in-uk-thunderstorm/",
+      "publishedAt": "2026-12-15T22:51:03.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "It Took a “Thunderstorm” To Make a New Balance Dad Shoe This Good New Balance's 991v2 Made in UK \"Thunderstorm\" is a luxe dark grey take on the classic dad shoe. It makes a gloomy day look good."
+    },
+    {
+      "id": "4c9a89c3a7226e03",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas’ Hybrid Ballerina Shoes Are Proper Ballet Flats Now",
+      "url": "https://www.highsnobiety.com/p/adidas-taekwondo-mei-ballet-shoes/",
+      "publishedAt": "2026-12-15T23:05:27.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "adidas’ Hybrid Ballerina Shoes Are Proper Ballet Flats Now adidas releases an updated Taekwondo Mei Ballet shoe, featuring elastic straps & satin uppers. It's a full-on ballet flat now."
+    },
+    {
+      "id": "feaf9996688994fe",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "To Make Its Nice “Sail” Jordans Better, Nike Bottega-fied Them",
+      "url": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-sail/",
+      "publishedAt": "2026-12-15T23:03:07.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "To Make Its Nice “Sail” Jordans Better, Nike Bottega-fied Them The Air Jordan 1 Low Method of Make sneaker enters its \"Bottega\" era with three woven leather options including a clean \"Sail\" colorway."
+    },
+    {
+      "id": "7a02d269c79018e2",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike's Next Waterproof Air Max Is a Chocolate-Covered Treat",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-95-gore-tex-baroque-brown/",
+      "publishedAt": "2026-12-15T23:01:03.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "Nike's Next Waterproof Air Max Is a Chocolate-Covered Treat Nike's Air Max 95 Big Bubble GORE-TEX sneaker is back in new flavors like chocolatey \"Baroque Brown.\""
+    },
+    {
+      "id": "036c0d7a4ea62f18",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s All-New Creamy Air Max Loafer Looks Phenomenal",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-phenomena-light-orewood-brown/",
+      "publishedAt": "2026-12-15T22:59:19.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "Nike’s All-New Creamy Air Max Loafer Looks Phenomenal Nike's Air Max Phenomena \"Light Orewood Brown\" is a creamy take on the smart sneaker-loafer hybrid. Here's everything on the newest release."
+    },
+    {
+      "id": "29d8c3be7e081554",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Wrapping up the Holidays with Paulaner Cola",
+      "url": "https://www.highsnobiety.com/p/wrapping-up-the-holidays-with-paulaner/",
+      "publishedAt": "2026-12-15T14:45:26.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "Wrapping up the Holidays with Paulaner Cola Paulaner threw a festive gift-wrapping party at a späti to celebrate their new Paulaner Cola."
+    },
+    {
+      "id": "6eb825afa336136b",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Leica Made Photography Small Enough to Chase the Moment",
+      "url": "https://www.highsnobiety.com/p/leica-made-photography-small-enough-to-chase-the-moment/",
+      "publishedAt": "2026-12-15T11:20:36.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "Leica Made Photography Small Enough to Chase the Moment German camera manufacturer Leica has been innovating photography since 1914. Learn more about their legacy."
+    },
+    {
+      "id": "dac9ddc1a79cedd7",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air",
+      "url": "https://www.highsnobiety.com/p/vans-otw-half-cab-sp-boot-vibram-mint/",
+      "publishedAt": "2026-12-15T15:55:54.000Z",
+      "collectedAt": "2026-12-16T05:46:02.409Z",
+      "text": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air Vans takes its classic Half Cab in a more rugged direction with the OTW skate boot, pairing shaggy Rare Smoke Green suede with a Vibram sole."
+    },
+    {
+      "id": "6152c1a8d37a6261",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Doctor Doom Is Coming for Your 'Magic: The Gathering' Deck in Secret Lair x Marvel's \"Doomsdrop\"",
+      "url": "https://hypebeast.com/2026/12/secret-lair-marvel-doctor-doom-doomsday-magic-the-gathering-release-info",
+      "publishedAt": "2026-12-16T04:45:39.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Doctor Doom Is Coming for Your 'Magic: The Gathering' Deck in Secret Lair x Marvel's \"Doomsdrop\" Summary Secret Lair's Doomsdrop is a three-part Marvel release built around Doctor Doom and timed to his arrival in theatersThe Will of Doom and Bound by Fate pack in Necropotence, Wrath of God and a renamed Praetor's GraspA Squirrel Girl pack joins the takeover with a squirrel-token lineup and a Sol Ring Secret Lair is marking Doctor Doom's big-screen moment with Doomsdrop, a three-product Secret Lair x Marvel release for Magic: The Gathering. The drop is split into The Will of Doom, Bound by Fate and Squirrel Girl, and each one is offered in foil and non-foil.The Will of Doom is the drop's main pack, made up of five cards heavy on black. Praetor's Grasp is renamed \"The Clutches of Doctor Doom,\" an apt title for a card that takes a card from an opponent's library. It's joined by Infernal Grasp, Court of Ambition and Necropotence, the long-feared black card-draw engine, with Command Tower filling the land slot for Commander players.Bound by Fate shifts from raw power to control. Wrath of God brings a full board wipe and Decree of Pain adds another mass-removal option. Red Elemental Blast and Blue Elemental Blast work as color-specific answers, while Bolt Bend and Whir of Invention add redirection and artifact tricks. Put together, the six cards suit a villain who prefers to set the rules for every game.The Squirrel Girl pack lightens the mood without losing much power. Druid's Call, Scurry of Squirrels, Squirrel Nest and Swarmyard build out a squirrel-token deck, and Honored Dreyleader rewards a full board of them. Sol Ring, one of Commander's most-played artifacts, makes the pack worth picking up even for players with no interest in squirrels.The drop's timing ties it to Marvel's big-screen calendar, landing just as Avengers: Doomsday reaches theaters. Wizards of the Coast's announcement is written in an in-character voice that puts Doom fully in charge, and the card lists back that up, with the villain claiming staples from across Magic's colors as his own.Doomsdrop goes live on December 16 through the Secret Lair storefront. Each of the three drops comes in foil and non-foil, alongside the Doom Demands Everything Bundle, the Power and Purpose Foil Bundle and the Victory by Any Means Non-Foil Bundle. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f1519622a2409f09",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "PEARLY GATES and adidas Originals Golf Bring Cosmic Flair to the Coursecup Spikeless",
+      "url": "https://hypebeast.com/2026/12/adidas-originals-golf-pearly-gates-coursecup-spikeless-core-white-cloud-white-night-indigo-lb8588-collaboration-release-info",
+      "publishedAt": "2026-12-16T04:32:10.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "PEARLY GATES and adidas Originals Golf Bring Cosmic Flair to the Coursecup Spikeless Name: adidas Originals Golf x PEARLY GATES Coursecup SpikelessColorway: Core White/Cloud White/Night IndigoSKU: LB8588MSRP: ¥41,800 JPY (approx. $258 USD)Release Date: December 16Where to Buy: adidas Japan, PEARLY GATESJapanese golf label PEARLY GATES joins forces with adidas Originals Golf for a winter-exclusive Coursecup Spikeless. Tied to PEARLY GATES' Winter 2026 theme, \",\" the collaboration draws inspiration from the 12 zodiac signs to celebrate a fateful pairing. Modeled after a 1986 adidas golf classic, the upper features water-resistant white full-grain leather accented by wingtip brogue perforations across the toe. Night Indigo borders frame the Three Stripes on the midfoot, while a removable white kiltie carries a gold Trefoil emblem. Playful co-branding extends to the back and interior. The left heel displays the adidas Originals Trefoil, and the right heel highlights PEARLY GATES' signature rabbit mascot. Dual logos also appear on the insoles.Underfoot, a GRIPMORE spikeless outsole fuses compact TPU cleats directly onto textile. Removing a rigid baseplate cuts down underfoot pressure, enhances natural flex between shots, and secures traction through every swing. Tough ADIWEAR rubber finishes the sole to ensure durability across all 18 holes. Socks designed to match the shoe are also avaialable exclusively through PEARLY GATES. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "24fa3f01da2fc66d",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Teddy Santis and Assouline Unveil 'Aimé Leon Dore' Monograph Celebrating a Decade of the Brand",
+      "url": "https://hypebeast.com/2026/12/assouline-aime-leon-dore-book-release-info",
+      "publishedAt": "2026-12-16T04:23:11.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Teddy Santis and Assouline Unveil 'Aimé Leon Dore' Monograph Celebrating a Decade of the Brand Summary Aimé Leon Dore founder Teddy Santis has partnered with Assouline to release a 504-page book chronicling the New York label's first decadeBound in a leather-like hardcover with gold foil stamping and raised spine ribs, the volume features unseen camera roll photos alongside collaborations with Porsche, Rimowa, and New BalancePriced at $140 USD, the book launches Friday at 11 a.m. ET in-store and online via Aimé Leon Dore and Assouline Aimé Leon Dore and Assouline are officially releasing Aimé Leon Dore, a new monograph produced in partnership with founder Teddy Santis. Meticulously compiled over ten years after first being teased a year ago, the volume traces how the New York-based label helped redefine streetwear by blending luxury sensibilities, New York culture, and craftsmanship.Nodding to the grandeur of traditional bookmaking, the 504-page edition measures 10 x 13 inches (25 x 33 cm) and is dressed in a leather-like hardcover detailed with rich gold foil stamping and raised spine ribs. Inside, the title unpacks the highs, lows, and hustle behind building the cult phenomenon—where fans routinely line up for 48 hours ahead of drops—through never-before-published behind-the-scenes imagery, including personal photos from Santis’s own camera roll.Alongside viral campaigns and seasonal lookbooks, Aimé Leon Dore is slated to highlight key collaborative partnerships with Porsche, Rimowa, and New Balance. Reflecting on the brand's journey, Santis notes, “When you operate in a space driven by noise, it’s easy to confuse volume with health, momentum with sustainability…”The Aimé Leon Dore book releases Friday at 11 a.m. ET in-store and online via Aimé Leon Dore and Assouline for $140 USD (€140 EUR/£115 GBP). View this post on InstagramA post shared by Aimé Leon Dore (@aimeleondore) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "237a1fb88ae5b907",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Legendary Gundam Artist Kazuhisa Kondo Dies at 67",
+      "url": "https://hypebeast.com/2026/12/kazuhisa-kondo-legendary-gundam-artist-and-mecha-designer-dead-at-67",
+      "publishedAt": "2026-12-16T04:13:39.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Legendary Gundam Artist Kazuhisa Kondo Dies at 67 Summary Renowned Gundam artist and mecha designer Kazuhisa Kondo died at 67. Gundam Ace and Hobby Japan confirmed his December 11 passing.His grounded military realism and weathered armor aesthetics helped defined the franchise's core DNA and universe. Kazuhisa Kondo, the renowned Gundam manga artist and mecha designer, has died at the age of 67.As confirmed in statements posted by Kadokawa’s Gundam Ace magazine and Hobby Japan on December 15, Kondo passed away on December 11, 2026, though no cause of death was disclosed. In their tributes, the editorial teams expressed deep sorrow over his sudden passing and heartfelt gratitude for his decades of contributions to comics, artbooks, and model kits. The news arrives at a particularly bittersweet moment for fans, following the recent republication of his acclaimed 1993 Gundam artbook, Go Ahead and just weeks ahead of a scheduled Tokyo exhibition celebrating his illustrations and three-dimensional works in January 2027.Born in 1959, Kondo made his debut in 1984 with the horror manga Vampire Mansion in Comic BomBom. He soon became one of the defining artists of Gundam's Universal Century. He became known for the military look and realism he brought to the weapons and warfare of the Gundam universe. His work includes the 12-volume Mobile Suit Gundam 0079 manga adaptation of the original anime, the Mobile Suit Zeta Gundam manga, and Sidestory of Gundam Zeta, which imagines a different opening to the Zeta story.He also contributed designs to the Mobile Suit Zeta Gundam anime and worked as a mechanical designer and scale modeler. Kondo stayed prolific in later years, drawing The Revival of Zeon, Record of MS Wars REBOOT and Gundam Side Story 0079 for Monthly Gundam Ace. In 2024, he began serializing Mobile Suit Gundam 0079 Side Story: Episode Stand By Me. Outside of manga, he stayed close to his hometown of Toyota in Aichi Prefecture, where he took part in Gundam-linked carbon-neutrality initiatives and served as a \"WE LOVE Toyota Special Supporter.\"【訃報】近藤和久先生 逝去のお知らせ読者の皆様へ日頃より「ガンダムエース」をご愛読いただき、ありがとうございます。本誌にてご活躍されていた漫画家の近藤和久先生が、去る12月11日に永眠されました。近藤和久先生にはこれまで「ジオンの再興」シリーズをはじめ、「MS戦記REBOOT」「機動戦士ガンダム0079外伝」など、多数の作品を執筆・刊行させていただいておりました。先生のこれまでの多大なご功績に深く感謝申し上げますとともに、早すぎる逝去を悼み、編集部をはじめ弊社一同、心よりご冥福をお祈り申し上げます。2026年12月15日株式会社KADOKAWAガンダムエース編集部— ガンダムエース (@gundam_ace1) December 15, 2026 Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "4cda443f8313a560",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+      "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+      "publishedAt": "2026-12-16T04:00:19.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start Summary Marvel Studios boss Kevin Feige has confirmed that select elements of 'Avengers: Secret Wars' were already filmed during the production of 'Avengers: Doomsday'Utilizing a television-style cross-boarding approach, the studio captured shared scenes early before full production begins at the top of 2027The head start keeps 'Avengers: Secret Wars' on schedule for its December 2027 theatrical release ahead of Marvel's confirmed 2028 slate Marvel Studios boss Kevin Feige has confirmed that select elements of Avengers: Secret Wars have already been filmed ahead of its full production kickoff in early 2027. Speaking with New Rockstars, Feige revealed that the sequences were folded into the shoot for Avengers: Doomsday—helping ease fan concerns over a potential delay to the film’s December 2027 release date.To preserve time and maximize locations, Marvel employed a television production technique known as cross-boarding during filming for Avengers: Doomsday, which ran for more than six months from April to September of last year. “It’s called cross-boarding, when you crossboard between films,” Feige said. “We’ve done some of that for Secret Wars, and then we start full-on in the new year. Right at the top of the new year.”The early head start reinforces the studio’s commitment to holding its December 2027 calendar slot, where Avengers: Secret Wars currently stands as The Walt Disney Company’s sole scheduled theatrical release. With no other MCU films slated between Doomsday and Secret Wars, maintaining the timeline also anchors Marvel’s confirmed 2028 movie slate—comprising X-Men, Ghost Rider, and Black Panther 3—all of which are being developed around the post-Secret Wars landscape.Avengers: Secret Wars is scheduled to arrive in theaters in December 2027. Read more at Hypebeast"
+    },
+    {
+      "id": "24d6409ce1735d2b",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Ishod Wair Offers a First Look at the Nike SB Ishod 3",
+      "url": "https://hypebeast.com/2026/12/ishod-wair-first-look-nike-sb-ishod-3",
+      "publishedAt": "2026-12-16T03:33:08.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Ishod Wair Offers a First Look at the Nike SB Ishod 3 Summary Ishod Wair has revealed a first glimpse of his third signature skate shoe, the Nike SB Ishod 3The silhouette removes the SB Ishod 2’s exposed Air units in favor of a drop-in midsole and an early 2000s Zoom FC-inspired designFeaturing a perforated leather upper, Jewel Swoosh, and Air Max 95-style laces, the sneaker is expected to arrive in 2027 Nike SB and team rider Ishod Wair have offered a first glimpse at the upcoming Nike SB Ishod 3. Following the momentum of the Ishod 2—which delivered several inline colorways alongside a Verdy collaboration—the reveal further cements Wair alongside Nyjah Huston as a cornerstone of Nike SB’s signature roster.Marking a clear technical departure from its predecessor, the Nike SB Ishod 3 eliminates exposed Air units entirely, opting instead for a drop-in midsole engineered to deliver cushioning without sacrificing board feel. Visually, the silhouette channels an early 2000s Nike aesthetic most reminiscent of the Zoom FC, pairing a low-to-the-ground outsole with lines running around the toe and heel.Most of the upper is constructed from perforated leather, accented by a Jewel Swoosh and laces reminiscent of the Air Max 95. While Wair did not share concrete launch specifics—noting only that more details will be discussed over the coming months—the model is expected to arrive sometime in 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "03be40ab95821631",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Kappa Celebrates Fédération Française de Ski Partnership With Three-Day Val d’Isère Showcase",
+      "url": "https://hypebeast.com/2026/12/kappa-celebrates-federation-francaise-de-ski-partnership-three-day-val-disere-showcase-ffs-collection-release-info",
+      "publishedAt": "2026-12-16T03:05:40.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Kappa Celebrates Fédération Française de Ski Partnership With Three-Day Val d’Isère Showcase Summary Kappa celebrated its eight-year partnership with the Fédération Française de Ski during a three-day Alpine Ski World Cup event in Val d’Isère from December 11 to 13, 2026The brand presented its first official 2026/27 Kappa x FFS collection, featuring tricolore-inspired 4CENTO racing and 6CENTO training lines engineered with Pininfarina Wind Tunnel researchCelebrations included the official opening of Kappa’s first standalone ski store at 66 Val Village and a high-altitude runway show at La Folie Douce Kappa has officially celebrated its eight-year partnership with the Fédération Française de Ski (FFS) through a three-day Alpine showcase in Val d’Isère, France, unveiling the inaugural Kappa x FFS 2026/27 Collection. Held from December 11 to 13, 2026, during the historic Critérium de la Première Neige on the Alpine Ski World Cup calendar, the activation highlighted Kappa’s role as Official Technical Sponsor and Supplier through 2034 across the French national Alpine skiing, ski cross, and snowboard cross teams.Kicking off on Friday, December 11, with a press presentation attended by French national team athletes, the 2026/27 collection reinterprets the blue, white, and red of the French flag across two specialized technical ranges: 4CENTO for racing and 6CENTO for training and performance. Developed alongside Kappa’s Research & Development department, the garments draw from aerodynamic testing at the Pininfarina Wind Tunnel in Grugliasco to deliver bespoke racing suits built for competitive mountain conditions.Later that afternoon, Kappa marked the official opening of its first standalone store dedicated entirely to skiing and winter sports at 66 Val Village. Opened to the public on November 28, the two-floor space houses the official French national team range alongside the 8CENTO lifestyle line, the Kappa Ski Premium collection, après-ski apparel, and brand collaborations. On Saturday, December 12, following the men’s World Cup giant slalom on the Face de Bellevarde, Kappa brought its technical uniforms to the runway during an evening showcase at iconic après-ski venue La Folie Douce before the weekend concluded with Sunday’s men’s slalom.The full Kappa x FFS collection is available now via Kappa, the official Kappa store in Val d’Isère, and authorized retailers. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "6fc20c1c8d12398c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "First Look at the Undefeated x Air Jordan 5 Golf \"Moon Fossil\"",
+      "url": "https://hypebeast.com/2026/12/aundefeated-air-jordan-5-golf-moon-fossil-ju5470-001-first-look-release-info",
+      "publishedAt": "2026-12-16T02:38:53.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "First Look at the Undefeated x Air Jordan 5 Golf \"Moon Fossil\" Summary Undefeated and Jordan Brand are expanding their 2027 lineup with the collaborative Air Jordan 5 Golf \"Moon Fossil\"The course-ready silhouette features a textured brown suede upper, yellowed midsoles, co-branded heel tabs, and an icy blue spiked outsolePriced at $220 USD in men's sizing, the pair will release in Spring 2027 via Undefeated, Nike.com, and select retailers Name: Undefeated x Air Jordan 5 Golf \"Moon Fossil\"Colorway: Moon Fossil/Black-Fossil-University RedSKU: JU5470-001MSRP: $220 USDRelease Date: Spring 2027Where to Buy: NikeUndefeated and Jordan Brand are bringing their collaborative partnership to the fairway with the Undefeated x Air Jordan 5 Golf \"Moon Fossil\". Following their Air Jordan 4 release in 2025 and upcoming standard Air Jordan 5 \"Moon Fossil\" and \"Light Chocolate\" colorways, first-look imagery reveals a golf-ready edition slated for Spring 2027.Building on Undefeated’s growing golf presence—which includes its 2023 and 2024 Malbon Golf collaborations alongside its November 2026 collection of convertible jackets and golf gloves—the sneaker updates the classic silhouette with tailored materials and detailing. Sticking to the brown palette of its standard counterpart, the upper is crafted from textured brown suede set above yellowed midsoles. Signature accents include Undefeated’s five-strike logo near the collar and a heel tab blending Nike Air and UNDFTD branding, finished with an icy blue rubber outsole fitted with golf spikes.The Undefeated x Air Jordan 5 Golf \"Moon Fossil\" releases in Spring 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "b58b1ef9b46a6534",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Readies the Kobe Air Force 1 Low Protro \"Coals\" With Lenticular Snakeskin",
+      "url": "https://hypebeast.com/2026/12/nike-kobe-air-force-1-low-protro-coals-iv4920-001-release-info",
+      "publishedAt": "2026-12-16T02:05:51.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Nike Readies the Kobe Air Force 1 Low Protro \"Coals\" With Lenticular Snakeskin Summary Nike is releasing the Kobe Air Force 1 Low Protro \"Coals\" on December 15, 2026, ahead of the matching Kobe 6 Protro on Christmas DayInspired by Kobe Bryant’s intense Christmas Day mentality, the sneaker features a color-shifting lenticular snakeskin upper with Venom Green and Purple Venom accentsUpgraded with a drop-in ReactX foam midsole, the pair will retail for $150 USD in adult sizing and $105 USD for kids via Nike SNKRS and select retailers Name: Nike Kobe Air Force 1 Low Protro \"Coals\"Colorway: Black/Multi-ColorSKU: IV4920-001MSRP: $150 USDRelease Date: December 15, 2026Where to Buy: NikeNike is officially releasing the Nike Kobe Air Force 1 Low Protro \"Coals\" on December 15, 2026. Part of a broader holiday capsule alongside the Kobe 6 Protro and Vapor Edge Kobe 6 football cleat, the design draws inspiration from Kobe Bryant’s mindset on Christmas Day—aiming to make the holiday matchup as miserable as possible for opponents following the legacy of the Kobe 6 \"Grinch.\"Dressed in a dark, coal-inspired palette, the silhouette features a shade of gray layered over a lenticular snakeskin upper that shifts in appearance depending on the viewing angle. Vibrant hits of Venom Green outline the Swooshes, while Purple Venom accents mark the tongue tags and the Kobe Sheath logos at the heels. Black finishes off the inner lining, midsole, and outsole to anchor the colorway.Differentiating itself from standard Air Force 1 constructions, this Protro edition is outfitted with a drop-in ReactX foam midsole designed to deliver elevated cushioning and responsiveness.Arriving ahead of the matching Kobe 6 Protro on Christmas Day, the Nike Kobe Air Force 1 Low Protro \"Coals\" drops on December 15, 2026. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "d9834c4cf6811b89",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Watch Greta Gerwig Bring C. S. Lewis’s Origin Story to Life in the Official Trailer for 'Narnia: The Magician’s Nephew'",
+      "url": "https://hypebeast.com/2026/12/netflix-narnia-the-magicians-nephew-official-trailer-greta-gerwig-daniel-craig-meryl-streep-release-info",
+      "publishedAt": "2026-12-16T01:20:57.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Watch Greta Gerwig Bring C. S. Lewis’s Origin Story to Life in the Official Trailer for 'Narnia: The Magician’s Nephew' Summary The official trailer has arrived for Academy Award-nominated filmmaker Greta Gerwig’s first-ever screen adaptation of C. S. Lewis’s 'Narnia: The Magician’s Nephew'The story follows Digory Kirke and Polly Plummer as Uncle Andrew’s reckless experiments with magic rings transport them across universes to witness the birth of NarniaStarring David McKenna and Beatrice Campbell, the ensemble cast includes Daniel Craig, Emma Mackey, Carey Mulligan, Ciarán Hinds, and Meryl Streep as the voice of Aslan Netflix has dropped the official trailer for Narnia: The Magician’s Nephew, written for the screen and directed by Academy Award-nominated filmmaker Greta Gerwig. Bringing C. S. Lewis’s beloved Narnia origin story to the screen for the first time, the big-screen adventure stars David McKenna, Beatrice Campbell, Emma Mackey, Carey Mulligan, Ciarán Hinds, Daniel Craig, and Meryl Streep.Set in London, the narrative follows lonely young Digory Kirke (McKenna), who is sent to live with his aunt and eccentric uncle while his mother, Flora (Mulligan), lies gravely ill. After befriending his spirited next-door neighbor Polly Plummer (Campbell), the pair discovers a hidden tunnel linking their attics that leads into the forbidden study of Digory’s Uncle Andrew (Craig)—a self-proclaimed magician whose reckless experiments with magic rings whisk the children into other worlds.Their journey first carries them into the Wood Between the Worlds, a hushed forest of pools opening onto parallel universes, before landing in the dying realm of Charn. There, they awaken Jadis (Mackey), the last queen of a fallen kingdom hungry for a new world to rule, before ultimately witnessing the birth of Narnia as it is sung into existence by the great lion Aslan (voiced by Streep). Rounding out the ensemble cast are Kobna Holdbrook-Smith, Denise Gough, and Susan Wokoma, with Mark Gordon, Amy Pascal, Vincent Sieber-Smith, and Gerwig producing alongside executive producers Patricia Whitcher, Racheline Benveniste, Christine Crais, and Douglas Gresham and Melvin Adams for the C. S. Lewis Estate.Narnia: The Magician’s Nephew hits theaters worldwide on February 12, 2027. Watch the official trailer above. Read more at Hypebeast"
+    },
+    {
+      "id": "07a694f4b5461e36",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
+      "url": "https://hypebeast.com/2026/12/puma-x-tyrese-haliburton-puma-hali-2-collab-release-info",
+      "publishedAt": "2026-12-15T10:52:30.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\" Name: PUMA Hali 2 Night VisionColorway: Black/GreenSKU: TBCMSRP: $130 USDRelease Date: December 18Where to Buy: PUMA, Dick’s Sporting Goods, Champs, Foot LockerPUMA and Tyrese Haliburton are expanding the Hali 2 lineup with the \"Night Vision\" colorway. Continuing the storytelling of Haliburton's signature basketball shoe, the latest edition embodies his \"0 Doubt\" mentality and celebrates his ability to see plays develop before anyone else.Drawing direct inspiration from night vision technology, the sneaker features a striking black-to-green gradient across its streamlined upper. PUMA reduced layers and minimized materials to lower the shoe's overall weight. This stripped-back construction keeps the fit light while maintaining secure lockdown for sharp directional movement, while an external molded support cage adds stability for players who rely on speed and precision.Underfoot, the shoe focuses on responsiveness and traction. Nitrogen-infused NITROFOAM™ cushioning provides lightweight comfort, support, and explosive energy return on every possession. A high-abrasion clear rubber outsole rounds out the design with reliable on-court grip. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "0fd4ae56acec427c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Don Toliver’s 'Nitrous' Debuts at No. 1 on the Billboard 200 for His Second Chart-Topper of 2026",
+      "url": "https://hypebeast.com/2026/12/don-toliver-nitrous-debuts-no-1-billboard-200-his-second-chart-topper-2026",
+      "publishedAt": "2026-12-15T09:37:24.000Z",
+      "collectedAt": "2026-12-16T05:46:03.835Z",
+      "text": "Don Toliver’s 'Nitrous' Debuts at No. 1 on the Billboard 200 for His Second Chart-Topper of 2026 Summary Don Toliver’s 'Nitrous' has debuted at No. 1 on the Billboard 200 with 207,000 equivalent album units, marking his second chart-topping album of 2026Driven by 134.74 million on-demand streams and 75,000 pure album sales across 40 physical variants, the LP outpaced his February No. 1 'Octane''Nitrous' was the sole new debut in a top 10 dominated by five holiday collections alongside 'Grand Theft Auto VI: The Album' at No. 2 Don Toliver has officially claimed his second No. 1 album of 2026 as Nitrous debuts atop the Billboard 200. According to chart results released by Billboard and Luminate for the week ending December 10, the hip-hop star’s latest project earned 207,000 equivalent album units—significantly outperforming his previous chart-topper Octane, which premiered at No. 1 in February with 162,000 units.Serving as the week’s lone debut inside the top 10, Nitrous drew 75,000 in actual album sales—bolstered by 40 physical vinyl and CD variants—alongside 134.74 million on-demand streams. With the feat, Toliver becomes only the second artist this year to debut two albums at No. 1, trailing only Ateez, who have logged three.Elsewhere on the chart, Toliver successfully held off a seasonal surge in which holiday collections claimed half of the top 10, led by Bing Crosby (No. 4), Michael Bublé (No. 5), Nat King Cole (No. 6), the Vince Guaraldi Trio (No. 8), and A Christmas Gift for You From Phil Spector (No. 10). Among the remaining non-holiday holdovers, Grand Theft Auto VI: The Album slipped one spot to No. 2 in its third week with 82,000 units (a 25 percent decrease), Olivia Rodrigo’s You Seem Pretty Sad for a Girl So in Love dipped one slot to No. 3, Ella Langley’s Dandelion held at No. 7, and Noah Kahan’s The Great Divide landed at No. 9. Click here to view full gallery at Hypebeast"
     }
   ]
 }

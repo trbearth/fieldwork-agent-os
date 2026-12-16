@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-15",
+    "id": "social-2026-12-16",
     "mode": "live",
-    "generatedAt": "2026-12-15T09:51:56.675Z",
-    "postsCollected": 28,
+    "generatedAt": "2026-12-16T05:46:13.978Z",
+    "postsCollected": 26,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -44,17 +44,12 @@
       "id": "washed-tailoring",
       "name": "Washed tailoring",
       "stage": "emerging",
-      "score": 72,
-      "confidence": 62,
-      "youthRelevance": 63,
-      "velocity": -8,
-      "evidence": "11 public posts · 1 network · 7-day comparison",
+      "score": 62,
+      "confidence": 58,
+      "youthRelevance": 61,
+      "velocity": -25,
+      "evidence": "9 public posts · 1 network · 7-day comparison",
       "citations": [
-        {
-          "title": "I have a challenge for sewing mastodon, specifically: - sewing patterns - romantic/trad goth - mensw",
-          "url": "https://birdbutt.com/@vulgalour/117699384338582105",
-          "network": "Mastodon"
-        },
         {
           "title": "Valet 1.36 is out, a menswear colour and outfit tool: • The \"tonal column\" is now measured on jacket",
           "url": "https://mstdn.social/@flaneurscafe/117738853554361069",
@@ -68,6 +63,11 @@
         {
           "title": "This week I audited Valet, my style-advice tool, against its own written principles: Z3 proofs where",
           "url": "https://mstdn.social/@flaneurscafe/117779757267891517",
+          "network": "Mastodon"
+        },
+        {
+          "title": "The open parka frames a blue Oxford shirt, a green-and-navy striped tie and two gold buttons on the ",
+          "url": "https://mastodon.social/@seoul_trad/117788028077357353",
           "network": "Mastodon"
         }
       ]
@@ -109,7 +109,7 @@
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "28 observations"
+      "reason": "26 observations"
     },
     {
       "id": "bluesky",
