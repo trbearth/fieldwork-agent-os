@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-16
+# Fieldwork Daily Signal — 2026-12-17
 
 Quiet performance leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -15,11 +15,11 @@ Quiet performance is appearing across 2 independent public sources.
 
 ## 2. Decorated basics
 
-**emerging · score 54 · confidence 29% · youth 52%**
+**emerging · score 48 · confidence 25% · youth 41%**
 
 Decorated basics is appearing across 1 independent public source.
 
-3 observations · 1 independent source · +100% seven-day velocity
+2 observations · 1 independent source · +100% seven-day velocity
 
 - [Bag Charms Are Having a Moment. But What If Yours Had an Attitude?](https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude) — Hypebeast, Dec 13
 

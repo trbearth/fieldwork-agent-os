@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-16
+# Fieldwork Public Pulse — 2026-12-17
 
 ## 1. Quiet performance
 
