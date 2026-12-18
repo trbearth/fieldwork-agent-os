@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-17
+# Fieldwork Public Pulse — 2026-12-18
 
 ## 1. Quiet performance
 
@@ -17,10 +17,10 @@
 
 10 public posts · 1 network · 7-day comparison
 
+- [It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra](https://pixelfed.social/p/DavidHilbert1205/1038769813845605458) — Mastodon
 - [Valet 1.36 is out, a menswear colour and outfit tool: • The "tonal column" is now measured on jacket](https://mstdn.social/@flaneurscafe/117738853554361069) — Mastodon
 - [Valet 1.33. Since 1.25 the theme has been honesty about what Valet knows. Your skin is now read as a](https://mstdn.social/@flaneurscafe/117732985454614465) — Mastodon
 - [This week I audited Valet, my style-advice tool, against its own written principles: Z3 proofs where](https://mstdn.social/@flaneurscafe/117779757267891517) — Mastodon
-- [It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra](https://pixelfed.social/p/DavidHilbert1205/1038769813845605458) — Mastodon
 
 ## 3. Decorated basics
 
