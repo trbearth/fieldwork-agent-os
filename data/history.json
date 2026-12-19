@@ -5118,460 +5118,51 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-19",
+      "mode": "live",
+      "displayDate": "DEC 19, 2026, 11:48 AM EST",
+      "generatedAt": "2026-12-19T16:48:26.404Z",
+      "itemsCollected": 43,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 29
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 10
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 19
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "narrow-technical-footwear",
+          "score": 43,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 32,
+          "stage": "emerging"
+        },
+        {
+          "id": "quiet-performance",
+          "score": 27,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "4cca7388bf198f36",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Charlie Constantinou Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.744Z",
-      "text": "Charlie Constantinou Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "d5479a1e2b6fd2a7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Best Dressed Stars of the Week Embraced Archival Gems",
-      "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-bella-hadid-kaia-gerber-cynthia-erivo",
-      "publishedAt": "2026-09-20T15:21:44.000Z",
-      "collectedAt": "2026-09-20T15:46:42.744Z",
-      "text": "The Best Dressed Stars of the Week Embraced Archival Gems There was a fabulous presence of vintage designs this week, from Bella Hadid in Ralph Lauren to Kim Kardashian’s Saint Laurent by Tom Ford moment care of Law Roach."
-    },
-    {
-      "id": "98d750f6b632b60a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Mulberry Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Mulberry Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "7cc4429c4f1acb77",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Perfect Fit: Kim Kardashian Celebrates Skims’s First International Flagship in London",
-      "url": "https://www.vogue.com/slideshow/kim-kardashian-celebrates-skims-first-international-flagship-london",
-      "publishedAt": "2026-09-20T13:34:53.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Perfect Fit: Kim Kardashian Celebrates Skims’s First International Flagship in London London came calling, and Central Cee, Troye Sivan, and Kim Petras joined in on the fun amid fashion week."
-    },
-    {
-      "id": "3042adad1722a49c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Labrum London Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Labrum London Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "2ef65921252e8af1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Blauer Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/blauer",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Blauer Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "4a8e84fd4467e796",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Kim Kardashian and Lewis Hamilton Have Found Their Loved-up Couple Style Rhythm",
-      "url": "https://www.vogue.com/article/kim-kardashian-and-lewis-hamilton-lucas-museum",
-      "publishedAt": "2026-09-20T12:46:00.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Kim Kardashian and Lewis Hamilton Have Found Their Loved-up Couple Style Rhythm From Lake Como to London, the couple quickly found their style sensibilities overlap often. An appearance at the Lucas Museum proved it’s red carpet-worthy."
-    },
-    {
-      "id": "daaa6b5d646ba1ec",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Hailey Bieber Debuts Her Darkest Hair Shade in Years",
-      "url": "https://www.vogue.com/article/hailey-bieber-debuts-dark-hair",
-      "publishedAt": "2026-09-20T12:14:57.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Hailey Bieber Debuts Her Darkest Hair Shade in Years Fall is basically here, and with it, a major seasonal switch-up for Hailey Bieber."
-    },
-    {
-      "id": "8d50056b52ecfa41",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From the Archives: Inside Stefano Gabbana and Domenico Dolce’s Glamorous Milan Apartment",
-      "url": "https://www.vogue.com/article/from-the-archives-animal-magnetism",
-      "publishedAt": "2026-09-20T12:00:00.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "From the Archives: Inside Stefano Gabbana and Domenico Dolce’s Glamorous Milan Apartment In a Milan triplex, Stefano Gabbana and Domenico Dolce have created an environment as glamorous—and leopard-laden—as their fashion. Hamish Bowles drops in on their dolce vita."
-    },
-    {
-      "id": "f5d837797c74e652",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Erdem Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Erdem Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "0fa0d891b14f3c3f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Healthiest Way to Drink Your Coffee, According to a Nutritionist",
-      "url": "https://www.vogue.com/article/healthiest-coffee",
-      "publishedAt": "2026-09-20T11:30:00.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "The Healthiest Way to Drink Your Coffee, According to a Nutritionist Coffee can spike cortisol, irritate your stomach and more—but it's also packed with antioxidants. So, is there the best way to drink it?"
-    },
-    {
-      "id": "5cb814a6baa6d10f",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Edeline Lee Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/edeline-lee",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Edeline Lee Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "5abe9a3ed25f8e92",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Yaku Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Yaku Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "abddeaa3b6c8b544",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "What to Pack for a Weekend Getaway, According to a Vogue Editor",
-      "url": "https://www.vogue.com/article/what-to-pack-for-a-weekend-getaway",
-      "publishedAt": "2026-09-20T10:00:00.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "What to Pack for a Weekend Getaway, According to a Vogue Editor Planning a weekend getaway? From cozy loungewear to easy layers, here's what to include in your duffel for a seamless trip."
-    },
-    {
-      "id": "f673e00a2326fb44",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Simone Rocha Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Simone Rocha Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "7204addbe87f0d34",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The 25 Best Fall Movies to Watch This Season",
-      "url": "https://www.vogue.com/article/best-fall-movies",
-      "publishedAt": "2026-09-20T05:44:07.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "The 25 Best Fall Movies to Watch This Season While some mark the season with apple picking and hot cider, others prefer to spend fall exactly as we spent summer: parked on the couch, watching movies."
-    },
-    {
-      "id": "d2361691d7b73b73",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "New York City’s Fall Exhibition Calendar Is Reaching Peak Girlhood",
-      "url": "https://www.vogue.com/article/new-york-city-fall-2026-exhibition-calendar-peak-girlhood",
-      "publishedAt": "2026-09-20T05:08:47.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "New York City’s Fall Exhibition Calendar Is Reaching Peak Girlhood Discover here six must-see shows grounded in scholarship on female practices and pursuits."
-    },
-    {
-      "id": "d449d2a51df5808b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Phil Oh’s Best Street Style Photos From the Spring 2027 Shows in London",
-      "url": "https://www.vogue.com/slideshow/phil-ohs-best-street-style-photos-from-the-spring-2027-shows-in-london",
-      "publishedAt": "2026-09-20T00:58:12.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Phil Oh’s Best Street Style Photos From the Spring 2027 Shows in London Phil Oh captures the best dressed guests at the spring 2027 shows in London."
-    },
-    {
-      "id": "0f331c92bc4929fb",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Steve O Smith Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/steve-o-smith",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Steve O Smith Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "8b0a4261d5c5f00c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Beauty Marks: The Best Beauty Looks of the Week",
-      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-september-19",
-      "publishedAt": "2026-09-19T23:22:16.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Beauty Marks: The Best Beauty Looks of the Week From fashion week to the last gasps of summer, this week, the best beauty looks played with glamour at both ends of the spectrum."
-    },
-    {
-      "id": "49dc71c3dabed0c6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Chopova Lowena Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Chopova Lowena Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "4587085d88911760",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Yuhan Wang Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yuhan-wang",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Yuhan Wang Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "51711f503b01ddbf",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Frédéric Arnault Inaugurates Loro Piana’s New Knitwear Plant",
-      "url": "https://www.vogue.com/article/frederic-arnault-inaugurates-loro-pianas-new-knitwear-plant",
-      "publishedAt": "2026-09-19T18:07:24.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Frédéric Arnault Inaugurates Loro Piana’s New Knitwear Plant Vertical integration is part of a broader strategy pursued by Bernard Arnault’s son and Loro Piana’s CEO, as he seeks healthy growth and high quality."
-    },
-    {
-      "id": "54841340070f73f1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Richard Quinn Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.745Z",
-      "text": "Richard Quinn Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "c4469b455f830b28",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Talia Byre Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/talia-byre",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.746Z",
-      "text": "Talia Byre Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "21ce22c8a5b42771",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Knwls Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlotte-knowles",
-      "publishedAt": "2026-09-20T15:42:33.000Z",
-      "collectedAt": "2026-09-20T15:46:42.746Z",
-      "text": "Knwls Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "e1af515e5bd188e8",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "This GR Samba Is Wales Bonner-Coded",
-      "url": "https://www.highsnobiety.com/p/adidas-samba-og-aurora-coffee/",
-      "publishedAt": "2026-09-20T12:46:02.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "This GR Samba Is Wales Bonner-Coded Returning to the pure, unaltered 1950s indoor football blueprint, the Three Stripes delivers the adidas Samba OG Aurora Coffee/Off White."
-    },
-    {
-      "id": "cfe1f276e600a5cb",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike and Kallmeyer Turned a Tennis Shoe Into an Everyday Essential",
-      "url": "https://www.highsnobiety.com/p/nike-tennis-centre-x-kallmeyer-travertine/",
-      "publishedAt": "2026-09-20T10:43:00.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "Nike and Kallmeyer Turned a Tennis Shoe Into an Everyday Essential Nike and Kallmeyer rework the Tennis Centre with a fashion-forward take on the classic tennis sneaker, designed for life beyond the court."
-    },
-    {
-      "id": "05611797c3639336",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Bread&&Butter Brought Fashion and Culture to 2010's Berlin",
-      "url": "https://www.highsnobiety.com/p/breadandandbutter-brought-fashion-and-culture-to-2010s-berlin/",
-      "publishedAt": "2026-09-20T10:01:59.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "Bread&&Butter Brought Fashion and Culture to 2010's Berlin Zalando brought fashion, music, art, and culture together under one massive roof in a Berlin warehouse for their Bread&&Butter Festival. It was the ultimate Berlin 2010s event."
-    },
-    {
-      "id": "81ec5e78f1c2d13b",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "New Balance's All-Black 991 Is Surprisingly Colorful",
-      "url": "https://www.highsnobiety.com/p/bleue-burnham-new-balance-991-sneaker/",
-      "publishedAt": "2026-09-20T06:10:00.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "New Balance's All-Black 991 Is Surprisingly Colorful Bleue Burnham's blacked-out New Balance 991 sneaker still has quite a bit of color."
-    },
-    {
-      "id": "7d2a8ef40eb0d5c8",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Running Sneaker Has No Business Looking This Fast",
-      "url": "https://www.highsnobiety.com/p/nike-structure-plus-sp/",
-      "publishedAt": "2026-09-20T06:17:49.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "Nike’s Running Sneaker Has No Business Looking This Fast Nike’s Structure Plus SP brings serious performance energy to a fashion-friendly running sneaker, with ZoomX and ReactX cushioning."
-    },
-    {
-      "id": "4831ac7fb699d256",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Stella McCartney's Latest adidas Runner Is a Fluffy Winter Wonder",
-      "url": "https://www.highsnobiety.com/p/adidas-stella-mccartney-76-teddy-grey/",
-      "publishedAt": "2026-09-19T20:22:00.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "Stella McCartney's Latest adidas Runner Is a Fluffy Winter Wonder Channeling the spirit of the 1976 Montreal Olympics through a contemporary lens, the ongoing collaboration unveils the adidas by Stella McCartney Sportswear 76."
-    },
-    {
-      "id": "eb5c85c5fcc3204f",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Oogie Boogie Just Got His Own Nike Court Shoe",
-      "url": "https://www.highsnobiety.com/p/nike-book-2-halloween-2026/",
-      "publishedAt": "2026-09-20T06:15:57.000Z",
-      "collectedAt": "2026-09-20T15:46:44.077Z",
-      "text": "Oogie Boogie Just Got His Own Nike Court Shoe For the autumn basketball season, Phoenix’s star guard gets his second signature shoe prepped for the holidays with the Nike Book 2 Halloween."
-    },
-    {
-      "id": "a2c741258812ef5a",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: District Vision",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-district-vision-3",
-      "publishedAt": "2026-09-20T14:04:28.000Z",
-      "collectedAt": "2026-09-20T15:46:45.612Z",
-      "text": "New Arrivals From HBX: District Vision Brand Information: Founded in 2016 by Tom Daly and Max Vallot, District Vision produces athletes-endorsed eyewear, accessories, and apparel. Research and development are at its core geared with performance-enhancing and highly functional elements to boost your workouts and adventures in the great outdoors. Explore our curated selection of eyewear, thermal fleece shells, and track shorts here on HBX.Price Range: $60.00 USD - $595.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "205cf96e775fbd84",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "10 Anime Releases To Look Out for in Fall 2026",
-      "url": "https://hypebeast.com/2026/9/10-anime-releases-to-look-out-for-in-fall-2026",
-      "publishedAt": "2026-09-20T09:28:55.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "10 Anime Releases To Look Out for in Fall 2026 Fall 2026 is shaping up to be particularly heavy on returning favorites, with several major franchises picking up long-running stories after years away from television. Black Clover is finally resuming its anime adaptation more than five years after its original 170-episode run concluded, while Tokyo Revengers, The Apothecary Diaries and Blue Box are all moving directly into consequential new chapters of their respective stories.But this season is not solely built around conventional sequels. Dragon Ball Super: Beerus is extensively rebuilding familiar material rather than simply revisiting it; Studio TRIGGER is returning to Night City with an entirely new cast for Cyberpunk: Edgerunners 2 and CloverWorks’ GROTESQQQUE is approaching the anthology format through three sharply different original stories. Rounding out the slate is Fool Night, an adaptation pairing SUNRISE and SHAFT for the first time. Below are 10 anime releases to keep an eye on throughout Fall 2026.STEEL BALL RUN JoJo’s Bizarre Adventure 2nd StageRelease Date: September, 25, 2026Following the feature-length 47-minute opening chapter released in March, STEEL BALL RUN JoJo’s Bizarre Adventure shifts into its weekly run with 2nd STAGE. The adaptation follows former jockey Johnny Joestar and the mysterious Gyro Zeppeli as they compete in an approximately 750-mile horse race across the American frontier, with the journey increasingly revealing the supernatural forces and political interests surrounding the competition. New characters will be introduced for the 2nd STAGE, including Mountain Tim, Hot Pants and United States President Funny Valentine.Longtime JoJo studio David Production remains behind the anime, with Yasuhiro Kimura and Hideya Takahashi directing alongside series director Toshiyuki Kato and series composition by Yasuko Kobayashi. Yugo Kanno also returns to score the series, having composed its main theme “Dance with STEEL BALL RUN.” The 11-episode 2nd STAGE will stream weekly on Fridays via Netflix, giving Part 7 considerably more room to unfold after its cinematic opening installment.The Apothecary Diaries Season 3Release Date: October, 2, 2026The Apothecary Diaries returns for a third season with Maomao once again finding herself caught between medical mysteries and the increasingly complicated politics of the imperial court. Adapted from Natsu Hyuuga’s light novel series, Season 3 expands the story beyond the palace as problems inv"
-    },
-    {
-      "id": "4348f7b07ce3a693",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Awake NY Celebrates New York Street Style With FW26 “Cold World”",
-      "url": "https://hypebeast.com/2026/9/awake-ny-fall-winter-2026-collection-lookbook-release-info",
-      "publishedAt": "2026-09-20T07:58:12.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "Awake NY Celebrates New York Street Style With FW26 “Cold World” Summary Awake NY’s FW26 “Cold World” celebrates the style and visual language of New York.Layered staples include tracksuits, faux fur, camo and football jerseys.Vanson Leathers returns for collaborative skeleton jackets; wider availability begins September 26. Awake NY is turning its attention back to its home city for Fall/Winter 2026 with “Cold World,” a collection conceived as a tribute to New York and the distinctive style shaped by its streets. Drawing from the city’s recognizable colors, graphics and everyday visual language, the range channels the individuality that defines New York dressing while placing a particular emphasis on cold-weather layering.The seasonal lineup spans elevated tracksuits, heavyweight hoodies, athletic football jerseys, textured knitwear and statement faux fur outerwear designed to be effortlessly styled together. Spotlighted styles range from track jackets emblazoned with Awake NY's emblematic star motif, tricolor zip-up hooded jacket composed of three different camo prints, as well as the brand's newest iteration of skeleton leather jackets crafted in collaboration with Vanson Leathers.The first drop of the FW26 collection is now available to shop at the brand’s NYC flagship store, with wider availability through its official website starting September 26, 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "6d815759d46bb528",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "NN.07 and Fracap Reunite for a Third M127 Boot Collaboration",
-      "url": "https://hypebeast.com/2026/9/nn-07-fracap-third-collaboration-m127-boots-release-info",
-      "publishedAt": "2026-09-20T06:15:20.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "NN.07 and Fracap Reunite for a Third M127 Boot Collaboration Name: NN.07 x Fracap M127 BootsMSRP: $450 USDRelease Date: September 24Where to Buy: NN.07NN.07 has teamed up with Fracap for their third collaborative footwear release. Built on heavy-duty Vibram soles for optimal grip, the rugged M127 boot silhouette preserves essential mountain features - including durable stitching, robust lacing systems, and weather-ready construction - while refining the upper with clean lines and pared-back proportions cut with the restraint of a tailored shoe. The result is a versatile boot that navigates switchbacks and city sidewalks with equal ease.Three material treatments give the same construction distinct qualities. Brown Leather draws most directly from Fracap’s archive, with the press release describing its finish as worn-in and honest, emphasizing the boot’s traditional alpine character. Black Leather recasts the silhouette in a darker, cleaner treatment intended to feel more at home in the city, allowing the shape and hardware to read more sharply against the monochromatic upper.The most textural option, Dark Grey Ponyhair, replaces smooth leather with a tactile, visibly directional surface; its charcoal-grey tone keeps the palette understated while the unexpected material pushes the rugged form toward a more fashion-led finish. The third NN.07 x Fracap M127 boots will launch on September 24 via NN07.com and select retailers worldwide. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "15955a1e609118fa",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "‘Pokémon Horizons: Season 3 — Rising Hope’ Part 4 Lands on Netflix in the US",
-      "url": "https://hypebeast.com/2026/9/pokemon-horizons-season-3-rising-hope-part-4-netflix-us-release-info",
-      "publishedAt": "2026-09-20T04:48:44.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "‘Pokémon Horizons: Season 3 — Rising Hope’ Part 4 Lands on Netflix in the US Summary Pokémon Horizons: Season 3 — Rising Hope Part 4 is now streaming on Netflix in the US.Liko, Roy, Dot and Ult reunite for a climactic battle against the Explorers.The latest episodes bring Season 3’s Laqua storyline toward its conclusion. Pokémon Horizons: Season 3 — Rising Hope has reached its climactic fourth part, with the latest batch of episodes now streaming on Netflix in the U.S. Following their journey throughout the season, Liko, Roy, Dot and Ult reunite with allies they have encountered along the way as the Rising Volt Tacklers prepare for a decisive confrontation with the Explorers. With Laqua - and potentially the wider world - at stake, the group draws on Terastallization, Mega Evolution and newly learned moves as their Pokémon and the bonds they share are pushed to their limits. The accompanying trailer sets up the showdown as the culmination of the season’s escalating conflict, bringing its central characters and Pokémon together for an all-out battle against the Explorers.Rising Hope picks up a year after the events at Laqua, continuing the wider Pokémon Horizons story that introduced Liko and Roy as the Pokémon anime’s new central protagonists following Ash Ketchum’s long-running tenure. Season 3 finds the pair reconnecting with Dot and newcomer Ult while rebuilding the Rising Volt Tacklers and investigating new threats to Pokémon across the regions. Part 4 serves as the final collection of episodes for the season, bringing its ongoing Laqua storyline toward a conclusion while continuing the series’ emphasis on friendship, exploration and the evolving relationships between Trainers and Pokémon. Pokémon Horizons: Season 3 — Rising Hope Part 4 is now released on Netflix in the U.S., with Seasons 1 and 2 and the first three parts of Season 3 also available to stream. Read more at Hypebeast"
-    },
-    {
-      "id": "d84139b61f0c2321",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Marine Serre and Chaisor Rework the French Folding Chair With Signature Crescent Moon Motifs",
-      "url": "https://hypebeast.com/2026/9/marine-serre-chaisor-chair-furniture-collaboration-info",
-      "publishedAt": "2026-09-20T04:00:35.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "Marine Serre and Chaisor Rework the French Folding Chair With Signature Crescent Moon Motifs Summary Marine Serre and Chaisor reinterpret a heritage French folding chair with the house’s signature Moon motif.Three editions pair gold-toned steel frames with Tan, Inverse Tan and Denim upholstery.Handmade in France, the limited chairs retail from $660 USD. Marine Serre has stepped into furniture with a limited-edition collaboration with French folding-chair specialist Chaisor, translating the fashion house’s signature All-Over Moon motif onto one of the manufacturer’s heritage silhouettes. Founded in 1962, Chaisor is known for its distinctly ceremonial folding chairs, and the collaboration preserves that recognizable structure while recasting it through Marine Serre’s visual language.Designed by Leo Jouk, the chair combines a curved backrest inspired by Napoleon III furniture with Chaisor’s signature Saint Andrew’s cross leg construction, engineered for added stability and durability. A gold epoxy-finished steel frame supports padded seating and a 35 mm high-resilience foam backrest, both wrapped in Moon-patterned textiles. Three serial-numbered editions - Tan, Inverse Tan and Denim, corresponding to Moon Black on Tan, Moon Tan on Black and Moon Laser Denim Blue - shift the piece between warm neutral contrasts and a washed blue treatment, turning an otherwise practical folding object into something more graphic and collectible.The familiar repeating crescent motif remains the defining element, but here it is applied to an object rooted in French furniture tradition, reinforcing both brands’ shared emphasis on craftsmanship, longevity and cultural continuity. Each chair is handmade in France, retaining Chaisor’s foldable functionality while bringing a more fashion-led surface treatment to the historic form; the Denim edition uses cotton upholstery, while the Tan variants use Moon-printed technical fabric. The Marine Serre x Chaisor chairs are available through Marine Serre’s online store, priced at $660 USD. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "531f3e77861bd75f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "An Official Look at the Complete Harris Tweed X Vans Premium Collection",
-      "url": "https://hypebeast.com/2026/9/harris-tweed-vans-premium-slip-on-tweed-red-blue-vn000e96bjn-premium-loafer-53-tweed-brown-vn000y8mcyl-premium-old-skool-36-tweed-navy-blue-vn000e8vbip-release-info",
-      "publishedAt": "2026-09-20T02:00:49.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "An Official Look at the Complete Harris Tweed X Vans Premium Collection Name: Harris Tweed x Vans Premium CollectionMSRP: $120 - $140 USDRelease Date: September 24Where to Buy: VansHarris Tweed and Vans extend their partnership into a three-model Vans Premium collection, applying the Scottish textile maker’s handwoven wool to the Old Skool 36, Classic Slip-On 98 and Loafer 53. The capsule builds on the Old Skool first previewed earlier this summer, where a blue-toned plaid upper with lilac, green and brown undertones was paired with deep navy overlays, a crystal-studded Sidestripe and jewelry-like spikes, stones and pins.Across the wider range, Harris Tweed’s coarse, dimensional texture is deliberately contrasted with Vans’ vulcanized construction and glossy sidewalls, while subtle greasing and distressed finishes give the shoes a lightly aged character rather than a pristine dress-shoe treatment.The Premium Classic Slip-On 98 places particular emphasis on the fabric, covering Vans’ laceless silhouette in a \"Tweed Red/Blue\" look. This iteration works through a warm, earthy check punctuated by cooler blue notes, with the irregular wool weave lending the surface a richer, almost archival appearance. Jewels, pins and studs interrupt the traditional textile with flashes of metallic shine, while contrast stitching and a lightly greased finish heighten its worn-in quality.The Premium Loafer 53 takes the concept in a more formal direction, translating Harris Tweed into Vans’ skate-informed penny-loafer shape. Rendered in a \"Tweed Brown\" palette, the silhouette emphasizes a muted, autumnal finish, with fuzzy woven wool and smoother leather elements set against a dark vulcanized sole for a mix of traditional tailoring and subcultural styling. Studs decorate the tongue, while removable metal charms, including safety-pin and jewel-like accents, introduce the same rebellious ornamentation seen elsewhere in the collection; subtle greasing again adds a gently weathered effect. The Loafer 53 is finished with a padded collar, gloss sidewall, waffle outsole and Sola Foam ADC insole. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "fbdbca4278683f79",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: Human Made",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-human-made-10",
-      "publishedAt": "2026-09-20T01:30:36.000Z",
-      "collectedAt": "2026-09-20T15:46:45.613Z",
-      "text": "New Arrivals From HBX: Human Made Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics. Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $805.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "20abfc8079ed8aa3",
       "sourceId": "vogue",
@@ -48295,6 +47886,479 @@
       "publishedAt": "2026-12-18T07:26:53.000Z",
       "collectedAt": "2026-12-18T17:33:50.071Z",
       "text": "Netflix Will Stream Every Men's World Cup Match in the US in 2030 and 2034 Summary Netflix announced its acquisition of the exclusive English and Spanish US broadcast rights for the 2030 and 2034 men's FIFA World CupsThe massive agreement includes all 104 matches streaming across every subscription tier alongside free in-person watch partiesFox Sports openly criticized the transition to streaming, citing increased costs and reduced accessibility for American consumers Netflix officially announced that it acquired the exclusive English and Spanish broadcast rights in the United States for the 2030 and 2034 men's FIFA World Cup events. Previous reports suggested that the platform paid up to $4 billion USD to secure the streaming rights for the upcoming tournaments. This multi-billion dollar acquisition marks a major shift in the live sports broadcasting landscape. By moving the men's tournament away from traditional television networks and placing it exclusively onto a streaming platform, the agreement alters how American audiences will experience the global event.The monumental agreement includes the exclusive streaming rights to all 104 matches for both tournaments. To ensure wide accessibility within its ecosystem, Netflix will stream these matches across all existing subscription tiers. The platform aims to deliver a comprehensive viewing package with full live coverage of the global tournaments. This extensive broadcast programming includes dedicated pre-match coverage, halftime analysis and in-depth post-game shows. Expanding the footprint of the event, the platform will also feature original programming celebrating the players, international teams, compelling stories and vibrant cultures surrounding the FIFA World Cup.To bridge the gap between digital streaming and physical community, Netflix plans to offer free in-person watch parties for the tournaments. These communal watch parties will be available in tens of thousands of bars, restaurants and other distinct local venues across the United States. Fans can begin preparing for the first chapter of this broadcast era, as the 2030 World Cup is scheduled to begin on June 8, 2030. While the timeline for that specific tournament is set, official dates for the subsequent 2034 World Cup event have not yet been announced.This broadcast move solidifies the streamer's live sports portfolio. It directly builds upon the company's existing rights to broadcast the upcoming Women's World Cup tournaments in 2027 an"
+    },
+    {
+      "id": "0f0d33121cf46e54",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A’ja Wilson Is Pregnant and Engaged to Bam Adebayo: ‘It Was a Speechless Moment’",
+      "url": "https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "collectedAt": "2026-12-19T16:48:22.262Z",
+      "text": "A’ja Wilson Is Pregnant and Engaged to Bam Adebayo: ‘It Was a Speechless Moment’ The five-time WNBA MVP A’ja Wilson and her longtime partner Bam Adebayo open up to Vogue exclusively about their next chapter: “I’m able to do this—to carry, but also to still be badass.”"
+    },
+    {
+      "id": "1addc85e1f118188",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Real-Life Gossip Column That Terrorized Gilded Age High Society",
+      "url": "https://www.vogue.com/article/gilded-age-gossip-column-town-topics",
+      "publishedAt": "2026-12-19T13:01:18.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "The Real-Life Gossip Column That Terrorized Gilded Age High Society The show’s executive producer and writer share a behind-the-scenes look at how ‘The Gilded Age’ incorporates a real-life gossip column from the 1880s into the show’s juiciest plot points."
+    },
+    {
+      "id": "fbdaf01118a10f84",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
+      "url": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "What Emily Should Actually Wear in Paris, According to the Street-Style Set Emily in Paris is coming to an end. Here, some cues she could take from the locals."
+    },
+    {
+      "id": "5bebf5a3c8738b91",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "A Local’s Guide to Montreal",
+      "url": "https://www.vogue.com/article/local-guide-to-montreal",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "A Local’s Guide to Montreal Heading to Canada? Here's where to stay, eat, shop, and do everything in between—according to a local Vogue staffer."
+    },
+    {
+      "id": "8ae3506b85fbbf97",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Kylie Jenner Is Getting a Head Start on Her New Year Haircut",
+      "url": "https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19",
+      "publishedAt": "2026-12-19T10:00:43.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Kylie Jenner Is Getting a Head Start on Her New Year Haircut In town for boyfriend Timothée Chalamet’s “Saturday Night Live” hosting gig, Kylie Jenner made a quick trip to the hair salon."
+    },
+    {
+      "id": "af9e7f24ed8106ec",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Beauty Marks: The Best Beauty Looks of the Week From sculptural copper curls to showgirl glamour, this week’s best beauty looks dialed up the drama just in time for the holidays."
+    },
+    {
+      "id": "8b1d07627e16be6c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "10 Best Powder Foundations for a Smoothing, Blurred Finish on Mature Skin",
+      "url": "https://www.vogue.com/article/powder-foundation-for-mature-skin",
+      "publishedAt": "2026-12-18T23:17:19.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "10 Best Powder Foundations for a Smoothing, Blurred Finish on Mature Skin Experts say the best powder foundations for mature skin are creamy, finely milled, and hydrating, with a balm-like texture that won’t settle into fine lines."
+    },
+    {
+      "id": "de9f26e0ac23cdb3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "‘Widow’s Bay’ and ‘Tender Loving Care’ Star Kate O’Flynn Looks Back on One Whirlwind of a Year",
+      "url": "https://www.vogue.com/article/kate-oflynn-widows-bay-tender-loving-care-interview",
+      "publishedAt": "2026-12-18T21:54:50.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "‘Widow’s Bay’ and ‘Tender Loving Care’ Star Kate O’Flynn Looks Back on One Whirlwind of a Year The two works could hardly be more different, but Kate O’Flynn brings many of the same strengths to both “Widow’s Bay” and “Tender Loving Care”: an open, expressive face; an instinct for vulnerability; and, when the moment calls for it, a well-timed dance"
+    },
+    {
+      "id": "b729ceaaea102ed3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best Volumizing Mascaras for Big, Bold Lashes—No Falsies Required",
+      "url": "https://www.vogue.com/article/volumizing-mascaras",
+      "publishedAt": "2026-12-18T21:16:36.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "The Best Volumizing Mascaras for Big, Bold Lashes—No Falsies Required The best volumizing mascaras give lashes lift without weighing them down. We tapped makeup artist to weigh in on our favorite formulas by Chanel, Dior, Prada, and more."
+    },
+    {
+      "id": "b0363f6fc7619000",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Gigi Hadid Joins the Red Boot Brigade",
+      "url": "https://www.vogue.com/article/red-boots-winter-trend",
+      "publishedAt": "2026-12-18T21:07:28.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Gigi Hadid Joins the Red Boot Brigade From Princess Diana to Gigi Hadid, the red boot has long had a fashionable following. Here’s how the street style set is wearing it now."
+    },
+    {
+      "id": "1b772f455e512b70",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Gifts That Beauty-Obsessed Teens Actually Want For Christmas",
+      "url": "https://www.vogue.com/article/gifts-that-beauty-obsessed-teens-actually-want-for-christmas",
+      "publishedAt": "2026-12-18T19:41:44.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Gifts That Beauty-Obsessed Teens Actually Want For Christmas Vogue writer Margaux Anbouba asks four very cool teens in her life what they want for Christmas—and reports on her findings."
+    },
+    {
+      "id": "84b96301a8b53915",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "By Malene Birger Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
+      "publishedAt": "2026-12-19T16:45:09.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "By Malene Birger Pre-Fall 2027 "
+    },
+    {
+      "id": "11b5a71d2b696019",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Elisabetta Franchi Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
+      "publishedAt": "2026-12-19T16:45:09.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Elisabetta Franchi Pre-Fall 2027 "
+    },
+    {
+      "id": "c28374230c72dcd8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Winter Solstice Is Coming—Here’s What It Means for Every Star Sign",
+      "url": "https://www.vogue.com/article/winter-solstice-horoscopes-astrology-for-every-star-sign",
+      "publishedAt": "2026-12-18T19:14:37.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "The Winter Solstice Is Coming—Here’s What It Means for Every Star Sign Arriving on December 21, the winter solstice marks the shortest day of the year and the Sun’s shift into grounded Capricorn—inviting reflection, seasonal rituals, and a clear-eyed reset for 2027. Here’s what it means for your star sign, according to an expert astrologer."
+    },
+    {
+      "id": "be9adb9cdba64cb3",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Biggest Celebrity Weddings of 2026",
+      "url": "https://www.vogue.com/article/the-biggest-celebrity-weddings-of-2026",
+      "publishedAt": "2026-12-18T18:45:43.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "The Biggest Celebrity Weddings of 2026 From Taylor Swift and Travis Kelce's New York City nuptials to Dua Lipa's Italian wedding weekend, see all the celebrity weddings of 2026."
+    },
+    {
+      "id": "23c66b646e6297ae",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Ermanno Scervino Resort 2027",
+      "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
+      "publishedAt": "2026-12-19T16:45:09.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "Ermanno Scervino Resort 2027 "
+    },
+    {
+      "id": "15fa515e9bbedbea",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "58 Thoughts I Had While Watching ‘Dune: Part Three’ With Zero Context",
+      "url": "https://www.vogue.com/article/58-thoughts-i-had-while-watching-dune-part-three-with-zero-context",
+      "publishedAt": "2026-12-18T18:22:00.000Z",
+      "collectedAt": "2026-12-19T16:48:22.263Z",
+      "text": "58 Thoughts I Had While Watching ‘Dune: Part Three’ With Zero Context Let’s dive in and see what I made of “Dune: Part Three” without having seen so much as a single scene of the first two, shall we?"
+    },
+    {
+      "id": "6afda3053ff66061",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "6PM Says TELLYOURFRIENDS About Its Debut Nike",
+      "url": "https://www.highsnobiety.com/p/6pm-nike-air-max-90/",
+      "publishedAt": "2026-12-19T12:48:02.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "6PM Says TELLYOURFRIENDS About Its Debut Nike Nike taps one of Germany’s brightest stars. Marking its debut Nike collaboration, 6PM presents the 6PM x Nike Air Max 90."
+    },
+    {
+      "id": "ad5fb882adfb24dc",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This SB Dunk Low Is Retro & Regal",
+      "url": "https://www.highsnobiety.com/p/nike-sb-dunk-low-dark-hazel-purple-dynasty/",
+      "publishedAt": "2026-12-19T12:13:00.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "This SB Dunk Low Is Retro & Regal Looking ahead to next year’s inline range, Nike announces the Nike SB Dunk Low Dark Hazel/Purple Dynasty."
+    },
+    {
+      "id": "42105008361a35ed",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Why Fake a Supreme x Gucci Collab? We Asked the Guy Who Did It",
+      "url": "https://www.highsnobiety.com/p/supreme-gucci-fake/",
+      "publishedAt": "2026-12-19T00:19:49.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "Why Fake a Supreme x Gucci Collab? We Asked the Guy Who Did It Gucci x Supreme was too good to be true. But the hype was real, and we spoke with Martin Uhrecky, the artist who brought the hoax \"to life.\""
+    },
+    {
+      "id": "5c170260525bbf8e",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "A Beautiful Brown Nike Air Max Ready for War",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-plus-cordura-baroque-brown/",
+      "publishedAt": "2026-12-18T21:58:02.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "A Beautiful Brown Nike Air Max Ready for War Nike's Cordura chronicles continues in 2027 with the release of the Air Max Plus Cordura \"Baroque Brown\" sneaker."
+    },
+    {
+      "id": "e3f9846ceac9a5cc",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas’ Slim Suede Mary Jane Is Fine Like Wine",
+      "url": "https://www.highsnobiety.com/p/adidas-tokyo-mj-noble-maroon/",
+      "publishedAt": "2026-12-18T21:55:33.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "adidas’ Slim Suede Mary Jane Is Fine Like Wine adidas releases a new \"Noble Maroon\" Tokyo MJ, which marries rich wine-level flavor with the model's signature balletcore energy."
+    },
+    {
+      "id": "623235e244ee63a0",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note",
+      "url": "https://www.highsnobiety.com/p/nike-sb-code-58-cream-ii/",
+      "publishedAt": "2026-12-18T21:53:00.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model."
+    },
+    {
+      "id": "fa281efd0414d5cc",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status",
+      "url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-year-of-the-goat/",
+      "publishedAt": "2026-12-18T21:50:39.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet."
+    },
+    {
+      "id": "bea159b178d712e0",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
+      "url": "https://www.highsnobiety.com/p/adidas-springblade-mary-jane/",
+      "publishedAt": "2026-12-18T21:48:47.000Z",
+      "collectedAt": "2026-12-19T16:48:23.709Z",
+      "text": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworldly balletcore model."
+    },
+    {
+      "id": "fd0bd93d4fcc33b7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
+      "url": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
+      "publishedAt": "2026-12-19T16:00:17.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "The Air Force 1 That Doesn’t Wait for Clear Skies White Air Force 1s have held down New York sidewalks for decades, but shifting forecasts leave room for a heavier option in the rotation. The Nike Air Force 1 Duckboot Low builds on that staple, retaining the familiar shape while adapting it for harsher conditions. Rather than replacing the classic court edition, it brings added grip to rainy commutes.The biggest updates sit underfoot and along the upper. Underneath, a rugged rubber outsole digs into slick pavement with durable, boot-like tread. Above the tan midsole, polished dark brown leather elevates the upper with intricate brogue detailing across the toe box. A pebbled Swoosh with heavy stitching rounds out the low-cut build, lending a dressed-up finish without losing its utilitarian edge. Sturdy as it looks, it still moves like a sneaker. Inside the heavy-duty frame, a foam midsole and Nike Air cushioning take the sting out of concrete, drawing straight from the original’s basketball roots. That blend of grit and comfort holds up across a full schedule, moving easily from desk hours into afternoon errands without a shoe swap. Beyond the build itself, Nike and Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ec5ec992b26fc3d6",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Masashi Kishimoto Is Bringing 'Naruto' Back to 'Weekly Shonen Jump' in 2027",
+      "url": "https://hypebeast.com/2026/12/masashi-kishimoto-naruto-shadow-rising-weekly-shonen-jump-2027-manga-trailer",
+      "publishedAt": "2026-12-19T10:13:21.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Masashi Kishimoto Is Bringing 'Naruto' Back to 'Weekly Shonen Jump' in 2027 Summary Masashi Kishimoto’s Naruto: Shadow Rising will begin weekly serialization in Weekly Shonen Jump in 2027A new trailer unveiled at Jump Festa brings Naruto, Sasuke and Sakura back together Masashi Kishimoto is taking Naruto back to the pages of Weekly Shonen Jump. At Jump Festa 2027, Shueisha confirmed that Naruto: Shadow Rising will begin its weekly run in 2027 and unveiled a new trailer for the manga.The new artwork reunites Team 7 in pencil. Naruto Uzumaki stands between Sasuke Uchiha and Sakura Haruno, all three bundled up for the road. The only splash of color comes from the title, stamped in red.For readers who know Naruto as the Seventh Hokage in Boruto, the new story turns the clock back. Kishimoto will draw the trio’s next adventure himself, picking up at Naruto’s final trial before he takes office. Just what that test involves remains under wraps.The manga was first announced at New York Comic Con in October as part of Project Rasengan. The Jump Festa announcement confirms where and when it will run, though Shueisha has yet to name the issue that will carry the first chapter.Watch the new trailer above. Read more at Hypebeast"
+    },
+    {
+      "id": "06de4ff96df5ae0a",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Inside Arc’teryx’s Snow Hub in Niseko, Japan",
+      "url": "https://hypebeast.com/2026/12/arcteryx-snow-hub-niseko-japan-rebird-customization-pop-up",
+      "publishedAt": "2026-12-19T10:00:45.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Inside Arc’teryx’s Snow Hub in Niseko, Japan Summary Arc’teryx opened its Snow Hub in Niseko, Hokkaido on December 19, with a Gear Library and a ReBIRD customization counterThe pop-up runs through February 28, 2027 and carries an exclusive long-sleeve tee and sake cup On the navy noren hanging across the entrance to the new Arc’teryx Snow Hub in Niseko, Japanese artist Arata Funayama has redrawn the brand’s fossil logo in bold white strokes. Step through the curtain with a shell you already own and you can leave with the same motif on your jacket.Opened December 19 in Hokkaido’s Hirafu village, the pop-up splits its space between a gear shop and a ReBIRD counter. Funayama drew six designs for the latter, where staff heat-stamp eligible Arc’teryx pieces on the spot. That includes hardshells, softshells and wind shells brought from home, as well as new purchases.The shop carries Postour boots and the Sidewinder Jacket, reissued for the shell’s 25th anniversary. The Gear Library lets visitors take the Sidewinder out on the snow before deciding whether to buy it.Funayama also worked Mount Yotei, traditional Japanese patterns and the Arc’teryx fossil into a ¥13,200 long-sleeve T-shirt exclusive to Niseko. The other exclusive, a ¥6,600 ochoko, or sake cup, comes with sake made in collaboration with a local brewery in Kutchan. Both prices include tax.See the brand’s architectural renderings and product images above, and check the opening details before heading over.Arc’teryx Snow Hub Niseko3-2, Niseko Hirafu 1-jo 3-chome, Kutchan, Hokkaido, JapanDecember 19, 2026 – February 28, 20271–7 p.m. local time, weather permitting Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "c318bd68837b1cc7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "An Unaired Children's TV Show Goes Dark in the Official Trailer for 'Play House'",
+      "url": "https://hypebeast.com/2026/12/focus-features-blumhouse-play-house-horror-official-trailer-release-info",
+      "publishedAt": "2026-12-19T10:00:24.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "An Unaired Children's TV Show Goes Dark in the Official Trailer for 'Play House' Summary Focus Features has released the first official trailer for 'Play House', an indie horror film marking Nicolas Curcio's feature directorial debutStarring Will Harrison, Jessica Sula, Jordan Gonzalez, and James Urbaniak, the story follows a young man who uncovers musty VHS tapes of an unaired children's TV show while renovating a dilapidated houseFollowing its premiere at Fantastic Fest, the film is scheduled for release in April 2027 Focus Features and Blumhouse has unveiled the official trailer for Play House, an indie horror feature marking Nicolas Curcio's feature directorial debut. Having first premiered at Fantastic Fest a few months ago, the film is set for release in April 2027.\"You're not a monster, Buttons! Do you ever have bad dreams?\" That line sets the tone for the preview, which centers on a young man renovating a dilapidated house in an effort to win back his ex-girlfriend. Inside the basement, he uncovers mysteriously musty VHS tapes featuring an unaired children's TV show. As the program's dark history begins to surface, it seeps into his life and threatens his last chance at reconciliation.Will Harrison stars as Elliot, alongside Jessica Sula, Jordan Gonzalez, and James Urbaniak as the show's host, Mr. Morton—raising questions over what the character is up to. Early word out of Fantastic Fest has been positive, with the film picking up strong reviews; one critique reads, \"Play House is fun, creepy, earnest, strange, and exactly the kind of movie indie horror fans should be lining up to see.\" Tonally, the trailer evokes an extra creepy mix of Buddy, Barbarian, and Annabelle.The official trailer and poster for Play House can be viewed via YouTube ahead of the film's release on April 2, 2027. Read more at Hypebeast"
+    },
+    {
+      "id": "1d21ecd5b977ebba",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "'Kagurabachi' Reveals Its First Full Trailer and the Voice of Genichi Sojo",
+      "url": "https://hypebeast.com/2026/12/kagurabachi-first-anime-trailer-genichi-sojo-junichi-suwabe-april-2027",
+      "publishedAt": "2026-12-19T09:51:16.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "'Kagurabachi' Reveals Its First Full Trailer and the Voice of Genichi Sojo Summary Kagurabachi unveiled its first full trailer and key visual at Jump Festa 2027Junichi Suwabe will voice Genichi Sojo in the series, premiering April 3, 2027 Chihiro Rokuhira cuts a lone figure in red beneath a pair of enormous, watchful eyes. The first key visual for Kagurabachi puts a face to the threat hanging over the young swordsman, and the anime’s latest casting announcement gives him a voice. Junichi Suwabe will play Genichi Sojo.Revealed at Jump Festa 2027 alongside the artwork, the first full trailer follows June’s teaser with a closer look at how animation studio Cypic is translating Takeru Hokazono’s sword fights from the pages of Weekly Shonen Jump.Chihiro once planned to follow his father Kunishige into the family trade of swordsmithing. When a group of sorcerers called the Hishaku steals six enchanted blades, he sets out to recover them with a seventh, Enten, left behind by his father.Watch the trailer above and explore the new artwork on the official site. Kagurabachi premieres April 3, 2027. Read more at Hypebeast"
+    },
+    {
+      "id": "fb855865883b6c73",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop",
+      "url": "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info",
+      "publishedAt": "2026-12-19T09:51:06.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop Summary MASSES revisits a vintage Grizzly jacket with thick shearling panels and a checked wool liningThe eight-piece drop arrives January 2, 2027 and includes a custom Vanson Leathers TJV The starting point for MASSES’ New Year collection was a 1930s Grizzly jacket reportedly worth more than ¥10 million. For its January 2 drop, the Tokyo label got its hands on the vintage piece and studied how it was put together.Two broad panels of tan shearling cover most of the front, leaving a narrow strip of black leather visible down the button placket. A checked wool lining peeks out from under the collar. Turn the jacket around and a strap and buckle let the wearer draw in the back.That attention to construction runs through the work of Kanji Maehara and Shogo Tsuruoka, who spent time at TENDERLOIN before launching MASSES in 2018. Elsewhere in the collection, the pair turn to American motorcycle gear. Vanson Leathers is back with a custom take on its TJV jacket and a nylon racing down jacket.According to Mastered, the eight pieces will land on January 2, 2027, with availability varying by retailer. The ¥10 million figure refers to the vintage original, not the price of the new jacket. Check MASSES for stockist details. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "90ca2dd7c19cbbb8",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "'Jujutsu Kaisen' Season 4 Sets an October 2027 Premiere With Its First Trailer",
+      "url": "https://hypebeast.com/2026/12/jujutsu-kaisen-season-4-culling-game-part-2-october-2027-trailer",
+      "publishedAt": "2026-12-19T09:48:10.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "'Jujutsu Kaisen' Season 4 Sets an October 2027 Premiere With Its First Trailer Summary Jujutsu Kaisen returns in October 2027 for the second half of the Culling GameThe first Season 4 trailer debuted at Jump Festa 2027 and offers a glimpse of Hana Kurusu and Angel Jujutsu Kaisen will return in October 2027. At Jump Festa 2027, the team behind the anime unveiled the first trailer for The Culling Game Part 2, picking up after the fighting in the Sendai Colony.June’s teaser previewed Kinji Hakari’s fight with Hajime Kashimo. The new trailer returns to that clash and shows Panda taking on Kashimo, too. Maki Zen’in heads back into the fray after taking down the Zen’in clan.The most revealing shot comes in a burst of light. The trailer introduces Hana Kurusu and Angel, whose ability to extinguish cursed techniques could give Yuji Itadori and his allies a way to free Satoru Gojo from the Prison Realm.Watch the trailer above. The announcement confirms the Japanese broadcast window but leaves the exact premiere date open. Read more at Hypebeast"
+    },
+    {
+      "id": "ea4daa3739caf491",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up",
+      "url": "https://hypebeast.com/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info",
+      "publishedAt": "2026-12-19T08:00:35.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up Summary STABILO has introduced the limited-edition BOSS Jewel highlighter, updating its 1971 flat, anti-roll silhouette with a metallic casing embellished with Swarovski® ZirconiaAvailable in Radiant Gold with red ink and Elegant Silver with fluorescent pink ink, the release retains Anti-Dry-Out technology and a dual-width chisel tipRetailing for €69 EUR apiece in a dedicated presentation box, the edition builds on STABILO’s push into high-end collectible releases alongside collaborations with Dolce & Gabbana and KIKO Milano STABILO has introduced the BOSS Jewel, a limited-edition luxury reinterpretation of its iconic highlighter. Unveiled at the end of 2026, the special release updates the everyday stationery staple with a metallic barrel embellished with Swarovski® Zirconia.Retaining the flat, anti-roll silhouette first introduced in 1971, the BOSS Jewel dresses the familiar profile in a jewel-like metal casing set with Swarovski® Zirconia. It arrives in two metallic finishes: Radiant Gold paired with red ink, and Elegant Silver filled with fluorescent pink ink. Rather than including classic neon yellow or additional shades, STABILO limits the lineup to those two options, housing each highlighter in a specially designed presentation box suited for gifting or display as a decorative desk piece.Beneath the shimmering exterior, product specifications on STABILO’s official website confirm the model preserves the core functionality of the STABILO BOSS ORIGINAL. Its signature Anti-Dry-Out technology prevents the tip from drying out even if left uncapped for up to four hours, while a chisel tip offers 2 mm and 5 mm line widths for broad highlighting and fine underlining. Odorless, water-based ink rounds out the build for smooth writing without damaging paper.The collectible pivot arrives as digitalization and paperless offices dampen demand for traditional marking tools, with IntoTheMinds reporting a 15% drop in STABILO’s corporate bulk orders in 2024. Responding to those headwinds through limited editions and crossovers—including Dolce & Gabbana and KIKO Milano—the brand has leaned into “lifestylization” and high-end collectible positioning to draw fashion, beauty, and design audiences. Its Dolce & Gabbana collaboration set, priced at €30 EUR well above standard highlighters, sold out rapidly upon release.The Swarovski collaborative highlighter is on sale for €69 EUR. For "
+    },
+    {
+      "id": "c363c2e3ab89d535",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Kendrick Lamar and Dave Free Walk Away From the 'South Park' Creators’ Movie",
+      "url": "https://hypebeast.com/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang",
+      "publishedAt": "2026-12-19T07:10:30.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Kendrick Lamar and Dave Free Walk Away From the 'South Park' Creators’ Movie Summary Kendrick Lamar and Dave Free have stepped away from Trey Parker and Matt Stone’s filmThe pgLang founders say the comedy moved away from the premise they helped developParamount is still moving ahead with the project, according to Deadline Kendrick Lamar and Dave Free have left the film they were developing with South Park creators Trey Parker and Matt Stone. The two had signed on to produce the live-action comedy through pgLang alongside Parker and Stone’s Park County.“Earlier this year, it became clear that our creative processes for the film were fundamentally different,” Lamar and Free said in a statement to Deadline. The duo said the project had moved away from the idea they helped develop. Park County said the two teams remain friends.When Paramount first announced the project in 2022, the story followed a young Black man who plays an enslaved person at a living history museum. He learns that his white girlfriend’s ancestors once enslaved his own. It’s unclear how much of that premise will survive in Parker and Stone’s version.The film, known by the working title Whitney Springs, lost its March 2026 release date last year. Parker and Stone apologized for the delay in September. According to Deadline, Paramount is still moving ahead with the movie but hasn’t set a new date. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "4092f08775acceb7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "FTP Makes Vans’ Signature Sidestripe Removable",
+      "url": "https://hypebeast.com/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info",
+      "publishedAt": "2026-12-19T07:10:29.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "FTP Makes Vans’ Signature Sidestripe Removable Summary FTP and OTW by Vans are releasing a silver and black Crosspath XCThe shoe’s removable Sidestripe carries a repeating FTP logoVans lists the pair for $170 USD ahead of its December 21 release Name: FTP x OTW by Vans Crosspath XCColorway: FTP Silver/BlackSKU: VN000V47Y43MSRP: $170 USDRelease Date: December 21, 2026Where to Buy: Vans and FTPFTP put its name all over the most recognizable part of a Vans sneaker, then gave wearers the option to peel it off. On the Los Angeles label’s new OTW by Vans Crosspath XC, a repeating black FTP logo follows the curve of the silver Sidestripe from the midfoot toward the heel. The entire strip comes away from the upper.Even with the stripe off, the silver panels wrapping the toe and heel stand out against black Cordura. A speed-lacing system replaces the usual bow, while a branded silicone pull tab gives FTP a second spot on the shoe. Underfoot, a thick Vibram outsole extends up the toe and around the heel.The $170 USD pair drops on December 21. According to Sneaker News, OTW by Vans gets the first online release at 8 a.m. PT (11 a.m. ET). FTP follows two hours later at 10 a.m. PT (1 p.m. ET).For those shopping in person, the Vans stores at The Grove in Los Angeles, on Fifth Avenue in New York and at Lenox Square in Atlanta are slated to carry the shoe when doors open. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "aa59e78dddfd6c43",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
+      "url": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
+      "publishedAt": "2026-12-19T06:00:33.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City Name: Nike Air Force 1 Low “Black/Hyper Pink”Colorway: Black/Metallic Silver-Hyper PinkSKU: JA3791-010MSRP: $125 USDRelease Date: 2027Nike is giving the Air Force 1 Low an after-dark look with a new \"Black/Hyper Pink\" colorway, officially listed as Black/Metallic Silver-Hyper Pink. The pair keeps the silhouette's familiar shape and pits a moody black leather base against bright hits of hot pink, so it reads both stealthy and loud.The upper uses matte black leather, which leaves room for the glossy black Swooshes on each side to stand out. Nike traces those Swooshes in pink stitching, a detail you only notice up close. The same high-shine finish shows up on the heel tabs, which carry \"Nike Air\" embroidered in pink across the back. Up front, flat black laces run down toward the perforated toe box, with a matching black AF1 lace tag just above it.Underfoot, the shoe gets louder. The black midsole continues the tonal look but carries a thin Hyper Pink line along its side, and that line leads into a fully pink outsole with the AF1's classic pivot circles at the forefoot and heel. The two-tone idea carries inside the shoe too: the tongue labels and insoles print black Nike Air logos on a pink ground.The palette channels the neon glow of Vice City, the Miami stand-in from Rockstar Games' Grand Theft Auto series, where hot pink signage lights up dark streets. It suits a model that has worked as a blank canvas since Bruce Kilgore designed it in 1982 as the first basketball shoe to house Nike Air. Here, that canvas gets a touch of Miami nightlife without losing its everyday wearability.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "cb8fa69fc5e652b0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
+      "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
+      "publishedAt": "2026-12-19T04:57:38.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection Summary Elijah Wood fronts Kith’s campaign celebrating 25 years of The Fellowship of the RingThe collection includes a made-to-order 18-karat gold ring by Greg Yüna and a Sauron incense holderThe drop arrives December 21 through Kith’s Monday Program Elijah Wood has the One Ring back in his hands. Look closely at his jacket in Kith’s new campaign and you’ll spot a row of hobbits peering out just above the hem.The portraits arrive the same week Wood appeared as Frodo in the first teaser for The Hunt for Gollum. For Kith, though, the occasion is a trip back to the start of Peter Jackson’s trilogy. It’s been 25 years since The Fellowship of the Ring opened in theaters.New York jeweler Greg Yüna crafted Kith’s One Ring in 18-karat yellow gold. Elvish script circles the outside of the band. Turn it over and you’ll find two engravings that give this version away: Kith on one side and The Lord of the Rings on the other. Each ring will be made to order.After Kith’s Avengers: Doomsday collection, the label has found a new use for a villain’s headgear. Sauron’s spiked helmet doubles as an incense holder. Minas Tirith, meanwhile, becomes a pair of bookends for anyone with a well-worn set of Tolkien paperbacks.As for the clothes, Wood wears a landscape that stretches across the chest and sleeves of a pullover in one portrait. In another, a scene from the film sits inside a yellow rectangle on a washed black tee, like a frame cut from a reel.Kith for The Lord of the Rings drops Monday, December 21, in Kith stores, online and on the Kith App at 11 a.m. local time in New York, London, Paris and Tokyo. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "21d4d1be439643fe",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Xbox Is Finally Bringing 'Halo' to the Big Screen",
+      "url": "https://hypebeast.com/2026/12/halo-film-warcraft-series-xbox-skydance-announcement",
+      "publishedAt": "2026-12-19T04:57:38.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Xbox Is Finally Bringing 'Halo' to the Big Screen Summary Xbox and Skydance are developing the first Halo feature filmFallout executive producers Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce a Warcraft TV seriesNeither project has a release date yet Halo and Warcraft are trading screens. Xbox has announced that it’s developing the first Halo feature film with Skydance. The two companies are also turning Warcraft into a TV series, with three of the producers behind Fallout on board.Master Chief spent two seasons on Paramount+ before the streamer canceled Halo in 2024. Xbox hasn’t said whether the film will pick up where the series left off or start fresh.Warcraft is heading in the opposite direction. A decade after Duncan Jones brought the war between humans and orcs to theaters, Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce the TV adaptation. The trio helped bring the wasteland of Fallout to Prime Video with a story built around new characters. Which part of Azeroth’s history they’ll explore remains under wraps.Xbox hasn’t announced a cast or release date for either project. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a01e3cfa255b413c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+      "url": "https://hypebeast.com/2026/12/nike-hiring-freeze-travel-cuts-fiscal-2027-sales-report",
+      "publishedAt": "2026-12-19T04:16:20.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11% Summary Nike reportedly plans to pause most hiring through May 2027, with exceptions for critical rolesThe company posted $11 billion USD in quarterly revenue, down 11% year over year Nike plans to freeze most hiring for the rest of its fiscal year and scale back corporate travel, according to a Bloomberg report published by The Business of Fashion. Chief financial officer Dave Denton outlined the measures at a companywide meeting on Thursday, telling employees that Nike would continue to fill critical roles. The fiscal year ends in May 2027.In a recording of the meeting reviewed by Bloomberg, Denton put a number on how much ground Nike expects to give up. He told staff the company could see revenue fall by $4 billion USD over the next 12 months, even as its competitors pick up an estimated $5 billion USD in business.The slowdown extends from sneaker shops to Nike’s own storefronts. In its second-quarter results, released December 17, the company said wholesale revenue for the Nike brand fell 12% to $6.6 billion USD. Nike Direct revenue, which includes the brand’s stores and digital channels, dropped 9% to $4.2 billion USD.Nike, Inc. reported revenue of $11 billion USD for the three months ended November 30, down 11% from a year earlier. The company singled out Nike Sportswear, Jordan Brand and its business in Greater China as priorities for its turnaround.Denton also gave employees a way to track the turnaround at future meetings. According to Bloomberg, he wore red shoes on Thursday to match the numbers on the earnings report. He told staff he hoped to trade them for green. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a30282d0d9bdf8b9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
+      "url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
+      "publishedAt": "2026-12-19T04:00:27.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\" Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an expansion franchise for the 2029-30 season, Nike brings the legacies of both hometown icons together on the upcoming Air Griffey Max 1 \"Seattle's Finest.\" The release continues the momentum from the sneaker's 30th anniversary celebration, dressing Griffey's classic trainer in a palette inspired by the late '90s SuperSonics uniforms Payton made famous.Visually, a crisp white leather upper is anchored by bold team colors. Fan Green wraps the mudguard, toe, and vamp to establish a strong visual base. University Gold accents brighten the laces, the forefoot Swoosh, and Griffey's signature number 24 emblem. Sport Red then rounds out the design across the ankle strap, tongue, inner liner, and midsole for a faithful nod to the franchise's classic aesthetic.Heritage details extend to the inside of the shoe as well. Each insole features \"Seattle's Finest\" branding rendered in a retro font reminiscent of the 1970s SuperSonics logo. More than 15 years after Griffey stepped away from the diamond, this colorway offers a fitting tribute to a defining era of Seattle athletics. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "06bd1945b05182ed",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Blancpain Welcomes the Year of the Fire Goat With Its 16th Chinese Calendar Watch",
+      "url": "https://hypebeast.com/2026/12/blancpain-2027-villeret-calendrier-chinois-traditionnel-year-of-the-goat-watch-ref-0888-3446b-55b-release-info",
+      "publishedAt": "2026-12-19T02:00:28.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "Blancpain Welcomes the Year of the Fire Goat With Its 16th Chinese Calendar Watch Summary Blancpain unveils the Villeret Calendrier Chinois Traditionnel Year of the Fire Goat in platinum.It features a coppery-brown Grand Feu enamel dial and ruby-set 22K red gold goat rotor.Limited to 50 pieces, the watch is priced at 81,000 CHF (approx. $93,169 USD). Blancpain is welcoming the Year of the Fire Goat with its 16th Villeret Calendrier Chinois Traditionnel timepiece. The tradition began in 2012, when Blancpain released the first wristwatch to show the traditional Chinese calendar alongside the Gregorian date and a moon phase. Since then, the Maison has released a new edition every year for the Lunar New Year. In recent years, those editions have been built around one-off platinum-and-enamel pairings.For 2027, Blancpain houses the grand complication in a 45.2mm platinum case, paired with a newly introduced, varnished coppery-brown gradient Grand Feu enamel dial with subtle reddish hues evocative of the fire element. Incorporating the Villeret collection’s latest design updates, the dial features applied 18K white gold Roman numerals, redesigned leaf-shaped hands with luminescent inserts, and an enlarged moon-phase aperture at 6 o'clock showcasing a domed white gold moon against a ceramic disc.Beneath the dial, the timepiece continues to balance complex East-meets-West timekeeping with everyday intuitiveness. Driven by the in-house, 464-component automatic Calibre 3638 -a movement developed over five years whose architecture approaches the complexity of a minute repeater - the watch displays Chinese double hours and the zodiac sign at 12 o'clock, the five elements and Yin/Yang at 3 o'clock, Chinese lunar days, months, and leap months at 9 o'clock, and the Gregorian date along the perimeter via a blue serpentine hand. Three mainspring barrels deliver an impressive 168-hour (7-day) power reserve alongside a silicon balance spring. Meanwhile, Blancpain’s patented system of five hidden underlug and caseback correctors allows fingertip adjustments at any time of day without risking damage to the secured movement.Flipping the watch over reveals the timepiece’s central Métiers d'Art tribute through the sapphire exhibition caseback: a frosted, micro-textured 22K red gold oscillating weight set with a natural ruby and hand-engraved with the Chinese characters for \"goat\" and \"fire\". Depicting the divine goat of Chinese legend carrying stalks of grain in its mouth - a symb"
+    },
+    {
+      "id": "47e57c3ed22c8b54",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "New Arrivals From HBX: Paly",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+      "publishedAt": "2026-12-18T22:49:15.000Z",
+      "collectedAt": "2026-12-19T16:48:25.158Z",
+      "text": "New Arrivals From HBX: Paly Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed graphics and imperfect hand-worked details. Paly creates raw and rebellious pieces that easily fit in your streetwear collection.Price Range: $285.00 USD - $1,450.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "3fcb698ff75ed962",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Gives the Air Max 95 a Heart Transplant",
+      "url": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
+      "publishedAt": "2026-12-18T16:15:46.000Z",
+      "collectedAt": "2026-12-19T16:48:25.159Z",
+      "text": "Nike Gives the Air Max 95 a Heart Transplant Summary Embossed hearts take the place of the Air Max 95’s signature wavy panelsBoth women’s colorways landed at BILLY’S ENT in Japan on December 18 Name: Nike Air Max 95 Big Bubble “Valentine’s Day”Colorways: Black/Challenge Red/Black and Sail/Challenge Red/SailSKUs: IR5114-001 and IR5114-100MSRP: ¥25,520 JPY each (tax included, approximately $158 USD)Release Date: December 18, 2026 (Japan)Where to Buy: BILLY’S ENT (Black and Sail)Sergio Lozano gave the Air Max 95 a spine, ribs and muscles. For Valentine’s Day, Nike is giving it a heart. Or rather, rows of them.The red heart framing the Swoosh is easy to spot. The others are hiding where the 95 usually wears its waves. When Lozano modeled the original on the human body, the layers of mesh and suede stood in for muscle fibers. You can still trace those layers on the recent “Black/Volt” pair. Here, embossed hearts follow the same slope from heel to toe.The black pair gives the game away as soon as light hits the glossy upper. On the “Sail” pair, the pattern all but disappears until you tilt the shoe.Nike tucked “LOVE IS IN THE AIR” behind the tongue of its “Pink Foam” Air Force 1 Low earlier this year. On the 95, the message moves to the heel, just below another red heart. Look inside and you’ll find the biggest heart of all on the insole.A US release date remains unconfirmed. Click here to view full gallery at Hypebeast"
     }
   ]
 }

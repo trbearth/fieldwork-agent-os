@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-18",
+    "id": "2026-12-19",
     "mode": "live",
-    "displayDate": "DEC 18, 2026, 12:33 PM EST",
-    "generatedAt": "2026-12-18T17:33:51.335Z",
-    "itemsCollected": 53,
+    "displayDate": "DEC 19, 2026, 11:48 AM EST",
+    "generatedAt": "2026-12-19T16:48:26.404Z",
+    "itemsCollected": 43,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,34 +15,54 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 6
+        "count": 10
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 20
+        "count": 19
       }
     ]
   },
-  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
+    {
+      "id": "narrow-technical-footwear",
+      "name": "Narrow technical footwear",
+      "stage": "emerging",
+      "score": 43,
+      "confidence": 19,
+      "youthRelevance": 46,
+      "direction": "up",
+      "thesis": "Narrow technical footwear is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 0 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +100% seven-day velocity",
+      "citations": [
+        {
+          "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
+          "source": "Highsnobiety",
+          "date": "Dec 18",
+          "url": "https://www.highsnobiety.com/p/adidas-springblade-mary-jane/"
+        }
+      ]
+    },
     {
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 48,
-      "confidence": 25,
-      "youthRelevance": 41,
-      "direction": "up",
+      "score": 32,
+      "confidence": 26,
+      "youthRelevance": 49,
+      "direction": "flat",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 1 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · +100% seven-day velocity",
+      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
-          "title": "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?",
+          "title": "STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up",
           "source": "Hypebeast",
-          "date": "Dec 13",
-          "url": "https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude"
+          "date": "Dec 19",
+          "url": "https://hypebeast.com/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info"
         }
       ]
     },
@@ -68,19 +88,19 @@
     }
   ],
   "cooling": {
-    "name": "Quiet performance",
-    "reason": "1 mention this week versus 1 in the prior seven-day window."
+    "name": "Decorated basics",
+    "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
-    "title": "Decorated basics moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
+    "title": "Narrow technical footwear moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1218",
-    "name": "Decorated basics",
-    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
+    "code": "AUTO 1219",
+    "name": "Narrow technical footwear",
+    "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [
-      "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?"
+      "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet"
     ]
   }
 }

@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-18",
+    "id": "social-2026-12-19",
     "mode": "live",
-    "generatedAt": "2026-12-18T17:34:05.514Z",
-    "postsCollected": 27,
+    "generatedAt": "2026-12-19T16:48:37.331Z",
+    "postsCollected": 18,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -41,38 +41,6 @@
       ]
     },
     {
-      "id": "washed-tailoring",
-      "name": "Washed tailoring",
-      "stage": "emerging",
-      "score": 70,
-      "confidence": 60,
-      "youthRelevance": 69,
-      "velocity": -17,
-      "evidence": "10 public posts · 1 network · 7-day comparison",
-      "citations": [
-        {
-          "title": "It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra",
-          "url": "https://pixelfed.social/p/DavidHilbert1205/1038769813845605458",
-          "network": "Mastodon"
-        },
-        {
-          "title": "Valet 1.36 is out, a menswear colour and outfit tool: • The \"tonal column\" is now measured on jacket",
-          "url": "https://mstdn.social/@flaneurscafe/117738853554361069",
-          "network": "Mastodon"
-        },
-        {
-          "title": "Valet 1.33. Since 1.25 the theme has been honesty about what Valet knows. Your skin is now read as a",
-          "url": "https://mstdn.social/@flaneurscafe/117732985454614465",
-          "network": "Mastodon"
-        },
-        {
-          "title": "This week I audited Valet, my style-advice tool, against its own written principles: Z3 proofs where",
-          "url": "https://mstdn.social/@flaneurscafe/117779757267891517",
-          "network": "Mastodon"
-        }
-      ]
-    },
-    {
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
@@ -103,13 +71,30 @@
           "network": "Mastodon"
         }
       ]
+    },
+    {
+      "id": "washed-tailoring",
+      "name": "Washed tailoring",
+      "stage": "emerging",
+      "score": 22,
+      "confidence": 42,
+      "youthRelevance": 53,
+      "velocity": -92,
+      "evidence": "1 public posts · 1 network · 7-day comparison",
+      "citations": [
+        {
+          "title": "It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra",
+          "url": "https://pixelfed.social/p/DavidHilbert1205/1038769813845605458",
+          "network": "Mastodon"
+        }
+      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "27 observations"
+      "reason": "18 observations"
     },
     {
       "id": "bluesky",
