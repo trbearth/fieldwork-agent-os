@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-19
+# Fieldwork Public Pulse — 2026-12-20
 
 ## 1. Quiet performance
 
@@ -24,11 +24,11 @@
 
 ## 3. Washed tailoring
 
-**emerging · score 22 · confidence 42% · youth 53%**
+**emerging · score 19 · confidence 42% · youth 46%**
 
 1 public posts · 1 network · 7-day comparison
 
-- [It's me. NOVEMBER 2025. When I was reading novel book in the park. Someone took my photo. A photogra](https://pixelfed.social/p/DavidHilbert1205/1038769813845605458) — Mastodon
+- [A long grey coat, a navy blazer and a small patch of red at the collar. Most of the colour stays ins](https://mastodon.social/@seoul_trad/117816194963802654) — Mastodon
 
 ## Network status
 
