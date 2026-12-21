@@ -1,21 +1,21 @@
 {
   "run": {
-    "id": "2026-12-20",
+    "id": "2026-12-21",
     "mode": "live",
-    "displayDate": "DEC 20, 2026, 12:04 PM EST",
-    "generatedAt": "2026-12-20T17:04:26.475Z",
-    "itemsCollected": 40,
+    "displayDate": "DEC 21, 2026, 03:56 PM EST",
+    "generatedAt": "2026-12-21T20:56:58.323Z",
+    "itemsCollected": 54,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 28
+        "count": 29
       },
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 8
+        "count": 11
       },
       {
         "source": "Hypebeast",
@@ -96,7 +96,7 @@
     "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1220",
+    "code": "AUTO 1221",
     "name": "Narrow technical footwear",
     "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [

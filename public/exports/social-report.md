@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-20
+# Fieldwork Public Pulse — 2026-12-21
 
 ## 1. Quiet performance
 
@@ -22,17 +22,9 @@
 - [Thrift haul 🛍 Found gorgeous chiffon scarves for just 215 UAH (~$5.20)! All will be turned into fab](https://mastodon.social/@moreniia_tys/115005103080334408) — Mastodon
 - [Ready to make senior year unforgettable? From bold lettering and painted florals to rhinestones and ](https://mastodon.social/@latestfits/117296676441966574) — Mastodon
 
-## 3. Washed tailoring
-
-**emerging · score 19 · confidence 42% · youth 46%**
-
-1 public posts · 1 network · 7-day comparison
-
-- [A long grey coat, a navy blazer and a small patch of red at the collar. Most of the colour stays ins](https://mastodon.social/@seoul_trad/117816194963802654) — Mastodon
-
 ## Network status
 
-- **mastodon:** ready — 18 observations
+- **mastodon:** ready — 17 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.

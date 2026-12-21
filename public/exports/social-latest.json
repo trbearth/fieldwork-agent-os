@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-20",
+    "id": "social-2026-12-21",
     "mode": "live",
-    "generatedAt": "2026-12-20T17:04:36.834Z",
-    "postsCollected": 18,
+    "generatedAt": "2026-12-21T20:57:16.014Z",
+    "postsCollected": 17,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -71,30 +71,13 @@
           "network": "Mastodon"
         }
       ]
-    },
-    {
-      "id": "washed-tailoring",
-      "name": "Washed tailoring",
-      "stage": "emerging",
-      "score": 19,
-      "confidence": 42,
-      "youthRelevance": 46,
-      "velocity": -75,
-      "evidence": "1 public posts · 1 network · 7-day comparison",
-      "citations": [
-        {
-          "title": "A long grey coat, a navy blazer and a small patch of red at the collar. Most of the colour stays ins",
-          "url": "https://mastodon.social/@seoul_trad/117816194963802654",
-          "network": "Mastodon"
-        }
-      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "18 observations"
+      "reason": "17 observations"
     },
     {
       "id": "bluesky",
