@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-21",
+    "id": "social-2026-12-22",
     "mode": "live",
-    "generatedAt": "2026-12-21T20:57:16.014Z",
-    "postsCollected": 17,
+    "generatedAt": "2026-12-22T19:00:11.971Z",
+    "postsCollected": 18,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -71,13 +71,30 @@
           "network": "Mastodon"
         }
       ]
+    },
+    {
+      "id": "washed-tailoring",
+      "name": "Washed tailoring",
+      "stage": "emerging",
+      "score": 19,
+      "confidence": 42,
+      "youthRelevance": 46,
+      "velocity": 0,
+      "evidence": "1 public posts · 1 network · 7-day comparison",
+      "citations": [
+        {
+          "title": "Men’s Pullover Tracksuit – JF-0811 https:// novawholesale.store/product/me ns-pullover-tracksuit-jf-",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117831224024418418",
+          "network": "Mastodon"
+        }
+      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "17 observations"
+      "reason": "18 observations"
     },
     {
       "id": "bluesky",

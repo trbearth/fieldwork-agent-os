@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-21
+# Fieldwork Daily Signal — 2026-12-22
 
 Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
