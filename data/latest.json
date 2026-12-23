@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-22",
+    "id": "2026-12-23",
     "mode": "live",
-    "displayDate": "DEC 22, 2026, 01:59 PM EST",
-    "generatedAt": "2026-12-22T18:59:56.510Z",
-    "itemsCollected": 52,
+    "displayDate": "DEC 23, 2026, 01:51 PM EST",
+    "generatedAt": "2026-12-23T18:51:49.975Z",
+    "itemsCollected": 57,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,12 +15,12 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 12
+        "count": 11
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 19
+        "count": 20
       }
     ]
   },
@@ -36,26 +36,6 @@
       "direction": "up",
       "thesis": "Narrow technical footwear is appearing across 1 independent public source.",
       "whyNow": "2 mentions this week versus 0 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · +100% seven-day velocity",
-      "citations": [
-        {
-          "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
-          "source": "Highsnobiety",
-          "date": "Dec 19",
-          "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
-        }
-      ]
-    },
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 49,
-      "confidence": 25,
-      "youthRelevance": 65,
-      "direction": "up",
-      "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 1 in the prior seven-day window.",
       "evidence": "2 observations · 1 independent source · +100% seven-day velocity",
       "citations": [
         {
@@ -85,6 +65,26 @@
           "url": "https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info"
         }
       ]
+    },
+    {
+      "id": "quiet-performance",
+      "name": "Quiet performance",
+      "stage": "emerging",
+      "score": 26,
+      "confidence": 21,
+      "youthRelevance": 54,
+      "direction": "down",
+      "thesis": "Quiet performance is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 2 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · -50% seven-day velocity",
+      "citations": [
+        {
+          "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
+          "source": "Highsnobiety",
+          "date": "Dec 19",
+          "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
+        }
+      ]
     }
   ],
   "cooling": {
@@ -96,7 +96,7 @@
     "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1222",
+    "code": "AUTO 1223",
     "name": "Narrow technical footwear",
     "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [

@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-22
+# Fieldwork Daily Signal — 2026-12-23
 
 Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -12,17 +12,7 @@ Narrow technical footwear is appearing across 1 independent public source.
 
 - [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
 
-## 2. Quiet performance
-
-**emerging · score 49 · confidence 25% · youth 65%**
-
-Quiet performance is appearing across 1 independent public source.
-
-2 observations · 1 independent source · +100% seven-day velocity
-
-- [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
-
-## 3. Decorated basics
+## 2. Decorated basics
 
 **emerging · score 31 · confidence 27% · youth 49%**
 
@@ -31,6 +21,16 @@ Decorated basics is appearing across 1 independent public source.
 2 observations · 1 independent source · -33% seven-day velocity
 
 - [POP MART Turns Sonic and Shadow Into Plush Bag Charms](https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info) — Hypebeast, Dec 20
+
+## 3. Quiet performance
+
+**emerging · score 26 · confidence 21% · youth 54%**
+
+Quiet performance is appearing across 1 independent public source.
+
+1 observation · 1 independent source · -50% seven-day velocity
+
+- [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
 
 ## Method note
 
