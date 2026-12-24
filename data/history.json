@@ -5328,581 +5328,51 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-24",
+      "mode": "live",
+      "displayDate": "DEC 24, 2026, 01:31 PM EST",
+      "generatedAt": "2026-12-24T18:31:46.945Z",
+      "itemsCollected": 41,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 30
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 20
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "narrow-technical-footwear",
+          "score": 49,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 32,
+          "stage": "emerging"
+        },
+        {
+          "id": "quiet-performance",
+          "score": 26,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "f9c544eb72939a2b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Melania Trump, Peng Liyuan, and Two Very Different Takes on First Lady Style",
-      "url": "https://www.vogue.com/article/melania-trump-peng-liyuan-first-lady-style",
-      "publishedAt": "2026-09-25T16:27:07.000Z",
-      "collectedAt": "2026-09-25T16:55:39.275Z",
-      "text": "Melania Trump, Peng Liyuan, and Two Very Different Takes on First Lady Style As the Chinese First Lady returned to Washington for the first time in more than a decade, two wardrobes offered very different ideas about fashion and diplomacy."
-    },
-    {
-      "id": "901babb3c22f9298",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Everything Daisy Edgar-Jones Is Wearing to Promote ‘Sense And Sensibility’",
-      "url": "https://www.vogue.com/slideshow/daisy-edgar-jones-sense-and-sensibility-press-tour",
-      "publishedAt": "2026-09-25T16:27:05.000Z",
-      "collectedAt": "2026-09-25T16:55:39.276Z",
-      "text": "Everything Daisy Edgar-Jones Is Wearing to Promote ‘Sense And Sensibility’ From Vivienne Westwood corsetry to angelic Stella McCartney, see every look worn by Daisy Edgar-Jones on the ‘Sense And Sensibility’ press tour."
-    },
-    {
-      "id": "42f6683d7666d148",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "“I Think There’s a Lot of Future in History”: Inside German Artist Volker Hermes’s First Solo New York Show",
-      "url": "https://www.vogue.com/article/volker-hermes-hidden-portraits",
-      "publishedAt": "2026-09-25T16:00:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.276Z",
-      "text": "“I Think There’s a Lot of Future in History”: Inside German Artist Volker Hermes’s First Solo New York Show “Hidden Portraits,” the German artist’s first solo exhibition in New York, places his photo collages in close proximity to some of the artworks at the Met and the Frick that inspired them."
-    },
-    {
-      "id": "76912ce60a9ecd7b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Moschino Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/moschino",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.276Z",
-      "text": "Moschino Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "b1f99b6a9a6c6ca1",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Elisabetta Franchi Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/elisabetta-franchi",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.276Z",
-      "text": "Elisabetta Franchi Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "1dfbfbb7c2276c3b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Leandro Cano Spain Spring 2027",
-      "url": "https://www.vogue.com/fashion-shows/spain-spring-2027/leandro-cano",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.276Z",
-      "text": "Leandro Cano Spain Spring 2027 "
-    },
-    {
-      "id": "dd60b3b74fbc45de",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Gucci Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/gucci",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Gucci Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "51409aca69fe67f4",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Gucci Spring 2027 Menswear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/gucci",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Gucci Spring 2027 Menswear "
-    },
-    {
-      "id": "15600f6fd9f79c0d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Kate Middleton’s Fall Loafer Rule? Lose the Socks",
-      "url": "https://www.vogue.com/article/kate-middleton-fall-loafer-rule-2026-09-25",
-      "publishedAt": "2026-09-25T13:13:31.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Kate Middleton’s Fall Loafer Rule? Lose the Socks The Princess of Wales chose a classic fall shoe by one of her preferred British brands for a royal engagement."
-    },
-    {
-      "id": "da0ab684f3a4c1c5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Lacca Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/lacca",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Lacca Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "f6ad3e14bdc27b9c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Dove Cameron and Damiano David Are Married! See the First Photos Here",
-      "url": "https://www.vogue.com/article/dove-cameron-and-damiano-david-are-married",
-      "publishedAt": "2026-09-25T11:22:35.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Dove Cameron and Damiano David Are Married! See the First Photos Here The musicians wed in a civil ceremony in the Tuscan town of Montalcino, wearing coordinating suits."
-    },
-    {
-      "id": "718ef1e5b7f539ad",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Blumarine Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/blumarine",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Blumarine Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "cf9ab022eb40e0da",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Sportmax Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/sportmax",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Sportmax Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "a246c821933c8216",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "30 Long-Sleeve Wedding Guest Dresses for Every Kind of Ceremony",
-      "url": "https://www.vogue.com/slideshow/best-long-sleeve-wedding-guest-dresses",
-      "publishedAt": "2026-09-25T10:00:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "30 Long-Sleeve Wedding Guest Dresses for Every Kind of Ceremony Stay stylishly covered this fall and shop our edit of the best long-sleeve wedding guest dresses, from brands like Alaïa, Zimmermann, and Staud."
-    },
-    {
-      "id": "3e002ff7b0f0fffb",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The 22 Best Airbnbs in London, From Victorian Townhomes to Spacious Lofts",
-      "url": "https://www.vogue.com/article/best-london-airbnbs",
-      "publishedAt": "2026-09-25T10:00:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "The 22 Best Airbnbs in London, From Victorian Townhomes to Spacious Lofts The best airbnbs in London plant visitors in the heart of this vibrant capital—here’s where to stay, according to Vogue."
-    },
-    {
-      "id": "460937d8048e2ed2",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "How ‘Primetime’ Reeled In Merritt Wever",
-      "url": "https://www.vogue.com/article/merritt-wever-primetime-interview",
-      "publishedAt": "2026-09-25T10:00:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "How ‘Primetime’ Reeled In Merritt Wever “There’s much to be said for watching a film and not having seen anything like it before,” Wever says of “Primetime,” her new film starring Robert Pattinson and directed by Lance Oppenheim."
-    },
-    {
-      "id": "1105413c2d2cac34",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "How Vaseline Became Fluent in Internet Speak",
-      "url": "https://www.vogue.com/article/how-vaseline-became-fluent-in-internet-speak",
-      "publishedAt": "2026-09-25T09:30:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "How Vaseline Became Fluent in Internet Speak Two programs, Vaseline Verified and Vaseline Originals, have used viral product hacks and consumer ideas for innovation to turn the humble household product into a viral one."
-    },
-    {
-      "id": "700016eaf6794fd2",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Institution By Galib Gassanoff Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/institution-by-galib-gassanoff",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Institution By Galib Gassanoff Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "c71cb7f9a6ee6656",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Tod's Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tod-s",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Tod's Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "e633caaa5861d8de",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "La DoubleJ Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/la-doublej",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "La DoubleJ Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "41a5df0eb410c630",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The Scoop With Nikki Campbell and Sophie Coote: On SIR.’s First Solo Paris Showroom",
-      "url": "https://www.vogue.com/article/the-scoop-with-nikki-campbell-and-sophie-coote-on-sirs-first-solo-paris-showroom",
-      "publishedAt": "2026-09-25T04:30:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "The Scoop With Nikki Campbell and Sophie Coote: On SIR.’s First Solo Paris Showroom This week’s guests are Nikki Campbell and Sophie Coote, who, in 2014, co-founded the contemporary womenswear brand SIR. after seeing a gap in the market for minimalist separates, intimates, and ready-to-wear (which make up the acronym SIR.!)"
-    },
-    {
-      "id": "db3162ed93d4503c",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "“My Community Made It Happen”: Inside Mexican Brand Neithan Herbert’s Milan Debut",
-      "url": "https://www.vogue.com/article/my-community-made-it-happen-inside-mexican-brand-neithan-herberts-milan-debut",
-      "publishedAt": "2026-09-25T04:30:00.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "“My Community Made It Happen”: Inside Mexican Brand Neithan Herbert’s Milan Debut Mexican Ecuadorian designer Neithan Herbert Ruiz Pillajo built a solid yet modest business selling artisanal fashion in resort boutiques. Now, he’s ready for the Milan runway."
-    },
-    {
-      "id": "29de92b31d1f02cb",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Tempeh Is the Plant-Based Food With More Protein Than Eggs",
-      "url": "https://www.vogue.com/article/tempeh-benefits-2026",
-      "publishedAt": "2026-09-25T01:55:57.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Tempeh Is the Plant-Based Food With More Protein Than Eggs Tempeh has two things going for it that many other protein-rich, vegetarian foods don’t: a ton of probiotics and all nine essential amino acids."
-    },
-    {
-      "id": "cf0f917f6a9beb9d",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Brioni Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/brioni",
-      "publishedAt": "2026-09-25T16:54:24.000Z",
-      "collectedAt": "2026-09-25T16:55:39.277Z",
-      "text": "Brioni Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "f24e9feda1e0e0a2",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Alfa Romeo Made Literal Yacht-Tier Luna Rossa Cars",
-      "url": "https://www.highsnobiety.com/p/alfa-romeo-luna-rossa-cars/",
-      "publishedAt": "2026-09-25T15:09:05.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Alfa Romeo Made Literal Yacht-Tier Luna Rossa Cars Alfa Romeo's partnership with Luna Rossa yielded four beautiful cars designed to the degree of America's Cup yachts."
-    },
-    {
-      "id": "b548372c699a0811",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "The Shopper Awards: These Are The Best Pants of the Year (So Far)",
-      "url": "https://www.highsnobiety.com/p/the-hs-shoppers-favourite-pants/",
-      "publishedAt": "2026-09-25T15:00:14.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "The Shopper Awards: These Are The Best Pants of the Year (So Far) The Shopper Awards celebrate the most-clicked products from Highsnobiety's Shopper newsletter. This edition is all about the year's best pants."
-    },
-    {
-      "id": "4ac35aab77b8328c",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Blue Croc Leather Boots Never Looked This Rugged",
-      "url": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-midnight-navy-croc/",
-      "publishedAt": "2026-09-25T14:36:00.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Blue Croc Leather Boots Never Looked This Rugged Continuing a massive year-long resurgence for the rugged silhouette, Nike drops a luxurious, low-profile iteration with the Nike Air Max Goadome Low Navy Croc."
-    },
-    {
-      "id": "9fd80cb82c4b94ac",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Timberland’s Moody Work Boot Is a Little Bit Punk, a Little Bit Rock",
-      "url": "https://www.highsnobiety.com/p/timberland-stone-street-boot-black/",
-      "publishedAt": "2026-09-25T11:14:00.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Timberland’s Moody Work Boot Is a Little Bit Punk, a Little Bit Rock Timberland's beloved work boots have entered their moody punk phase, but this is more than just a phase."
-    },
-    {
-      "id": "55c61839d5089b02",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Bad Bunny’s Latest adidas Sneaker Is Embracing the Bulk",
-      "url": "https://www.highsnobiety.com/p/adidas-badbo-11/",
-      "publishedAt": "2026-09-25T08:44:21.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Bad Bunny’s Latest adidas Sneaker Is Embracing the Bulk The adidas BadBo 1.1 by Bad Bunny arrives in Chalk White, Grey Two, and Pink, bringing a chunky profile and layered materials to the latest collaboration."
-    },
-    {
-      "id": "07a558f091e906fe",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Rodent-Inspired Air Force 1 Sneaker Beats the Rat Race",
-      "url": "https://www.highsnobiety.com/p/nike-nyc-rat-air-force-1-sneaker/",
-      "publishedAt": "2026-09-25T08:42:56.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Nike’s Rodent-Inspired Air Force 1 Sneaker Beats the Rat Race Nike's rat-fur Air Force 1 sneaker is a grimy ode to the unsung members of the New York City scene"
-    },
-    {
-      "id": "c1467c4f5825407e",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "This Chocolatey Skateboard Dunk Feels Like It's Straight Out of 2006",
-      "url": "https://www.highsnobiety.com/p/nike-sb-dunk-low-filbert-light-chocolate/",
-      "publishedAt": "2026-09-25T08:34:57.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "This Chocolatey Skateboard Dunk Feels Like It's Straight Out of 2006 The SB Dunk Low continues to master the art of color blocking with the Nike SB Dunk Low Filbert/Light Chocolate."
-    },
-    {
-      "id": "32cef1d61282b0f3",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Wait, Is CDG Play Getting Serious?",
-      "url": "https://www.highsnobiety.com/p/cdg-play-market/",
-      "publishedAt": "2026-09-24T21:22:01.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Wait, Is CDG Play Getting Serious? The cutesy sublabel in Rei Kawakubo’s dense COMME constellation is leveling up with a strong collection of heart-covered pieces for a Market Play Tokyo pop-up."
-    },
-    {
-      "id": "41a50463fe4d7254",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Fishing Hooks Created This Crazy Camo Print",
-      "url": "https://www.highsnobiety.com/p/south2-west8-ben-miller/",
-      "publishedAt": "2026-09-24T19:33:00.000Z",
-      "collectedAt": "2026-09-25T16:55:40.660Z",
-      "text": "Fishing Hooks Created This Crazy Camo Print The Japanese fly-fishing brand SOUTH2 WEST8's latest release goes all the way to Montana, turning artist Ben Miller's abstract paintings into must-cop prints."
-    },
-    {
-      "id": "4e3916d6628dbc9d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "LINDBERG Decodes an ‘Enigma of Vision’ With Artist Fabrizio Corneli",
-      "url": "https://hypebeast.com/2026/9/lindberg-armory-show-enigma-of-vision-exhibition-info",
-      "publishedAt": "2026-09-25T15:14:54.000Z",
-      "collectedAt": "2026-09-25T16:55:42.324Z",
-      "text": "LINDBERG Decodes an ‘Enigma of Vision’ With Artist Fabrizio Corneli Danish eyewear brand LINDBERG returns to The Armory Show in New York with new site-specific installations crafted by Fabrizio Corneli. Landing in its Enigma of Vision exhibition, the experiential works are molded by light and shadows to question changing perspectives. The exhibition comprises two core installations, which are designed to interact with each other to transform the surrounding space. For “Seed,” a cone-shaped form with a built-in light, Corneli directs his signature practice into carving the surface, illuminating a globe image on the wall. Meanwhile, “Eyecatcher” is formed from the brand’s metal frames to explore how the originally minimalist objects can be reworked into a striking sculpture. Through Enigma of Vision, LINDBERG brings visitors in to discover new and unconventional ways of seeing. As well as supporting its long-term commitment as a patron of the arts, it ties into the brand’s mission of working with galleries, artists and institutions that elevate its own craftsmanship in engineering sleek eyewear.Speaking on the exhibition, Founder, President and CEO of Kering Eyewear, Roberto Vedovotto, shared, “LINDBERG’s collaboration with Corneli is a natural extension of the brand’s design philosophy, where technical mastery and artistic expression converge to challenge perception and reveal beauty through simplicity.” The Enigma of Vision exhibition runs from September 24 - 27, 2026, at The Armory Show 2026. Find out more on LINDBERG's website. The Armory Show429 11th Ave.New York, NY 10001 Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "277ae470e736c53e",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "9 Art Shows You Need to See During Armory Week 2026",
-      "url": "https://hypebeast.com/2026/9/armory-week-art-exhibitions-september-2026-guide",
-      "publishedAt": "2026-09-25T14:16:58.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "9 Art Shows You Need to See During Armory Week 2026 End-of-August escapes are officially behind us, and the arty pour of out-of-towners means one thing, New York: the fall season is in session. Buzz around the 2026 Armory Show is well underway, and galleries cued up to shake off the summer slowdown and bring their A-game to the fairs and beyond.The fall fair circuit arrived a little later than years prior, pushed to the end of the month to avoid the usual overlap with Fashion Week and the U.S. Open, and a breather from Frieze Seoul. But September has been far from sleepy.A stellar run of gallery openings and major museum shows has already taken root in the run-up to the five main events — The Armory, Independent 20th Century, SPRING/BREAK, U-Haul Art Fair, and the Printed Matter Book Fair — with a few more heavy-hitters waiting in the wings. We toured around the city to round up nine can’t-miss exhibitions, and unlike the fairs, they’ll be on well into next month. Walk, don’t run.Lynda Benglis’ KNOTTING, TYING, FOLDING at Pace GalleryWith Fashion Week on the mind, a visit to Lynda Benglis’ wall hangs is a must. After all, it was works like “Toyopet Crown” (1989) and “Vega” (1982) that inspired Jonathan Anderson’s Dior couture debut in January, where we saw sartorial interpretations of the artist’s metal pleats sent straight down the runway.Benglis has been wielding this playful, fearless spirit since the 1960s, emerging alongside Postminimalism, when her wax paintings put her on the scene. She traded muted palettes for vivid colors and visceral surfaces. The ongoing exhibition at Pace Gallery in Chelsea hosts a constellation of sculptures created over the last five decades, spotlighting her ceaseless curiosity when it comes to material experimentation. From her early “Sparkle Knot IV” (1972) to her more recent “Elephant Necklace” (2017), it’s a masterclass in what she calls the “extremes of coloration and texturing.”On view until October 24.Pace Gallery540 W 25th St,New York, NY 10001Joseph Yaeger’s Agita at Gladstone GalleryLooking at a Joseph Yaeger painting feels like walking into a movie halfway through. The subjects, anonymized and cropped, are distant from where they emerged. Yet sympathy for their startled, often muffled, affliction nonetheless persists. It keeps you there.Agita debuts a new suite of works from the acclaimed painter, known for filtering his pieces through ideas of privacy and desire. Watercolors atop gessoed linen luminously reveal "
-    },
-    {
-      "id": "75d19e304b1af5b7",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "New Arrivals From HBX: Oakley",
-      "url": "https://hypebeast.com/2026/9/new-arrivals-from-hbx-oakley-2",
-      "publishedAt": "2026-09-25T14:03:28.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "New Arrivals From HBX: Oakley Brand Information: James Jannard founded Oakley in 1975 out of his garage with an initial investment of $300. It's based in Lake Forest, California, and a subsidiary of Italian company Luxottica based in Milan. The brand designs, develops, and manufactures sports performance equipment and lifestyle pieces, including sunglasses, sports visors, ski/snowboard goggles, watches, apparel, backpacks, shoes, optical frames, and other accessories. Most items are designed in-house at their head office, but some countries hold exclusive designs relevant to their market. Oakley currently has more than 600 patents for eyewear, materials, and performance gear.Price Range: $40.00 USD - $310.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "42d6d6001c88e6d1",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The Red Wing Iron Ranger Is 1930s Workwear With Modern Day Updates",
-      "url": "https://hypebeast.com/2026/9/red-wing-iron-ranger-boots-unboxing",
-      "publishedAt": "2026-09-25T14:00:54.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "The Red Wing Iron Ranger Is 1930s Workwear With Modern Day Updates Red Wing is putting a fresh spin on a closet staple with the Iron Ranger, unboxed here, in timeless Oro Legacy leather.The Iron Ranger has been around since the 1930s, when Red Wing built it for iron ore miners working in northern Minnesota. The six-inch design still centers on a leather toe cap, and that's carried through every version the company has put out over the decades. This time around, it comes in Oro Legacy brown leather, adding to the rotating cast of finishes Red Wing cycles through each season.Beyond its worn-in and weathered look, the build hasn't shifted either. Goodyear welt construction and Puritan triple-stitching hold the upper together, both meant to make the boot solid and repairable rather than disposable. Inside, leather insoles sit over a cork midsole that softens and shapes itself to the foot the more it's worn. Nickel speed hooks handle the laces, standing out a bit against the leather. They also make putting on and taking off the Iron Ranger a breeze.Down below, a modern Vibram 430 Mini-Lug outsole handles traction, and the No. 8 Last shape keeps the wider, rounded toe that sets the Iron Ranger apart from other boots in Red Wing's lineup. Close to 100 years after it was first made, the boot still looks and functions almost exactly the same – one of the few work boots that moved into everyday rotation without getting redesigned along the way.Pick up your own pair of Red Wing Iron Ranger boots over at Red Wing's official website. Read more at Hypebeast"
-    },
-    {
-      "id": "99447da724c6561c",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Palace Skateboards Debuts Winter 2026 Lookbook",
-      "url": "https://hypebeast.com/2026/9/palace-skateboards-winter-2026-lookbook-preview",
-      "publishedAt": "2026-09-25T12:00:35.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Palace Skateboards Debuts Winter 2026 Lookbook Summary Palace's Winter 2026 lookbook focuses on heavyweight outerwear, from shearling leather flight jackets to technical patchwork parkasNew takes on Realtree camo appear on overpants and recon jacketsA capsule with '2000 AD's' Judge Dredd leads the season's first look at new jersey prints Palace Skateboards has unveiled its Winter 2026 lookbook, a cold-weather season built on serious outerwear and headlined by a capsule with 2000 AD's Judge Dredd. The lookbook previews a range that goes from shearling leather and ripstop down to Realtree camo, and the first drop lands on October 2.The outerwear leads. The standout piece is a hooded B-15 flight jacket in shearling leather, Palace's version of the classic military flyer silhouette. Oversized ripstop puffers add volume, while hooded patchwork parkas combine GORE-TEX WINDSTOPPER and Pertex to handle wind and weather.Realtree makes a return this season. Palace's latest versions of the hunting camo are printed on overpants and recon jackets, extending the pattern from single pieces across a full outfit.Then comes the jersey. The season introduces a new round of prints, led by a capsule with the British comic 2000 AD built around its signature lawman, Judge Dredd. New Palace graphics appear alongside it. Tracksuits and knitwear complete the lookbook and provide lighter layers to wear under the heavy outerwear.Palace Skateboards' Winter 2026 collection launches with its first drop on Friday, October 2 at 11 a.m. BST in the UK, Europe and the US. It then arrives in Japan, China, Korea and Australia on Saturday, October 3, at 11 a.m. local time. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "ef6c29e2d31d03f4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Nike Co-Founder Phil Knight Donates $1 Billion USD to University of Oregon",
-      "url": "https://hypebeast.com/2026/9/nike-co-founder-phil-knight-donates-1-billion-usd-university-of-oregon-news",
-      "publishedAt": "2026-09-25T09:45:00.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Nike Co-Founder Phil Knight Donates $1 Billion USD to University of Oregon Summary Nike co-founder Phil Knight and his wife Penny have pledged $1 billion USD to the University of OregonThe historic contribution will fund the establishment of a brand-new undergraduate engineering collegeThe donation brings the Knight family's total lifetime giving to the university to over $2 billion USD Nike co-founder Phil Knight and his wife Penny have pledged a historic $1 billion USD contribution to the University of Oregon. The landmark donation represents the largest known individual gift made to a public flagship university in United States history.The funding will directly support the development of a new engineering college, expanding the institution beyond its current bioengineering graduate offerings to establish a comprehensive undergraduate program. University officials estimate the rollout will take approximately a decade, aiming to alleviate a regional shortage of engineers while driving recruitment amid broader demographic shifts in higher education.This latest contribution brings the Knight family's lifetime giving to the University of Oregon to over $2 billion USD. Having competed as a track athlete at the university before founding Nike alongside coach Bill Bowerman in 1964, Knight has previously underwritten major scientific and athletic facilities across campus, including the Knight Campus for Accelerating Scientific Impact.The University of Oregon will begin implementing the decade-long initiative to construct and launch the new engineering college. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "f11c6dd5a99876c3",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "17 Ferrari Cars, From the F40 to the Latest Models, Gather at Tokyo Midtown",
-      "url": "https://hypebeast.com/2026/9/ferrari-festival-tokyo-2026-roppongi-car-exhibition",
-      "publishedAt": "2026-09-25T09:27:44.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "17 Ferrari Cars, From the F40 to the Latest Models, Gather at Tokyo Midtown Ferrari Festival Tokyo 2026, an event tracing Ferrari’s past and present in one place, will take place at Tokyo Midtown in Roppongi, Tokyo, from Saturday, September 26, through Sunday, October 4. Ahead of its opening, the Hypebeast Japan editorial team visited the venue to photograph the cars displayed in the garden area.The garden area, which will be open to the public, brings together 17 vehicles. On display are the F40, an icon of the 1980s, along with the F50, Enzo Ferrari, and F80—representing the marque’s supercar lineage—as well as the limited-edition Monza SP1 and Daytona SP3.The current lineup is equally wide-ranging, with the Ferrari Amalfi and its open-top counterpart, the Amalfi Spider; the 12Cilindri and 12Cilindri Spider; the 296 Speciale and 296 Speciale A; the 849 Testarossa and 849 Testarossa Spider; and the Purosangue. Also scheduled for display are the 499P, which claimed overall victory at the 24 Hours of Le Mans for three consecutive years, and the SF-26, Ferrari’s 2026 F1 car—both showcasing technology honed on the track.Alongside the vehicle displays, the venue will feature an area introducing Ferrari’s personalization program. Select programming, including a private preview of Ferrari Luce, Ferrari’s first fully electric sports car, will be limited to invited guests.Admission to the public areas of Ferrari Festival Tokyo 2026 is free, though advance reservations are required. The event runs through Sunday, October 4. Browse the photo gallery above for a closer look at the Ferraris photographed at the venue.Ferrari Festival Tokyo 2026Dates: Saturday, September 26–Sunday, October 4, 2026Venue: Tokyo Midtown Garden Area (9-7-1 Akasaka, Minato-ku, Tokyo)Admission: Free; advance reservation requiredReservations: Official website*Admission may be suspended depending on crowd levels. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "f0eaf5e025e786ff",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Nike Unveils the 3D-Printed Air Max Link via AirWorks Program",
-      "url": "https://hypebeast.com/2026/9/nike-air-max-link-3d-printed-via-airworks-program-new-silhouette-revealed",
-      "publishedAt": "2026-09-25T09:19:25.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Nike Unveils the 3D-Printed Air Max Link via AirWorks Program Nike has officially introduced the Nike Air Max Link, the latest 3D-printed concept emerging from the brand’s innovative AirWorks program. The futuristic model was created by Beijing-based designer Marc Su as a design concept connecting community and culture.Described by Su as a \"link from Beijing for community to our Future,\" the sneaker shares structural similarities with the Air Max 1000 while referencing design codes from Nike’s late-’90s Alpha Project era. The silhouette is defined by a sculpted midsole that rises and curves around the heel, supported by a layered backpiece. Smooth paneling extends from the heel toward the toe, accompanied by pointed upper overlays and collar openings. Anchoring the design to the core AirWorks ethos, two visible Air units are integrated directly into the forefoot.Following a prior AirWorks project by Motoi Hatsuki, a small family-and-friends run of the Nike Air Max Link is expected ahead of Air Max Day 2027, with wider public release details currently unconfirmed. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "ad09a907ef29e2e4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "J Balvin and Jordan Brand Honor Colombian Wildlife With the Air Jordan 4 \"Amazonas\"",
-      "url": "https://hypebeast.com/2026/9/j-balvin-air-jordan-4-amazonas-iw2872-700-official-look-release-info",
-      "publishedAt": "2026-09-25T08:46:39.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "J Balvin and Jordan Brand Honor Colombian Wildlife With the Air Jordan 4 \"Amazonas\" Summary J Balvin and Jordan Brand have announced their latest collaboration on the Air Jordan 4 silhouette titled \"Amazonas\"The design features yellow crocodile-textured leather uppers accompanied by bilingual lace dubraes and signature brandingThe pair releases September 28 on J Balvin's webstore followed by a wider release on October 2 for $225 USD Name: J Balvin x Air Jordan 4 \"Amazonas\"Colorway: Lemonade/LemonadeSKU: IW2872-700MSRP: $225 USDRelease Date: September 28, 2026, October 2, 2026Where to Buy: J Balvin, NikeJordan Brand and J Balvin have officially revealed the Air Jordan 4 \"Amazonas\", moving their ongoing partnership to the fourth signature silhouette following previous Air Jordan 1, 2, and 3 projects. The new colorway draws direct inspiration from the wildlife and natural surroundings of the Amazon region.The construction is anchored by a yellow croc-textured leather upper, creating a glossy finish from the toe box through to the heel. To complement the textured base, matching yellow mesh, TPU wings, laces, and midsoles are implemented to keep the color blocking cohesive. The reptile pattern specifically references yellow crocodiles found in the Amazon.Custom details appear throughout the silhouette, including asymmetrical lace dubraes that feature \"Just Do It\" on one shoe and \"Solo Hazlo\" on the other. Co-branded details highlight the pair, with J Balvin and Jumpman logos positioned on the heels alongside debossed accents worked into the upper.The J Balvin x Air Jordan 4 \"Amazonas\" releases first through J Balvin’s website on September 28, 2026, followed by a wider global launch on October 2 for $225 USD. View this post on InstagramA post shared by J Balvin (@jbalvin) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "68ba556005b4081d",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "PUMA x RCB x Dhruv Kapoor Take Cricket to the Milan Runway",
-      "url": "https://hypebeast.com/2026/9/puma-rcb-dhruv-kapoor-collaboration-collection-release-info",
-      "publishedAt": "2026-09-25T08:42:49.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "PUMA x RCB x Dhruv Kapoor Take Cricket to the Milan Runway Summary PUMA, Royal Challengers Bengaluru and Dhruv Kapoor unveiled three collector's edition jackets at Milan Fashion WeekKapoor rebuilt performance textiles and technical components and finished them with handcrafted detailsThe jackets appeared in Presence, Kapoor's Spring/Summer 2027 collection, which PUMA says is a first for cricket on the runway PUMA, Royal Challengers Bengaluru (RCB) and Dhruv Kapoor officially unveiled the PUMA x RCB x Dhruv Kapoor jackets at Milan Fashion Week. The three limited-edition pieces appeared in Kapoor's Spring/Summer 2027 show, Presence, putting an Indian Premier League team on a major fashion week runway, a moment PUMA calls a first for the sport.Kapoor started with sportswear and took it apart. Each jacket rebuilds performance fabrics and technical hardware into new shapes, then adds handcrafted work on top. The result mixes the language of match-day kit with the detail and construction his label is known for. It's a natural fit for a designer whose work already sits between street culture, Indian craftsmanship and luxury fashion.The runway setting gives the pieces their context. Presence is built on the tension between cultural memory and contemporary systems, and placing cricket jackets in that collection turns team gear into a fashion statement. For PUMA India, the Milan debut is the latest step in a longer push to take RCB, one of the IPL's most popular teams, beyond the stands and into everyday wardrobes.The three PUMA x RCB x Dhruv Kapoor jackets will be available soon online, at select PUMA stores, and through select Dhruv Kapoor stores and online channels. The larger collection arrives in March 2027 for the IPL season.&nbsp;View this post on Instagram&nbsp; Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "d3d7f50e6e334399",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Maria Grazia Chiuri Redefines Modern Form for Fendi SS27",
-      "url": "https://hypebeast.com/2026/9/maria-grazia-chiuri-fendi-milan-fashion-week-ss27-runway-collection",
-      "publishedAt": "2026-09-25T08:42:23.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Maria Grazia Chiuri Redefines Modern Form for Fendi SS27 Summary Fendi has presented its Spring/Summer 2027 collection conceived by creative director Maria Grazia ChiuriThe range centers on human physical form utilizing undergarments lace embroidery and contrasting textures as a second skinInspirations draw from Italian pop culture icon Raffaella Carrà E.E. Cummings poetry and Luciano Fabro’s Mirror Cube art installation Fendi has unveiled its Spring/Summer 2027 collection, guided by creative director Maria Grazia Chiuri’s exploration of the human body and emotional freedom. Grounded in the poetry of E.E. Cummings, the presentation reframes clothing as a porous second skin designed to express individual autonomy, strength, and vulnerability.The collection uses men's and women's undergarments as its foundational starting point, elevating intimate interstitial layers through delicate lace, intricate embroidery, and a varied color palette. Drawing visual subversion from Italian pop star Raffaella Carrà's iconic stage costumes and independent spirit, the designs dismantle traditional hierarchies of dress. Metamorphic garments—such as street-ready dressing gowns—blur boundaries between public and private wear, anchored on the runway by reflective, mirrored set pieces inspired by artist Luciano Fabro’s Cubo di specchi (Mirror Cube).Material execution relies on stark structural contrasts, blending glossy and matte finishes alongside light and heavy fabrications. Silks, leopard prints, lace, intarsia, velvet, and parchment elements are layered across fluid silhouettes, eliminating rigid conventions between masculine and feminine wardrobe codes. The lineup is completed by jewel-embellished footwear, emphasizing physical comfort and self-expression over body constriction. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "ea9d198179f45c42",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Marvel Re-Releases 'Avengers: Endgame Encore' With Four New 'Doomsday' Teaser Scenes",
-      "url": "https://hypebeast.com/2026/9/marvel-re-releases-avengers-endgame-encore-with-four-new-doomsday-teaser-scenes",
-      "publishedAt": "2026-09-25T08:13:14.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Marvel Re-Releases 'Avengers: Endgame Encore' With Four New 'Doomsday' Teaser Scenes Summary Marvel Studios has re-released 'Avengers: Endgame' in theaters featuring four minutes of new teaser footageThe expanded cut includes appearances from Doctor Doom, Loki, Bruce Banner, and the Time Variance AuthorityThe additional scenes bridge the narrative directly into 'Avengers: Doomsday' ahead of its December premiere DISCLAIMER: This post may include spoilers. Proceed at your own risk.Marvel Studios has returned to theaters with Avengers: Endgame Encore, an extended re-release featuring four minutes of brand-new footage designed to set up Avengers: Doomsday. The theatrical cut introduces four fresh scenes shot directly during the production of the upcoming ensemble film.The new additions begin with Tom Hiddleston’s Loki visiting Steve Rogers and Peggy Carter following their time-travel reunion, addressing the multiversal instabilities caused by Rogers' timeline jump. A secondary scene set inside the Time Variance Authority features Mobius, Casey, Ouroboros, and Miss Minutes observing alternate Earths colliding in real time, signaling a widespread collapse of the multiverse.A post-credits sequence picks up after the events of Spider-Man: Brand New Day, depicting Bruce Banner attempting to create a Hulk-suppression serum in an underground bunker before being confronted by Robert Downey Jr.’s Doctor Doom. Finally, a closing tag recontextualizes the original 2019 film’s iconic Iron Man armor-forging audio, revealing Doctor Doom crafting his own metal mask.Avengers: Endgame Encore is currently playing in theaters, leading up to the theatrical premiere of Avengers: Doomsday on December 18. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "4a5a4b43242d9120",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Formula 1 Is Planning a Return to V8 Engines for the 2030 Season With Over 1,000 HP",
-      "url": "https://hypebeast.com/2026/9/formula-1-confirms-3-liter-turbo-v8-engines-for-2030",
-      "publishedAt": "2026-09-25T07:40:14.000Z",
-      "collectedAt": "2026-09-25T16:55:42.325Z",
-      "text": "Formula 1 Is Planning a Return to V8 Engines for the 2030 Season With Over 1,000 HP Summary Formula 1 is preparing to mandate three-liter turbocharged V8 engines for the 2030 season following a near-unanimous driver revoltThe new rules aim to cut 110 pounds from the power units while pushing total output past the 1,000 horsepower markThe smaller turbocharger doubles as an improvised muffler to satisfy strict noise limits at modern street circuits Formula 1 is orchestrating a course correction for the 2030 season, preparing to mandate three-liter turbocharged V8 engines in response to grid pushback. The decision arrives on the heels of a near-unanimous revolt from drivers regarding the sport's upcoming 2026 power unit regulations. This pivot rewires the championship's trajectory, stepping away from the 2026 engine framework that previously attracted Audi, Cadillac and Ford to join the world championship paddock. By overhauling the blueprint just as new manufacturers enter the fold, the series chooses to prioritize driver satisfaction and vehicle weight reduction over the stability of its upcoming hybrid era.At the core of this 2030 regulation shift is a weight reduction goal. Formula 1 hopes to cut 110 pounds from the combined power unit, directly addressing the weight of the 2026 powerplants which are saddled with a set minimum weight limit of 407 pounds. The 2030 engine regulations retain a degree of electrification, utilizing a smaller battery paired with a 134 horsepower electric motor.The return of the eight-cylinder configuration taps into motorsport history while deploying modern force. Formula 1 last mandated V8 engines from 2006 until 2013, utilizing naturally aspirated powerplants that produced over 750 horsepower before they were retired. Now, the 2030 specifications allow manufacturers to eclipse the 1,000 horsepower mark by combining a turbocharger with 17 years of technical knowledge. To further utilize this output, Formula 1 also debates whether to introduce an IndyCar-style push-to-pass system for the 2030 season.Achieving this power curve requires navigating strict environmental boundaries. The 2030 turbocharger is smaller than the current forced-induction setup, and its inclusion is a compromise to serve as an improvised muffler. This design workaround directly meets the noise restrictions posed by modern street circuits, reflecting the sport's ongoing struggle to balance engine noise with the strict decibel limits of its evolving calendar"
-    },
-    {
-      "id": "54878c6a30b469ac",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Everything Coming To HBO Max in October 2026",
-      "url": "https://hypebeast.com/2026/9/new-hbo-max-tv-shows-films-movies-october-2026",
-      "publishedAt": "2026-09-25T07:39:42.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "Everything Coming To HBO Max in October 2026 Summary Dominic West and Sienna Miller star in 'War,' an HBO/Sky legal drama set among London's most powerful law firms'The Housemaid,' 'The Death of Robin Hood' and 'The Invite' make their streaming debuts across the monthThe October 1 catalog drop brings the full 'A Nightmare on Elm Street' run, 'The Shining' and 'The Exorcist' just in time for Halloween HBO Max's October 2026 lineup opens with War, the HBO/Sky legal drama starring Dominic West and Sienna Miller that premieres October 1. The month continues with a second season of the Spanish series Rage, a new stand-up special from Kate Berlant, two HBO documentaries and three major films making their streaming debuts: The Housemaid, The Death of Robin Hood and The Invite. An October 1 catalog refresh loaded with horror titles gets the platform ready for Halloween.War leads the originals. The eight-episode series is set in London's elite legal world, where two rival firms, Cathcarts & Sons and Taylor & Byrne, go to war over a high-profile case. Archie Renaux plays Jonathan \"Johnny\" Warren, an ambitious young lawyer pulled into the fight. Season one centers on the messy divorce of tech entrepreneur Morgan Henderson (West) and film star Carla Duval (Miller). Phoebe Fox and James McArdle play the married partners running Taylor & Byrne, while Nina Sosanya and Pip Torrens lead the opposing firm. The supporting cast includes Celia Imrie, Nick Mohammed, Archie Panjabi and Miles Jupp. New episodes arrive weekly on Thursdays.Rage (Furia) returns for its eight-episode second season on October 9, with new episodes on Fridays. Maribel Verdú, Carmen Maura and Cecilia Suárez are among the cast playing women caught in a system that turns everything, including their own lives, into a profitable spectacle. Anger is the only thing they have left to fight back with. On October 16, Kate Berlant arrives with Kate Berlant: Parmesan, a stand-up special recorded at the Plaza Nightclub in Los Angeles. In it, she moves from personal stories to riffs on the moon, her difficult relationship with technology and the changing nature of sexuality.On the documentary side, The Pet Cemetery Murders: A Ghost Story debuts on October 11 as a three-part series airing weekly on Sundays. It follows the reopening of a 1985 cold case murder in Louisiana and the violent history it uncovers. On October 27, Kordell Stewart: Slash & Burn looks back at the former Pittsburgh Steelers quarterback, whose abi"
-    },
-    {
-      "id": "393c6d25b0db1368",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Akaku x UNDER R's ‘Youth Knows No Boundaries’ Exhibition Brings Five Illustrators to Tokyo",
-      "url": "https://hypebeast.com/2026/9/akaku-under-r-youth-knows-no-boundaries-exhibit-merch-release-info",
-      "publishedAt": "2026-09-25T07:31:41.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "Akaku x UNDER R's ‘Youth Knows No Boundaries’ Exhibition Brings Five Illustrators to Tokyo Summary Five illustrators from ASOBISYSTEM's creator label Akaku are showing and selling original work at UNDER R TokyoEach artist designed an exclusive graphic T-shirt for the exhibition, offered in white and blackThe show frames its lineup of retro-leaning and manga-rooted styles as a meeting point for art, fashion and Harajuku culture Akaku and UNDER R are teaming up on \"Youth Knows No Boundaries,\" an art exhibition running at UNDER R Tokyo from October 9 to October 22. The show brings together five illustrators from Akaku, the creator label run by Japanese culture production company ASOBISYSTEM. Each artist is showing original work for sale alongside a limited T-shirt made for the exhibition.The merchandise mirrors the lineup. There are five T-shirts, one per artist, each available in white or black. In the product images, each artist's work is printed in monochrome on the chest, with the black-and-white treatment tying five very different styles together. The shirts were made specifically for the show and join the artists' original pieces on sale at the venue.The illustrators share a sense of nostalgia, and each takes it somewhere different. Kayoubi mixes a contemporary edge with the look of 1980s and 1990s illustration, a \"new retro\" style that has led to apparel collaborations and CD cover commissions. Natsumi Sato works in saturated, 1990s-inspired pop colors and is best known for \"peloringirl,\" her ongoing series built around a girl sticking out her tongue. The series was collected in her first book, THE VISUAL Natsumi Sato Art Book PELORINGIRL, in June 2024. Her client work includes corporate advertising, album art, merchandise and animated music videos.The other three push in their own directions. NAKAKI PANTZ has built a following for her portraits of women who come across as strong, cute and self-assured, and her work appears across fashion campaigns, advertising and music video design. Illustrator and manga artist Chiaki Harada turns the gloomy, pent-up feelings everyone carries into brightly colored work that swings between horror, retro and celebratory imagery. She bills herself as an insult-maker for well-behaved kids, and her career spans exhibitions in Japan and abroad, collaboration cafés, apparel and even film appearances. Natsumi Yoshida rounds out the group with gentle, peaceful work in a nostalgic palette, with credits in corporate advertising"
-    },
-    {
-      "id": "0b77e774b399f332",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "HUF x Toyota Land Cruiser's Second Collection Pulls From Vintage Vehicle Catalogs",
-      "url": "https://hypebeast.com/2026/9/huf-toyota-land-cruiser-collaboration-collection-release-info",
-      "publishedAt": "2026-09-25T07:29:40.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "HUF x Toyota Land Cruiser's Second Collection Pulls From Vintage Vehicle Catalogs Summary HUF and Toyota are returning with a second Land Cruiser collaboration The designs rework classic typography, graphics and archival details from old Land Cruiser catalogsThe range covers outerwear, screen-printed T-shirts, embroidered caps, skate decks and custom air fresheners HUF and Toyota are back with a second HUF x Toyota Land Cruiser collection. This time, the focus is on the Land Cruiser's heritage models, the rugged vehicles that carried drivers on expeditions around the world. The collection's graphic language is taken directly from the pages of vintage Toyota sales catalogs.The catalogs supply the design. Rather than just reproducing the Land Cruiser badge, HUF went through the archive for the type, illustrations and small print details used to sell the truck in earlier decades, then reworked them through its own streetwear lens. The result puts vintage automotive marketing on skate-ready basics.The apparel does most of the work. Jackets and hoodies cover the heavier end of the range, while five screen-printed T-shirts spread the catalog-inspired artwork across the collection's lightest pieces. Screen printing suits the source material, keeping the flat, bold look of the original print ads.The accessories take the collaboration beyond clothing. Caps feature custom embroidery, and the skate decks bring the Land Cruiser graphics onto HUF's home turf. The oddest item is also the most on-theme: a set of original air fresheners, a nod to the truck's cabin that also works as a small collectible. According to the source, the full lineup includes a few more items beyond these.The HUF x Toyota Land Cruiser collection releases on September 25 at HUF stores and via HUF's online store. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "6300c44ee9b8e506",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "The ‘GTA VI’ Collector's Box Comes With a Gator, Oakleys and a Razor Blade Keychain",
-      "url": "https://hypebeast.com/2026/9/rockstar-games-grand-theft-auto-vi-the-goodtime-state-vice-city-collectors-edition-collection-set-release-info",
-      "publishedAt": "2026-09-25T07:23:07.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "The ‘GTA VI’ Collector's Box Comes With a Gator, Oakleys and a Razor Blade Keychain Summary Rockstar Games has opened pre-orders for The Goodtime State – Vice City Collection, a limited-edition GTA VI Collector's BoxThe set centers on a six-inch Macca the Gator figure, GTA VI-branded Oakley Frogskins and a New Era snapbackSmaller Vice City keepsakes, from a razor blade keychain to a manatee shot glass, round out the box Rockstar Games has opened pre-orders for Grand Theft Auto VI: The Goodtime State – Vice City Collection, a limited-edition Collector's Box that arrives on November 19. The 11-piece set is themed around Macca the Gator, a hit TV show within the game's fictional state of Leonida. It is available only while supplies last.The centerpiece is Macca himself. A six-inch figure of the gator mascot comes with a hidden stash compartment, an early sign that the box leans into Vice City's seedier side. He also appears on a magnetic mirror, and his wetland co-star is on a Chunkee the Manatee shot glass.The wearables come from real-world partners. Oakley contributes a pair of matte black Frogskins with GTA VI branding and Prizm Sapphire lenses, a blue-mirrored finish suited to the Leonida sun. New Era supplies a 9FORTY A-Frame snapback decorated with Vice City and Leonida details. A Leonida Keys crossbody bag completes the carry-ready pieces.The rest of the box is full of small souvenirs. There's a Vice City swizzle spoon, a Vice City razor blade keychain and a Leonida Keys enamel pin set packed in a custom metal tin. There are also premium stickers that come in their own stash bag. A double-sided poster maps out the full Leonida landscape, giving players a preview of the state before they set foot in it.Rockstar is selling the Collector's Box as a limited edition that is available only until stock runs out, and GTA VI itself is not included. Pre-order details for Asia, Latin America and Australia have yet to be announced. Rockstar has also said that more GTA VI apparel and collectibles are on the way.Grand Theft Auto VI: The Goodtime State – Vice City Collection is available to pre-order now via the Rockstar Store while supplies last, and it arrives on November 19. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "122f6d8d12333a88",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Action Bronson and New Balance Expand the 2811 Lineup With \"Blackjacques\" and \"The Whisperer\"",
-      "url": "https://hypebeast.com/2026/9/action-bronson-baklava-new-balance-2811-blackjacques-the-whisperer-release-info",
-      "publishedAt": "2026-09-25T07:17:48.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "Action Bronson and New Balance Expand the 2811 Lineup With \"Blackjacques\" and \"The Whisperer\" Summary ction Bronson and New Balance are releasing two new colorways of the 2811 silhouette titled Blackjacques and The WhispererThe signature model combines an original upper with the sole unit from the New Balance 2010Both iterations release on September 25 exclusively through Action Bronson's webstore Action Bronson and New Balance have officially announced two new colorways of the New Balance 2811, dubbed \"Blackjacques\" and \"The Whisperer.\" The dual drop expands the rapper's signature silhouette following its debut earlier this year.Serving as Bronson’s first signature model with the brand, the 2811 pairs an original upper construction with the existing sole unit of the New Balance 2010. The \"Blackjacques\" iteration adopts a dark palette—first spotted when Bronson wore them courtside ahead of the model's official announcement—while \"The Whisperer\" provides a contrasting look with a white and black base. Both pairs incorporate subtle red and blue accents to maintain the artist's Baklava design identity.The launch of \"The Whisperer\" comes after Bronson addressed social media reports regarding leaked inventory, noting that stolen pairs had entered the supply chain and appeared on resale platforms below retail. Despite the distribution issue, both models are scheduled for an official release.The Action Bronson x New Balance 2811 “Blackjacques” and “The Whisperer” release on September 25, 2026, exclusively via online. View this post on InstagramA post shared by Action Bronson (@bambambaklava) Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "4518c25719bb49a9",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Travis Scott and Oakley Debut Cactus Jack x Oakley Chapter 001",
-      "url": "https://hypebeast.com/2026/9/travis-scott-cactus-jack-oakley-chapter-001-release-info-2",
-      "publishedAt": "2026-09-25T07:12:11.000Z",
-      "collectedAt": "2026-09-25T16:55:42.326Z",
-      "text": "Travis Scott and Oakley Debut Cactus Jack x Oakley Chapter 001 Summary Travis Scott and Oakley have officially launched Chapter 001 of their Cactus Jack collaborationThe three-piece drop features redesigned versions of the Plantaris Straight Jacket 99 and Eye Jacket ReduxThe collection lands on TravisScott.com on September 24 followed by a wider launch on Oakley.com on September 25 Oakley and Cactus Jack have officially presented Cactus Jack x Oakley Chapter 001, marking the first official drop curated under Travis Scott in his role as Chief Visionary Officer. The limited capsule reimagines three statement eyewear silhouettes through distinct custom colorways and technical lens treatments.Redesigned by Scott, the launch introduces custom iterations of the Plantaris, Straight Jacket® 99, and Eye Jacket® Redux. Each model is rendered in either \"CJ Matte Mesquite\" or \"CJ Black Ink\" finishes, equipped with Prizm™ Snow Black lenses to maximize color contrast and clarity. Every pair is packaged in custom Cactus Jack micro bags and co-branded boxes.For the launch campaign, Scott enlisted director Nicolas Winding Refn to helm the visual project, which stars Team Oakley athlete Justin Jefferson.The Cactus Jack x Oakley Chapter 001 collection releases September 24, 2026, via Travis Scott, followed by an online drop via Oakley on September 25. Click here to view full gallery at Hypebeast"
-    },
     {
       "id": "c122adf5aadb0e1c",
       "sourceId": "vogue",
@@ -6179,28 +5649,6 @@
       "text": "Pepa Salazar Spain Spring 2027 "
     },
     {
-      "id": "700ac63693e01b6a",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Alison Roman and Margaux Took Their New Shoes Out for Steak and Martinis",
-      "url": "https://www.vogue.com/slideshow/alison-roman-margaux-shoe-collaboration-dinner-keens",
-      "publishedAt": "2026-09-25T17:58:18.000Z",
-      "collectedAt": "2026-09-26T16:07:19.275Z",
-      "text": "Alison Roman and Margaux Took Their New Shoes Out for Steak and Martinis To celebrate her first fashion collaboration with Margaux, Alison Roman gathered a cast of New Yorkers at Keens."
-    },
-    {
-      "id": "b5881b26a7bf5882",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "A Closer Look at Gucci’s Eclectic Spring 2027 Front Row",
-      "url": "https://www.vogue.com/slideshow/gucci-spring-2027-front-row-celebrities",
-      "publishedAt": "2026-09-25T17:55:54.000Z",
-      "collectedAt": "2026-09-26T16:07:19.275Z",
-      "text": "A Closer Look at Gucci’s Eclectic Spring 2027 Front Row Shawn Mendes! Bianca Jagger! Cardi B! Demna's latest presentation for Gucci brought out some serious star power."
-    },
-    {
       "id": "b74fc9c05525aa3e",
       "sourceId": "vogue",
       "sourceName": "Vogue",
@@ -6276,28 +5724,6 @@
       "publishedAt": "2026-09-25T19:49:16.000Z",
       "collectedAt": "2026-09-26T16:07:20.707Z",
       "text": "Hennessy Very Special Cocktails Presents: The Art of Hosting, According to Sierra Rena In a career as hectic and demanding as SIV founder, Sierra Rena, having time to wind down with your inner circle is not only wanted but needed."
-    },
-    {
-      "id": "18491e40959b8715",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Ronnie Fieg Knows He's Him (EXCLUSIVE)",
-      "url": "https://www.highsnobiety.com/p/kith-ronnie-fieg-15th-anniversary-interview/",
-      "publishedAt": "2026-09-25T18:03:51.000Z",
-      "collectedAt": "2026-09-26T16:07:20.707Z",
-      "text": "Ronnie Fieg Knows He's Him (EXCLUSIVE) As Kith turns 15, Ronnie Fieg is taking a well-deserved look back on his unimpeachable archive of nearly 2,000 collaborative shoes."
-    },
-    {
-      "id": "04da9fca38a9482f",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "State of the Art: An 85-Year-Old Artist Made Burberry Fashion Week's Most Fun Show",
-      "url": "https://www.highsnobiety.com/p/burberry-ss27/",
-      "publishedAt": "2026-09-25T17:01:28.000Z",
-      "collectedAt": "2026-09-26T16:07:20.707Z",
-      "text": "State of the Art: An 85-Year-Old Artist Made Burberry Fashion Week's Most Fun Show Burberry continued its strategy of centering legendary British artists with its Spring/Summer 2027 show, featuring prints and embroidery by Celia Birtwell."
     },
     {
       "id": "4a402252b54aced4",
@@ -6408,39 +5834,6 @@
       "publishedAt": "2026-09-25T20:03:39.000Z",
       "collectedAt": "2026-09-26T16:07:22.117Z",
       "text": "Jil Sander's Next PUMA Pack Strips Back the Classics SummaryJil Sander and PUMA are releasing minimalist, stripped-back versions of the classic Speedcat and Suede sneakers for SS27.The collaboration features monochromatic colorways and slim silhouettes, though an official release date and price remain unconfirmed.Jil Sander and PUMA are returning to refresh two PUMA classics through a lens of subtraction. ⁠Previewed at the Milan Fashion Week SS27 runway show by guests like King Princess and Space Afrika, the designer label is coming out with a stripped-back variant of the PUMA Speedcat and the PUMA Suede.⁠Instead of adding to the design of the Speedcat, creative director Simone Bellotti reduces it, replacing the signature Formstrip with a perforated shadow. ⁠Other than the small, golden Jil Sander logo on the lacing system, the Black colorway is entirely monochromatic, giving the smoothly shaped silhouette a luxurious feel in full leather. Taking after the Black colorway, the White Speedcat is also completely monochromatic; however, for those who prefer the signature detail, the white colorway boasts a streamlined suede Formstrip for variety. The new Jil Sander x Speedcat is also joined by a white Jil Sander x PUMA Suede, featuring tonal details to complete the lineup.⁠The partners' latest collaboration takes after the SS26 Jil Sander x PUMA K-Street, which dialled in on the slim-sneaker trend. \"In recent years, the slim silhouette has become very fashionable again, but I’m not someone who really follows fashion; it’s something I have always liked,\" he said in an April interview with Hypebeast. \"I’m not a huge fan of the big, chunky silhouettes. A very slim silhouette feels more “pure” in a way; it goes to the essence of the meaning of a shoe, without having too much design or material over it,\" he added.As of the time of writing, Jil Sander nor PUMA has confirmed the official release date or retail price. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "49f42e18700605fc",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Toyota Prepares Us for Moon Festival With Its Curated Starter Packs",
-      "url": "https://hypebeast.com/2026/9/toyota-bev-moon-festival-starter-packs-essentials",
-      "publishedAt": "2026-09-25T18:00:50.000Z",
-      "collectedAt": "2026-09-26T16:07:22.117Z",
-      "text": "Toyota Prepares Us for Moon Festival With Its Curated Starter Packs Mid-Autumn calls for good company under a full moon, so we've teamed up with Toyota to curate three ways to celebrate – each paired with the vehicle built to get you there. Whether the plan is an intimate dinner at home, a rooftop gathering with friends, or a drive out to the water for moonrise, these Starter Packs make sure you arrive ready.Toyota bZ – “The Urbanite” Moon Festival Starter PackFor the Toyota bZ's quiet, city-ready glide, The Urbanite’s night revolves around a dinner that quietly becomes a moon-viewing, without anyone needing to leave the table. The idea is intentional rather than elaborate — good tea, a few sweets, and a lantern doing most of the work once everyone drifts toward the balcony. It’s a gathering built to fit however many square feet you’ve got, structured around ritual rather than production.What's inside:Set the table with a snow-skin mooncake keepsake box from Man Fu Yuan.A pot of osmanthus oolong by Harney & Sons, poured from the KINTO “Leaves to Tea” teapot and cup set.Keep the leaves fresh between pours with a Kaikado copper tea caddy.Candied osmanthus sweets and traditional mooncakes travel out to the balcony in a Hasami Porcelain stacking set.Once outside, a Noguchi Akari paper lantern takes over the lighting.Round out the atmosphere with APFR incense and a brass holder.When the moon climbs higher, break out a vintage mahjong set to keep hands busy while everyone watches the sky.Toyota C-HR – \"The Performer\" Moon Festival Starter PackThe Toyota C-HR’s sharp, city-quick handling makes it the natural fit for The Performer’s rooftop take on Mid-Autumn, where a moon-viewing turns a bare roof into a venue everyone’s actually excited to be at. This one runs loud and late, built less around a sit-down dinner and more around a rotating cast of drinks, music, and whoever shows up next. The goal isn’t about stillness — it’s about keeping the night moving until well past moonrise.What's inside:Set the tone for the night with a Teenage Engineering OB-4.A Wooj lantern's sculpted silhouette does as much for the space as the light it casts.Keep a Polaroid Now in rotation for capturing the night as it unfolds.Snow Peak's Ti-Double stacking cups get passed around for rounds of Ghia's “Le Spritz.”A portable karaoke mic and a Pocha table keep the group circulating.Cover the concrete with a packable roof blanket.Throw whatever's queued up against the nearest wall with a vi"
-    },
-    {
-      "id": "ad8c50194eae3c46",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Nike Opens Its Massive Archive at New York’s Museum of Arts and Design",
-      "url": "https://hypebeast.com/2026/9/nike-form-follows-motion-at-new-yorks-museum-of-arts-and-design",
-      "publishedAt": "2026-09-25T18:00:12.000Z",
-      "collectedAt": "2026-09-26T16:07:22.117Z",
-      "text": "Nike Opens Its Massive Archive at New York’s Museum of Arts and Design Summary “Nike: Form Follows Motion” traces the brand from early running experiments to Air, Flyknit and Vaporfly.Archival prototypes, sketches and cultural ephemera show how Nike sneakers moved from performance tools into music, fashion and street culture. Before the Swoosh became shorthand, there were sketches, prototypes and plenty of trial and error. “Nike: Form Follows Motion,” now on view at New York’s Museum of Arts and Design, looks back at more than 50 years of the brand, from Bill Bowerman’s early waffle-sole experiments to Air Max, Jordans, Flyknit and Vaporfly. Originally organized by the Vitra Design Museum, the show pulls from Nike’s internal archive of more than 200,000 objects.Waffle Trainers, Air Force 1s, Air Jordans and Vaporflys all make an appearance, but there’s more to look at than the familiar footwear hits we've written so much about. Early samples, prototypes, sketches and old testing equipment show how some of these ideas actually started, often looking pretty far removed from the finished products we know now.The exhibition starts with Nike’s running roots before moving into the Air era. Frank Rudy’s early testing machine and air-bag prototypes are here, alongside material tracing Nike’s expansion into basketball, tennis, football and skateboarding. Michael Jordan, Serena Williams and LeBron James appear throughout, as do its legendary designers including Tinker Hatfield, Diane Katz and Eric Avar.Things get a little more technical from there. Nike Free, Flyknit and Vaporfly lead into the brand’s work around biomechanics, material research and the Nike Sport Research Lab. It’s a side of Nike that tends to get buried underneath the bigger cultural moments, but it explains a lot about how the shoes ended up looking the way they do.And for the last part of the show, it moves further away from pure performance and into the wider cultural domain. Fifty footwear examples sit alongside music videos, collaborations and other material tracing Nike through streetwear, fashion, music and sneaker cosigns. The Air Force 1, for example, became inseparable from hip-hop, while the Dunk found another life through skateboarding long after its basketball origins. Some sneakers became important for reasons that had very little to do with what they were originally designed for.The best parts of \"Form Follows Motion\" are probably the unfinished ones. The weird prototypes, old sketch"
-    },
-    {
-      "id": "3f53dfdf6d88f106",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Gucci SS27: Demna Distills His \"Complete Personal Vision\"",
-      "url": "https://hypebeast.com/2026/9/gucci-ss27-demna-distills-his-complete-personal-vision",
-      "publishedAt": "2026-09-25T17:08:35.000Z",
-      "collectedAt": "2026-09-26T16:07:22.117Z",
-      "text": "Gucci SS27: Demna Distills His \"Complete Personal Vision\" SummaryDemna’s Gucci SS27 show in Milan debuted a subdued collection in a purpose-built boutique, a contrast to his earlier, more nightlife-inspired runway shows.Menswear featured tailored, prep-inspired looks with novel horsebit details, while womenswear highlighted ’80s-inspired office attire and asymmetrical evening gowns.At Milan Fashion Week, Demna presented Gucci’s Spring/Summer 2027 “Store Show” in a massive purpose-built Gucci boutique, showcasing what the creative director called “my complete personal vision for the brand.” He concluded that “Gucci stands for being rooted in the desire to belong to a more glamorous world, and in the audacity to remake that world in your own image.”The vision is toned down compared to what the designer presented for his debut runway show for Fall/Winter 2026 and the following Resort 2027 in New York City. Those shows leaned into the more extravagant aspects of the brand, from the flashy nightlife looks to the UK Underground rappers who made appearances on the runway and in the front row. Away from the nightclub and neon-lit streets, this show was clearly set during the day — or rather, store hours. While there are some sparkling moments, the range is subdued compared to the previous collections.Beginning with menswear, the opening looks set a more tailored mood. A range of largely monochromatic black and white suiting was followed by bouts of prep-inspired style and streetwear. The prep-leaning looks, centering around regular-fit white khakis, were styled with Ivy classics: a tan Harrington jacket, a quilted navy jacket, and blazers worn over striped polo shirts and sweaters. In the more city-ready looks, leather came forward in jackets and accessories, along with more conspicuous red and green striped and monogrammed pieces. Notably, the signature horsebit loafer buckle was recontextualized in several ways: a recurring triple-stacked horsebit belt, a supersized horsebit trouser detail, and horsebit pocket buttons on shirting and outerwear.The everyday-leaning feel of the menswear extended to the women’s collection that followed. Pointy shoulders dominated a swath of office-appropriate looks, including blouse and skirt sets at midi and mini lengths. A distinctly ’80s and ’90s feel emerged with pleated tartan midi skirts styled with puffy-sleeved jackets and branded chain necklaces. As he’s done before, Demna closed the show with more evening-leaning numbers:"
     },
     {
       "id": "7c0c33ad59a9e7e5",
@@ -48142,6 +47535,457 @@
       "publishedAt": "2026-12-23T08:43:08.000Z",
       "collectedAt": "2026-12-23T18:51:48.725Z",
       "text": "It's Official, Las Vegas Has an NBA Team Summary The NBA Board of Governors has unanimously voted to award a Las Vegas expansion team to an ownership group led by Nancy and Bill LaurieThe franchise will become the 31st team in the league and is set to begin play in the 2029-30 seasonA new arena will be built in Las Vegas by the Lauries, who have lived in the city for two decades The NBA's Las Vegas expansion team is official, with the league awarding its 31st franchise to a group led by Nancy and Bill Laurie. The Board of Governors approved the decision unanimously, and the league announced it on December 22, with the team due to make its debut in the 2029-30 season.Ownership sits with a group headed by the Lauries, who bring previous experience running a team and long-standing ties to the city. The pair have called Las Vegas home for 20 years, giving the franchise local leadership from day one. \"Bringing an NBA franchise to Las Vegas is a tremendous honor,\" they said in the league's announcement.A purpose-built home is also part of the plan, with the Lauries set to construct a new arena in Las Vegas. Its name, location within the city, capacity and construction timeline haven't been revealed. The 2029-30 start gives the group just under three years to prepare the venue and build a basketball operation from the ground up.League approval came without a dissenting vote, clearing the way for the NBA to grow beyond its current 30 teams. Commissioner Adam Silver pointed to the city's wider pull in explaining the choice, saying, \"Las Vegas is one of the world's most dynamic sports and entertainment markets.\"The NBA's Las Vegas team begins play in the 2029-30 season, with its name and branding still to be announced. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "afe43aa13afa8eec",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
+      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+      "publishedAt": "2026-12-24T18:15:45.000Z",
+      "collectedAt": "2026-12-24T18:31:42.866Z",
+      "text": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’ Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell."
+    },
+    {
+      "id": "c2306f2f794ed13b",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "40 Nostalgic Photos of the Royal Family at Christmas",
+      "url": "https://www.vogue.com/slideshow/nostalgic-photos-of-royals-at-christmas",
+      "publishedAt": "2026-12-24T18:13:54.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "40 Nostalgic Photos of the Royal Family at Christmas From Princess Diana's red coat and veil look from 1993, to World War II-era snapshots, take a look at these throwback photos of the royals at Christmas."
+    },
+    {
+      "id": "1fccf7b1caa1edfd",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures",
+      "url": "https://www.vogue.com/article/gourmand-manicures",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures From rich espresso browns to creamy pistachio greens, discover dessert-inspired nail manicures to sweeten up your routine this winter."
+    },
+    {
+      "id": "baaae28f40b84f5c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "64 Short Haircuts for Women, As Seen on Celebrities",
+      "url": "https://www.vogue.com/slideshow/short-hairstyles-for-women-2026",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "64 Short Haircuts for Women, As Seen on Celebrities From bob to wolf cut, get inspiration from the celebrities who are working excellent short haircuts."
+    },
+    {
+      "id": "0ac6c6504e8af929",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 10 Stylish Celebrities Vogue Readers Couldn’t Get Enough of in 2026",
+      "url": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The 10 Stylish Celebrities Vogue Readers Couldn’t Get Enough of in 2026 Our audience definitely plays favorites: Vogue readers’ favorite celebrities include touring singers, booked-and-busy actors, and a couple of our own cover stars."
+    },
+    {
+      "id": "7b233fa37ea553cf",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 11 Best Powder Blushes for a Flush That Actually Lasts",
+      "url": "https://www.vogue.com/article/best-powder-blushes",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The 11 Best Powder Blushes for a Flush That Actually Lasts From demure to bold, the best powder blush formulas are buildable and blendable—wear them on their own, or atop your favorite liquid and cream formulas."
+    },
+    {
+      "id": "b55dc8c392c70634",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026",
+      "url": "https://www.vogue.com/article/on-the-podcast-the-best-in-2026-culture-club-kid-jane-austen-adaptations-dudamania-and-more",
+      "publishedAt": "2026-12-24T11:30:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026 With just a few days left in the year, Chloe gathered two of Vogue’s most cultured writers and editors, Marley Marius and Emma Specter, to look back on the best films, shows, albums, and other happenings of 2026."
+    },
+    {
+      "id": "550c58c38fb07b29",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best Shopping in NYC, According to Vogue Staffers",
+      "url": "https://www.vogue.com/article/the-best-shopping-in-nyc-according-to-vogue-staffers",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The Best Shopping in NYC, According to Vogue Staffers We at Vogue consider ourselves dedicated and discerning shoppers—and we’ve decided not to gatekeep our favorite spots in New York City."
+    },
+    {
+      "id": "44265dbd88d856e8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "15+ Best Matching Sweatsuits for Women to Shop Now",
+      "url": "https://www.vogue.com/article/matching-sweatsuits-athleisure",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "15+ Best Matching Sweatsuits for Women to Shop Now Consider the best sweatsuits for women as a comfy-chic option to wear at home or out. Shop Vogue-approved matching sweatsuits, from Nike to Skims and Varley."
+    },
+    {
+      "id": "5d4507c1977452fb",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+      "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+      "publishedAt": "2026-12-24T18:30:31.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "Romeo Gigli Spring 1996 Ready-to-Wear "
+    },
+    {
+      "id": "b612511924038ab8",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The 5 Biggest Red Carpet Trends Of 2026",
+      "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The 5 Biggest Red Carpet Trends Of 2026 Naked dressing is still the norm and Carolyn Bessette-Kennedy was the muse of the year. These are the biggest red-carpet fashion trends of 2026."
+    },
+    {
+      "id": "50f15fb44e6a8cd9",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Major Astrological Events Coming in 2027—and What They Mean for Your Star Sign",
+      "url": "https://www.vogue.com/article/major-astrological-events-of-2027-every-star-sign",
+      "publishedAt": "2026-12-24T10:17:38.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The Major Astrological Events Coming in 2027—and What They Mean for Your Star Sign Five eclipses, three Mercury retrogrades, and Jupiter’s move into Virgo promise a gentler, more grounded 2027. Read your horoscope here."
+    },
+    {
+      "id": "804782ab3a131bef",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "All of Princess Diana’s Best Christmas Day Looks",
+      "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks",
+      "publishedAt": "2026-12-24T10:01:37.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "All of Princess Diana’s Best Christmas Day Looks Princess Diana famously didn’t enjoy spending Christmas with the royals, yet always turned up impeccably dressed. Revisit Princess Diana’s best Christmas Day outfits to date."
+    },
+    {
+      "id": "5e22c0b36111bcb5",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+      "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+      "publishedAt": "2026-12-24T06:46:21.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale “Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit."
+    },
+    {
+      "id": "124a8d5473b7530a",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Results Are In: These Were 2026’s Top-Shopped Handbags",
+      "url": "https://www.vogue.com/top-shopped-handbags-2026",
+      "publishedAt": "2026-12-23T22:14:04.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The Results Are In: These Were 2026’s Top-Shopped Handbags From emerging contemporary label to luxury classics, these are the top-shopped, top-clicked, and most-wanted handbags of 2026."
+    },
+    {
+      "id": "766110912d70608c",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Tom Ford Gucci, CBK Mania, and Archive Fatigue: The Year in Vintage",
+      "url": "https://www.vogue.com/article/a-year-in-vintage-2026",
+      "publishedAt": "2026-12-23T22:13:59.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "Tom Ford Gucci, CBK Mania, and Archive Fatigue: The Year in Vintage As our obsession with fashion’s past reached fever pitch in 2026, Vogue speaks to celebrity stylists, vintage dealers, and industry experts about the pleasures and pitfalls of the archive—and what we’ll be hunting for in 2027."
+    },
+    {
+      "id": "2270b4e8dd644465",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "What Exactly Is Mold-Free Coffee? 3 Experts Break It Down",
+      "url": "https://www.vogue.com/article/mold-free-coffee",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "What Exactly Is Mold-Free Coffee? 3 Experts Break It Down Yes, your daily coffee probably contains mold in the form of mycotoxins. Vogue tapped three experts to break down whether drinking your daily coffee is bad for you, what mold-free coffee is, and the potential benefits of drinking it."
+    },
+    {
+      "id": "f7bcd962ea498f69",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best Albums of 2026",
+      "url": "https://www.vogue.com/article/best-albums-of-2026",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "collectedAt": "2026-12-24T18:31:42.867Z",
+      "text": "The Best Albums of 2026 From dancefloor bangers to Swedish rap and indie heartbreakers, check out Vogue’s 52 picks for the best albums of 2026."
+    },
+    {
+      "id": "48e90acb50e6d542",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Nike’s All-Purpose Gym Sneaker Is Pulling Its Weight",
+      "url": "https://www.highsnobiety.com/p/nike-free-metcon-7/",
+      "publishedAt": "2026-12-24T14:36:01.000Z",
+      "collectedAt": "2026-12-24T18:31:44.220Z",
+      "text": "Nike’s All-Purpose Gym Sneaker Is Pulling Its Weight Meet Nike’s Free Metcon 7, the latest take on its versatile training sneaker, updated with a new lacing system and built to handle every rep."
+    },
+    {
+      "id": "6b146c4be3a440e5",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Ranking 2026's Best, Worst, and Strangest Art-Fashion Crossovers",
+      "url": "https://www.highsnobiety.com/p/art-fashion-2026-ranked/",
+      "publishedAt": "2026-12-24T16:02:32.000Z",
+      "collectedAt": "2026-12-24T18:31:44.220Z",
+      "text": "Ranking 2026's Best, Worst, and Strangest Art-Fashion Crossovers 2026 was the year that luxury fashion truly came for art. From Jeff Koons' Hublot to Dior & Prada's divisive ads, these were the year's biggest moments."
+    },
+    {
+      "id": "6fbe5baf84630c71",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "Here’s Where All the Cool Girls Get Their Rare Denim",
+      "url": "https://www.highsnobiety.com/p/moment-for-life-nyc-vintage-interview/",
+      "publishedAt": "2026-12-23T22:23:12.000Z",
+      "collectedAt": "2026-12-24T18:31:44.220Z",
+      "text": "Here’s Where All the Cool Girls Get Their Rare Denim Sophie Mumper is a vintage-clothing dealer who specializes in getting rare Evisu Japan denim jeans to girls who didn't even know they needed them."
+    },
+    {
+      "id": "67ef7d989119546f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Mountain Research and wander .etc Lace Up the “Wannabe Hiker”",
+      "url": "https://hypebeast.com/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+      "publishedAt": "2026-12-24T17:03:39.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "Mountain Research and wander .etc Lace Up the “Wannabe Hiker” Summary Mountain Research by A.M. teamed up with Indonesia’s wander .etc for the first time.The shoe combines metal D-rings and a fringed tongue with a curved sneaker sole.Each pair comes with flat red laces and round blue ones. Name: Mountain Research by A.M. x wander .etc Wannabe Hiker ShoesColorway: BrownSKU: MTR4536Retail Price: ¥41,800 JPYRelease Date: December 25, 2026, 12 p.m. JSTWhere to Buy: .....Research GENERAL STORE and UNITED ARROWS & SONS in TokyoThe most convincing piece of hiking gear in Mountain Research and wander .etc’s first campaign together might be the backpack. Stuffed with rope and brightly colored bundles, it’s nearly as big as the person carrying it. Down at pavement level, the two brands are calling their debut shoe the “Wannabe Hiker.”From above, the low-cut pair looks like a traditional mountain boot. Silver D-rings run up the brown upper, framing a fringed panel known as a kiltie. In profile, the Indonesian label’s signature curved sole takes over, sweeping up around the toe and giving the shoe its rounded silhouette.The two sets of laces change how much of that fringe you see. Wide red laces nearly cover the tongue, while the round blue cords leave more of the dark upper exposed. Both come in the box.The brown colorway is exclusive to the two Tokyo stores, in sizes 40 through 45. For shoppers following the drop from New York, noon in Japan falls at 10 p.m. EST on December 24. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "86b0299c5f10587f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The Alchemist Brings 'Museum Of Sound' to Streaming With Prodigy and Earl Sweatshirt",
+      "url": "https://hypebeast.com/2026/12/the-alchemist-museum-of-sound-prodigy-earl-sweatshirt-streaming-release",
+      "publishedAt": "2026-12-24T17:03:39.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "The Alchemist Brings 'Museum Of Sound' to Streaming With Prodigy and Earl Sweatshirt Summary The Alchemist’s eight-track project is rolling out on Apple Music on December 25.Larry June and 2 Chainz open the record with “Big Sur.”The second half revisits all four songs without vocals. The Alchemist is giving listeners two passes through The Alchemist Museum Of Sound. The first ends with Boldy James on “Tetris.” Then the record starts over, this time with the beats to themselves.Previously available on limited vinyl at Camp Flog Gnaw, the project is rolling out digitally on December 25 via ALC. It’s already on Apple Music in Japan and New Zealand, where the service lists eight tracks in just 17 minutes.The cover keeps all five guests’ names off the front. A red triangle, a blue square, a green circle and a black S spell out AMOS, a neat four-part shorthand for a record built around four beats.Larry June and 2 Chainz share the opening track, “Big Sur.” The late Prodigy follows on “Still Living It” before Earl Sweatshirt takes “Service Dog.”For the closest listen to how the producer works around a voice, skip from track two to track six. Both versions of “Still Living It” clock in at exactly a minute and 50 seconds, so you can follow where Prodigy lands against the beat, then hear what fills those same gaps without him. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "14ea680254694ed4",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Yuji Itadori Takes the Lead in a New 'Jujutsu Kaisen' Video for jo0ji’s “Yoake no Uta”",
+      "url": "https://hypebeast.com/2026/12/jujutsu-kaisen-yuji-itadori-jo0ji-yoake-no-uta-jump-music-video",
+      "publishedAt": "2026-12-24T17:02:35.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "Yuji Itadori Takes the Lead in a New 'Jujutsu Kaisen' Video for jo0ji’s “Yoake no Uta” Summary Jump Channel released the Yuji Itadori video on December 24.“Yoake no Uta” was jo0ji’s first anime tie-in.The collaboration is the 63rd entry in the JUMP MV series. Weekly Shonen Jump has taken Yuji Itadori back to the page. A new Jujutsu Kaisen music video trades the anime’s closing credits for Gege Akutami’s original drawings, with jo0ji’s “Yoake no Uta” as the soundtrack.Watch the official “Yoake no Uta” video on Jump Channel.The video premiered on December 24, nearly a year after the song debuted as the ending theme for The Culling Game Part 1. The cover art gives Yuji a rare moment alone. A flare of light cuts across his face, catching the white edges of his hair against a field of black ink.The song was the Japanese singer-songwriter’s first for an anime. He’s since taken the stage across Europe, joining Jujutsu Kaisen in Concert in London, Rotterdam and Paris. According to ShoPro, the video marks the 63rd installment in Sony Music and Weekly Shonen Jump’s JUMP MV series.Akutami wrapped the manga in September 2024 after six and a half years. For a look at how the anime picks up Yuji’s story, watch the season four trailer for The Culling Game Part 2. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "57d2dd88ba1e150d",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "The North Face Hides Yosemite Inside 300 Down Parkas and Vests",
+      "url": "https://hypebeast.com/2026/12/the-north-face-shaded-dyeing-sierra-parka-vest-yosemite-japan-release",
+      "publishedAt": "2026-12-24T13:19:46.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "The North Face Hides Yosemite Inside 300 Down Parkas and Vests The North Face has lined its Shaded-Dyeing Sierra Parka and Vest with a black-and-white photograph of Yosemite National Park by Yuri Shibuya. Just 300 pieces will go on sale in Japan on January 2, 2027, split between 200 parkas and 100 vests.The shell echoes the weathered surface of rock. The North Face dyes each piece after sewing it together, so the gray varies across the down-filled panels and fades along the seams. The result is a different pattern on every piece. Inside, an inkjet print stretches the landscape across the lining, with the peaks rising from the hem of the vest.The parka takes its shape from the brand’s 1970 Sierra, retaining the generous cut and two large flap pockets. The vest keeps the same broad horizontal quilting.The Shaded-Dyeing Sierra Parka is priced at ¥165,000 JPY and the vest at ¥132,000 JPY. FASHIONSNAP lists nine locations for the release, including The North Face Alter and Marunouchi in Tokyo, Grand Front Osaka and Canal City Hakata in Fukuoka. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "05fca32e0e67b6fe",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "‘Palworld’ Card Publisher Will Use AI To Test Games, but Not To Illustrate Cards",
+      "url": "https://hypebeast.com/2026/12/palworld-bushiroad-trading-cards-ai-art-playtesting",
+      "publishedAt": "2026-12-24T13:19:35.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "‘Palworld’ Card Publisher Will Use AI To Test Games, but Not To Illustrate Cards Summary Bushiroad says it will not use AI to illustrate trading cards.Its plans for AI include developing abilities, playtesting and localization.The publisher aims to launch a new trading card game globally each summer. Bushiroad, the publisher of the Palworld trading card game, plans to use artificial intelligence to develop card abilities and test how they play. The illustrations are off limits.The commitment covers Bushiroad’s trading card business, according to a December 24 strategy document published in Japanese. The policy does not apply to Pocketpair’s Palworld video game.For players, the distinction comes down to two parts of the same card. AI could help shape what an attack does in a match, but not the artwork above its description. Bushiroad also plans to use the technology to prepare answers to rules questions and localize games for simultaneous releases.The company wants to launch a new trading card game worldwide every summer. Its model is the July debut of the Palworld Official Card Game, which arrived in Japanese, English and Simplified Chinese at the same time. Bushiroad says more than 30,000 people have attended sessions teaching them how to play.The plan runs from January 2027 through June 2029. It also calls for a common tournament calendar and matching lists of banned and restricted cards across languages. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "70d8676de3081c87",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Tokyo’s WOMB Is Selling T-Shirts in 12-Inch Record Sleeves",
+      "url": "https://hypebeast.com/2026/12/isness-music-womb-tokyo-record-sleeve-t-shirts-release",
+      "publishedAt": "2026-12-24T13:19:14.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "Tokyo’s WOMB Is Selling T-Shirts in 12-Inch Record Sleeves WOMB TOKYO and ISNESS MUSIC are packing their first collaborative T-shirts like Japanese vinyl records. Each tee comes folded inside a 12-inch sleeve, down to the custom obi strip running along its spine. The only place to pick one up is inside the club.Shibuya nightclub WOMB enlisted ISNESS MUSIC, the music arm of is-ness, to design two heavyweight, boxy tees for its in-house merchandise line. On the first, the four letters of the club’s name stretch vertically down the front. The second puts a mirror ball beneath an arch of collegiate lettering, with “Tokyo” below it.As Hypebeast Japan reports, both designs come in black and white, with a faded black option exclusive to the tall logo tee. Each costs ¥9,680 JPY including tax and comes in sizes M and L.The collection goes on sale December 25 at WOMB STORE inside the venue. Store hours follow the club’s event schedule.WOMB STORE2-16 Maruyamacho, Shibuya-kuTokyo, Japan Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "7aef0f8dfc7ac2ce",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Arc’teryx and BEAMS BOY Dress Winter Shells in “Night Rose”",
+      "url": "https://hypebeast.com/2026/12/arcteryx-beams-boy-night-rose-collection-release-date",
+      "publishedAt": "2026-12-24T12:38:31.000Z",
+      "collectedAt": "2026-12-24T18:31:45.684Z",
+      "text": "Arc’teryx and BEAMS BOY Dress Winter Shells in “Night Rose” Summary The collection arrives January 8, 2027 at BEAMS BOY Harajuku and online in JapanThe Beta SL Jacket and Squamish Hoody return in pale pinkPrices range from ¥7,700 JPY for the beanie to ¥84,700 JPY for the Beta SL BEAMS BOY is taking Arc’teryx back into the snow for “Night Rose,” a six-piece exclusive arriving in Japan on January 8, 2027. The collection pairs pale pink shells with black hardware, reversing the combination on a black waist pack stitched with a pink Archaeopteryx logo.Where March’s “Cosmic Bloom” drew on desert wildflowers, the new palette takes its cue from the last stretch of winter before spring. In the campaign, a hooded shell hangs from a bare branch and a pink strap curls across a bank of snow.The Beta SL Jacket leads the lineup at ¥84,700 JPY, with a lighter Squamish Hoody at ¥33,000 JPY. A relaxed fleece pullover and a 26-liter backpack are priced at ¥27,500 JPY each. The waist pack comes in at ¥8,470 JPY, while a wool and recycled polyester beanie rounds out the collection at ¥7,700 JPY.BEAMS will release “Night Rose” at BEAMS BOY Harajuku and through its Japanese online store. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "2038271e2da773fd",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands",
+      "url": "https://hypebeast.com/2026/12/meta-smart-glasses-netherlands-sales-ban-amsterdam-court",
+      "publishedAt": "2026-12-24T12:38:31.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Dutch Court Orders Meta To Stop Selling Smart Glasses in the Netherlands Summary The interim order takes effect immediately in the NetherlandsIt also restricts how Meta can use recordings of Dutch residents to train AIDaily penalties for noncompliance start January 18, 2027 An Amsterdam court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands with immediate effect. At the center of the December 24 ruling is a feature that helped the glasses catch on: they look much like an ordinary pair of frames.A small LED flashes when the wearer records a video. The judge found that the light does too little to alert people in front of the camera, effectively leaving passersby to work out whether someone’s sunglasses can film them. The court cited reports of women being recorded without their knowledge and the footage circulating in a Telegram group with more than 30,000 members.The interim order also bars Meta from processing recordings of people who live in the Netherlands for AI training. The court said the company had not shown what legal basis it had for using that data without the consent of the people in the frame.The decision goes further than the restrictions at UK pubs and theaters earlier this year. It targets the company selling the glasses rather than people wearing them. The judge dismissed the claims against eyewear manufacturer Luxottica, finding that the groups bringing them had not made a sufficient case.If Meta fails to comply, it faces penalties of €100,000 EUR a day starting January 18, 2027, capped at €10 million EUR. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "7da1b0e530c1d7c1",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label",
+      "url": "https://hypebeast.com/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look",
+      "publishedAt": "2026-12-24T11:20:48.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label Summary Paris Saint-Germain’s latest Nike Air Force 1 Low has surfaced in “Midnight Navy”The design works the Eiffel Tower into the tongue label, lace hardware and insolesA January 27 release has been reported, but Nike has not announced a date or price Name: Paris Saint-Germain x Nike Air Force 1 Low “Midnight Navy”Colorway: Midnight Navy/Iron Grey/Metallic SilverSKU: JA7533-400MSRP: $125 USD (reported)Release Date: January 27, 2027 (reported)Paris Saint-Germain has slipped a Paris landmark into the lettering on Nike’s Air Force 1 Low. On the tongue of the newly surfaced “Midnight Navy” pair, a tiny Eiffel Tower stands in for the “A” in “Air Force 1.”From the side, the club’s influence is harder to spot. A tonal Swoosh nearly disappears against the deep blue upper, with a red eyelet just below the grey lining. A second tower sits on the metallic lace plate, while the insoles carry a repeating pattern of the monument.The most overt reference is on the back. A circular Paris crest sits on each heel above the word “AIR” embroidered in red.Sneaker Market reports a January 27, 2027 release at $125 USD. Nike and PSG have yet to confirm those details publicly. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a4d219aea2a9c6e0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Supreme’s Kodak Super 8 Camera Carries a Reported $6,998 USD Price Tag",
+      "url": "https://hypebeast.com/2026/12/supreme-kodak-super-8-camera-fw26-price-release-info",
+      "publishedAt": "2026-12-24T11:01:00.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Supreme’s Kodak Super 8 Camera Carries a Reported $6,998 USD Price Tag Summary Supreme has previewed a white Kodak Super 8 camera for Fall/Winter 2026The kit includes a 6mm lens, a cartridge of black-and-white film and a Pelican caseSupreme Drop List puts the US retail price at $6,998 USD for December 24 A 50-foot cartridge gives you about three minutes of shooting time with Supreme and Kodak’s new camera. The New York label has released a short featuring Jim Jarmusch shot on the white box-logo camera.First seen in Supreme’s Fall/Winter 2026 preview, the white camera carries a red box logo on its side. Flip out the four-inch LCD screen and it looks a little like a digital camcorder. The screen is a viewfinder, though. The camera records sound to an SD card while the pictures go onto film that still needs to be developed.The Kodak Super 8 comes with a 6mm f/1.2 lens that can be swapped for other C-mount lenses. Supreme’s kit also includes a Pelican hard case and a cartridge of Kodak Tri-X 7266, a black-and-white reversal film that produces a positive image ready to project after processing.Supreme Drop List puts the US retail price at $6,998 USD for the December 24 drop. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a6c710e2169e8d67",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share",
+      "url": "https://hypebeast.com/2026/12/arnault-family-christian-dior-426-euro-tender-offer-lvmh",
+      "publishedAt": "2026-12-24T11:00:17.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Arnault Family Prices Christian Dior SE Tender Offer at €426 a Share Summary The Arnault family has set a price of €426 per share for the Christian Dior SE stock it does not ownThe proposed offer would not force minority shareholders to sellShareholders will vote on a change to the holding company’s legal structure on December 30 Bernard Arnault’s family has put a price on the last piece of Christian Dior SE it doesn’t own. The family plans to offer €426 in cash per share to minority investors in the holding company through which it controls LVMH.The shares represent about 2.44% of Christian Dior SE, putting the proposed purchase at roughly €1.63 billion if every remaining shareholder sells, according to WWD. The proposal concerns the ownership of LVMH, not the Dior fashion house itself, which LVMH acquired in 2017.Investors who turn down the offer can keep their shares. In its December 23 announcement, Christian Dior SE said the family would not force a buyout of the remaining stock. The price represents 95% of the company’s estimated net asset value, calculated using a one-month average of LVMH’s share price.On December 30, shareholders will vote on whether to convert Christian Dior SE into a limited joint-stock partnership. If approved, the family plans to file the offer with France’s financial markets regulator in January. Subject to regulatory clearance, the offer could open in the first quarter of 2027. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "10927dfc420a0e8e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "ICEHOTEL 37 Transforms 950 Tons of Swedish River Ice Into an Inhabitable Art Exhibition",
+      "url": "https://hypebeast.com/2026/12/icehotel-37-opens-in-jukkasjarvi-with-12-art-suites",
+      "publishedAt": "2026-12-24T08:50:32.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "ICEHOTEL 37 Transforms 950 Tons of Swedish River Ice Into an Inhabitable Art Exhibition Summary ICEHOTEL 37 officially opened on December 11, 2026, in Jukkasjärvi, Sweden , introducing a seasonal structure available from December 2026 through April 2027.The winter hotel was constructed using approximately 950 metric tons of ice harvested from the nearby Torne River. Creative director Luca Roncoroni led 31 artists from 14 countries to design 12 art suites, a main hall and a ceremony hall ICEHOTEL 37 officially opened earlier this month in Jukkasjärvi, Sweden, transforming approximately 950 metric tons of ice harvested from the nearby Torne River into a seasonal winter hotel. Under the vision of creative director Luca Roncoroni, the expansive frozen structure brings together the collaborative work of 31 artists from 14 countries. The temporary destination features a main hall, a ceremony hall, two side hall art projects, standard ice rooms and 12 bespoke art suites, all available from December 2026 through April 2027 before the entire structure naturally melts.The layout functions as an inhabitable art installation, anchored by a main hall named LACUNA. Created by artists Ilka Raupach and Caroline Raupach, LACUNA features standing ice blocks that intentionally echo the building's distinct rounded arch. From there, guests can explore the Ceremony Hall, titled Tying the Knot, which was designed by Wouter Biegelaar and Viktor Tsarski. Among the 12 art suites, designers Milosz Matelski and Thomasz Czajkowski created a room titled The Other Side. This specific suite is defined by a dark entrance that gives way to an illuminated passage, culminating in a wall intricately carved with thousands of perforations. Designers Edmund Chan and Tan Taitien created The Cold Descent suite to resemble a cold, blue swimming pool. Additional installations carved into the winter art suites include Beneath Your Feet, crafted by Iñaki Olabarri and Ainhoa Ruiz Zumalabe, alongside Death Becomes Life by Cat McGurk and Niki McKenzie.Sleeping inside ICEHOTEL 37 requires careful thermal management, as the winter art suites are fitted with curtains rather than traditional doors and remain consistently at around 23 degrees Fahrenheit. To withstand the freezing environment, guests sleeping in the ice rooms receive sleeping bags specifically rated for lower temperatures. The hotel centralizes its essential amenities, including bathrooms, showers, a sauna and secure storage, in the adjacent, "
+    },
+    {
+      "id": "b1ee3707497759eb",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Gives the Moon Shoe a Full “Reflective” Makeover",
+      "url": "https://hypebeast.com/2026/12/nike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info",
+      "publishedAt": "2026-12-24T08:46:15.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Nike Gives the Moon Shoe a Full “Reflective” Makeover Name: Nike Moon Shoe “Reflective”Colorway: Metallic Silver/Grey Fog/Challenge Red/Metallic SilverSKU: IX4828-001MSRP: TBCRelease Date: 2027Where to Buy: NikeNike is giving one of its earliest designs a futuristic finish with the Moon Shoe in a \"Reflective\" treatment. The silhouette was first created in the early '70s as Nike's first independently made sneaker. It never got a retail release and served as a prototype for the waffle shoes Nike built over the next few years. Nike later revived it through several Jacquemus collaborations and since then, the Moon shoe has been added to the Swoosh's mainline roster.The latest iteration keeps the slim, low-profile racing shape and its most recognizable feature, a grid of square, cleat-like studs underneath, while covering the upper in a grayish, \"Metallic Silver\" leather with a reflective coat. In daylight, the silver has a soft, brushed-like sheen. Under flash, the whole upper glows a bright, icy white, highlighting the perforated toe, the tonal Swoosh and the outlined panel stitching.Red accents break up the palette. The outsole is \"Grey Fog,\" and \"Challenge Red\" appears on the laces, tongue tag, and insoles. The bright red laces stand out sharply against the metallic upper, and the tongue tag carries a vintage-style Nike script logo with a Swoosh, echoed by the red script \"nike\" printed on the insoles. At the back, the heel tab flares outward in a small lip, while the cloudy, semi-translucent sole wraps up around the toe and heel.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "68936596170aa215",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Outrun Everyone on the Block With Sega’s Officially Licensed Metal Sonic High-Tops",
+      "url": "https://hypebeast.com/2026/12/sonic-the-hedgehog-metal-sonic-sneakers-release-info",
+      "publishedAt": "2026-12-24T08:15:43.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Outrun Everyone on the Block With Sega’s Officially Licensed Metal Sonic High-Tops Name: Sonic the Hedgehog: Metal Sonic SneakersColorway: Black/Blue/Red/WhiteSKU: TBCMSRP: $75 USDRelease Date: Available NowWhere to Buy: SEGA ShopSonic the Hedgehog has defined gaming culture for decades, yet his sharpest rival finally claims the spotlight. Officially licensed by SEGA, the Metal Sonic Sneakers channel the cheeky, unstoppable attitude of the iconic robot into a bold high-top silhouette.The design centers on a 100% polyester canvas upper finished with vivid artwork celebrating the metallic nemesis. A faux leather toe cap sharpens the profile with extra edge, while crisp white laces tie the lace-up front together for a classic sneaker aesthetic.Performance details keep the shoe ready for constant motion. An EVA rubber outsole delivers reliable footing from game night to the daily grind. Inside, a padded collar and a removable insole ensure lasting comfort with every step.Ranging from Men’s 5 to 13 and Women’s 6.5 to 14.5, the Metal Sonic Sneakers offer broad sizing for collectors and casual wearers alike. View this post on InstagramA post shared by SEGA Shop (@thesegashop) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "4602ddbc7ad76083",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Bugatti Channels Century-Old Prestige Into the One-of-One W16 Mistral Royale",
+      "url": "https://hypebeast.com/2026/12/bugatti-w16-mistral-royale-release-info",
+      "publishedAt": "2026-12-24T07:52:39.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Bugatti Channels Century-Old Prestige Into the One-of-One W16 Mistral Royale Summary Bugatti unveils the bespoke W16 Mistral Royale, honoring the Type 41 Royale.Argent Silver and Blue Royale Carbon tones pair with custom Bleu Roi leather.Beneath the coachwork, a quad-turbocharged W16 engine delivers 1,578 horsepower. Nearly a century after Ettore Bugatti redefined automotive opulence, the French marque honors that legacy with a bespoke commission. Crafted through Bugatti Sur Mesure, the one-of-one W16 Mistral Royale began inside Molsheim's historic Remise Nord. There, a client discovered the Type 41 Royale Binder Coupé de Ville and set out to translate its regal spirit onto the modern roadster.Adapting the icon's two-tone silhouette for the Mistral's sculpted body required sharp artistry. Designers paired Argent Silver paint with Blue Royale Carbon along the front splitter, rocker panels, and rear diffuser. Subtle red accents trace the lower front edge and wheels, recalling the Binder coupé's red-painted chassis. On the aluminum engine cover trim, Rembrandt Bugatti's Dancing Elephant mascot returns in Royal Blue. Inside, obsessive craftsmanship shapes every surface. Matching the aged blue presentation case of a Bugatti Chiron book, artisans created a custom leather shade named Bleu Roi. White woven leather textures the doors and transmission tunnel, complemented by a heritage-inspired wooden gear selector. Milled aluminum knee pads and a carbon armrest insert also showcase the Binder coupé silhouette. Beneath the tailored coachwork sits the 8.0-liter quad-turbocharged W16 engine, producing 1,578 horsepower as the crowning achievement of two decades of Bugatti engineering. Just as the original Royale defied convention with its immense straight-eight engine, this roadster carries that fearless ambition into a new era. Rather than simply echoing history, the W16 Mistral Royale proves that true automotive royalty never stands still. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a043e63044f3ec1e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "HOKA Outfits the Speedgoat 7 GTX in Monochromatic “Asteroid/Galactic Grey”",
+      "url": "https://hypebeast.com/2026/12/hoka-speedgoat-7-gtx-asteroid-galactic-grey-gore-tex-1176674-adgl-official-images-release-info",
+      "publishedAt": "2026-12-24T07:45:13.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "HOKA Outfits the Speedgoat 7 GTX in Monochromatic “Asteroid/Galactic Grey” Name: HOKA SPEEDGOAT 7 GTX “Asteroid/Galactic Grey”Colorway: Asteroid/Galactic GreySKU: 1176674-ADGLMSRP: $180 USDRelease Date: Available NowWhere to Buy: HOKAHOKA has released a weatherproof version of its trail favorite with the Speedgoat 7 GTX \"Asteroid/Galactic Grey.\"The colorway sticks to stormy, layered greys. A charcoal \"HOKA\" wordmark spans the lateral side, the chunky midsole has a slightly lighter mid-grey sculpted sidewall, and the outsole drops to near-black lugs. Underneath, the shoe keeps the springy midsole, matching the Speedgoat 7, along with a high-durability trail outsole. A yellow-orange Vibram badge on the outsole supplies the only real hit of color.Other branding includes a GORE-TEX tag on the lateral quarter, a CORDURA tag on the medial side, a tonal HOKA logo debossed into the medial midsole, a molded goat-head emblem on the heel counter, and a white HOKA logo on the black insoles.Built to tackle harsh, wet conditions without sacrificing pace, the silhouette pairs a waterproof GORE-TEX Invisible Fit membrane with rugged 100% recycled Cordura® textile across the upper, highlighted in product imagery by a crisp, light-grey ripstop grid wrapping the forefoot and lateral toe box. Smooth matte synthetic overlays reinforce the toe guard and form angular, jagged supports curving diagonally toward the eyestays, balancing rugged durability with a streamlined tonal shift across charcoal and slate-grey panels.Completing the technical build, a stretchy dynamic vamp and dual-gusseted lay-flat tongue enhance forefoot fit and keep debris out, joined by a glove-friendly dark grey toggle quick-lace system, gaiter integration and 360-degree reflective detailing.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "ed3da82b5b6aebe5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "It's \"23:00 JST\" Somewhere: Jordan Brand Rolls Out a Tokyo-Inspired Retro Pack",
+      "url": "https://hypebeast.com/2026/12/2300-jst-jordan-brand-tokyo-retro-pack-air-jordan-1-low-og-air-jordan-12-ja8559-010-ja8562-010-release-info",
+      "publishedAt": "2026-12-24T07:44:45.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "It's \"23:00 JST\" Somewhere: Jordan Brand Rolls Out a Tokyo-Inspired Retro Pack Name: Air Jordan “23:00 JST” PackColorway: Black/Medium Ash, Black/Varsity RedSKU: JA8559-010, JA8562-010MSRP: ¥23,650 - ¥34,100 JPY (approx. $146 - $211 USD)Release Date: January 9, 2027Where to Buy: Nike SNKRSJordan Brand is hitting the streets after dark with the \"23:00 JST\" collection, a full footwear and apparel capsule inspired by Tokyo's night scene and car culture. Named after Japan Standard Time, the release captures the atmosphere of oil-scented garages, underground parking lots, and midnight street runs through a unified palette of black and red.Leading the footwear drop are the Air Jordan 1 Low OG and the Air Jordan 12, both constructed in rich black leather with crisp stitching and signature \"23:00\" detailing. On the Air Jordan 1 Low OG, the design draws from customized car interiors with precise panel stitching and a dimensional Swoosh. Meanwhile, the Air Jordan 12's stitch lines nod to the craftsmanship of steering wheels and bucket seats, paired with insoles modeled after racing circuits and expressway lane markings.On the apparel side, the collection extends the black-and-red motif across Tokyo skyline graphics, automotive motifs, and \"23:00\" branding. Anchored by a chore jacket inspired by garage workwear, the range also includes a flight varsity jacket, a fleece crew, and a long-sleeve T-shirt.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops.&nbsp;View this post on Instagram&nbsp;A post shared by Nike Tokyo (@niketokyo) Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f79fa295b51190a7",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Tokyo-III Hits the Track as 'Evangelion' Enters 'Sonic Racing: CrossWorlds'",
+      "url": "https://hypebeast.com/2026/12/sonic-racing-crossworlds-x-evangelion-dlc-release-info",
+      "publishedAt": "2026-12-24T07:39:29.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Tokyo-III Hits the Track as 'Evangelion' Enters 'Sonic Racing: CrossWorlds' Summary Sonic Team unveils an Evangelion crossover for Sonic Racing: CrossWorlds .It adds Rei, Asuka, EVA Machines, and a Tokyo-III course.The DLC launches January 12, 2027. SEGA is officially bringing EVANGELION to Sonic Racing: CrossWorlds. Framed like a classic episode preview narrated by Kotono Mitsuishi as Misato Katsuragi, the trailer opens on red emergency hexagons and hazard stripes before signaling Pattern Blue.Visually, the DLC captures Tokyo-III at peak alert. A giant purple-and-green mech rises from an underground hatch as Sonic bursts through a rainbow portal in a matching ride. Nearby, Amy and Knuckles tear down city streets beneath a hovering blue geometric Angel and a pink beam slicing across the sky.That urgency translates directly onto the asphalt. Rei Ayanami and Asuka Shikinami Langley join the roster, running wheel to wheel in sleek EVA Machines along banked tracks dotted with golden rings. Slated for January 12, 2027, the EVANGELION Pack lands as upcoming DLC for Sonic Racing: CrossWorlds, with pricing yet to be announced. Read more at Hypebeast"
+    },
+    {
+      "id": "72d6f3c832313185",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Retroid Unveils the Pocket Flip 3 Clamshell Android Handheld in Four Nostalgic Colorways",
+      "url": "https://hypebeast.com/2026/12/retroid-retroid-pocket-flip-3-reveal-info",
+      "publishedAt": "2026-12-24T07:24:36.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "Retroid Unveils the Pocket Flip 3 Clamshell Android Handheld in Four Nostalgic Colorways Summary Retroid unveiled the Pocket Flip 3, a single-screen Android clamshell handheld featuring a raised lid edge and protruding central hinge.The lower deck houses high-positioned dual analog sticks, a D-pad, ABXY buttons, and L1/L2/M1/M2 shoulder inputs.Launching in black, light gray, purple, and yellow-and-blue. Retroid officially revealed the design and four colorways of the upcoming Retroid Pocket Flip 3, a clamshell-style Android gaming handheld. While the brand showcased the physical hardware in detail, Retroid has not yet revealed the Retroid Pocket Flip 3 release date, US price, processor, or screen specifications. The device features a rounded exterior shell built with a raised edge around the lid, alongside subtle branding located on the top surface. To bridge the top and bottom sections, the handheld utilizes a short central hinge that remains visibly protruding from the back of the shell when the device is closed.The clamshell design directly taps into nostalgia for the Nintendo DS era of portable gaming, providing users with that tactile closing ritual while practically protecting the screen and controls between gaming sessions. Opening the handheld reveals a single screen located on the upper half of the clamshell, fundamentally differing from the dual-screen Retroid Pocket Duo. Because the top half is used solely for the display, the lower half of the handheld is dedicated entirely to physical controls, which are safely tucked underneath the screen when the lid is closed. For context on potential hardware, the previous-generation Pocket Flip 2 included a 5.5-inch 1080p AMOLED display.The control layout on the lower half features two analog sticks positioned on the high side of the deck, with a D-pad and ABXY face buttons located beneath them. For expanded input options, the left shoulder of the device features L1, L2 and an extra M1 button, while a dedicated M2 button sits on the opposite side.Retroid revealed four distinct finishes for the Retroid Pocket Flip 3: black, light gray, purple and a vibrant yellow-and-blue combination. The light-gray model is styled with colorful face buttons reminiscent of 16-bit hardware. Although the purple model closely resembles the GameCube and the yellow-and-blue model strongly evokes Pokémon aesthetics, Retroid has not identified these colorways as official Nintendo collaborations. Click here to view full gallery at"
+    },
+    {
+      "id": "b976ce83d03040f8",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "New Arrivals From HBX: Unlikely",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-unlikely-4",
+      "publishedAt": "2026-12-24T07:19:08.000Z",
+      "collectedAt": "2026-12-24T18:31:45.685Z",
+      "text": "New Arrivals From HBX: Unlikely Brand Information: Tokyo-based menswear label founded in 2023 by Shinsuke Nakada, the former creative director of BEAMS and current DAIWA PIER39 creative director. Unlikely puts a spin on American tradition and Ivy League archives, blending deconstructed workwear with oversized silhouettes, playful details, worn-in vibes, effortless layering, and versatile motifs that suit everyday wear.Price Range: $155.00 USD - $815.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
     }
   ]
 }

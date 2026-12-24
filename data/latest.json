@@ -1,21 +1,21 @@
 {
   "run": {
-    "id": "2026-12-23",
+    "id": "2026-12-24",
     "mode": "live",
-    "displayDate": "DEC 23, 2026, 01:51 PM EST",
-    "generatedAt": "2026-12-23T18:51:49.975Z",
-    "itemsCollected": 57,
+    "displayDate": "DEC 24, 2026, 01:31 PM EST",
+    "generatedAt": "2026-12-24T18:31:46.945Z",
+    "itemsCollected": 41,
     "sourcesRead": 3,
     "sourceResults": [
       {
         "source": "Vogue",
         "status": "ok",
-        "count": 29
+        "count": 30
       },
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 11
+        "count": 4
       },
       {
         "source": "Hypebeast",
@@ -50,13 +50,13 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 31,
-      "confidence": 27,
+      "score": 32,
+      "confidence": 26,
       "youthRelevance": 49,
-      "direction": "down",
+      "direction": "flat",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 3 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · -33% seven-day velocity",
+      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
           "title": "POP MART Turns Sonic and Shadow Into Plush Bag Charms",
@@ -89,14 +89,14 @@
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "2 mentions this week versus 3 in the prior seven-day window."
+    "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
     "title": "Narrow technical footwear moves outward",
     "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1223",
+    "code": "AUTO 1224",
     "name": "Narrow technical footwear",
     "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [

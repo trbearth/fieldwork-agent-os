@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-23",
+    "id": "social-2026-12-24",
     "mode": "live",
-    "generatedAt": "2026-12-23T18:52:01.653Z",
-    "postsCollected": 17,
+    "generatedAt": "2026-12-24T18:31:57.000Z",
+    "postsCollected": 22,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -71,13 +71,45 @@
           "network": "Mastodon"
         }
       ]
+    },
+    {
+      "id": "washed-tailoring",
+      "name": "Washed tailoring",
+      "stage": "emerging",
+      "score": 39,
+      "confidence": 50,
+      "youthRelevance": 50,
+      "velocity": 400,
+      "evidence": "5 public posts · 1 network · 7-day comparison",
+      "citations": [
+        {
+          "title": "Men’s Slim Fit Three Piece Suit – JF-0760 https:// novawholesale.store/product/me ns-slim-fit-three-",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117841603687351559",
+          "network": "Mastodon"
+        },
+        {
+          "title": "Men’s Herringbone Suit Jacket – JF-0765 https:// novawholesale.store/product/me ns-herringbone-suit-",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117841367087472854",
+          "network": "Mastodon"
+        },
+        {
+          "title": "Men’s Business Casual Suit – JF-0771 https:// novawholesale.store/product/me ns-business-casual-suit",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117841129819995990",
+          "network": "Mastodon"
+        },
+        {
+          "title": "Men’s Long Sleeve Business Suit Jacket – JF-0772 https:// novawholesale.store/product/me ns-long-sle",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117840894676107076",
+          "network": "Mastodon"
+        }
+      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "17 observations"
+      "reason": "22 observations"
     },
     {
       "id": "bluesky",
