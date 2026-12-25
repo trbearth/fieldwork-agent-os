@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-24
+# Fieldwork Daily Signal — 2026-12-25
 
 Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
@@ -24,11 +24,11 @@ Decorated basics is appearing across 1 independent public source.
 
 ## 3. Quiet performance
 
-**emerging · score 26 · confidence 21% · youth 54%**
+**emerging · score 27 · confidence 20% · youth 54%**
 
 Quiet performance is appearing across 1 independent public source.
 
-1 observation · 1 independent source · -50% seven-day velocity
+1 observation · 1 independent source · +0% seven-day velocity
 
 - [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
 

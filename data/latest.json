@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-24",
+    "id": "2026-12-25",
     "mode": "live",
-    "displayDate": "DEC 24, 2026, 01:31 PM EST",
-    "generatedAt": "2026-12-24T18:31:46.945Z",
-    "itemsCollected": 41,
+    "displayDate": "DEC 25, 2026, 01:33 PM EST",
+    "generatedAt": "2026-12-25T18:33:44.622Z",
+    "itemsCollected": 34,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 4
+        "count": 5
       },
       {
         "source": "Hypebeast",
@@ -70,13 +70,13 @@
       "id": "quiet-performance",
       "name": "Quiet performance",
       "stage": "emerging",
-      "score": 26,
-      "confidence": 21,
+      "score": 27,
+      "confidence": 20,
       "youthRelevance": 54,
-      "direction": "down",
+      "direction": "flat",
       "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 2 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · -50% seven-day velocity",
+      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
           "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
@@ -96,7 +96,7 @@
     "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1224",
+    "code": "AUTO 1225",
     "name": "Narrow technical footwear",
     "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [

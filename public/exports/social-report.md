@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-24
+# Fieldwork Public Pulse — 2026-12-25
 
 ## 1. Quiet performance
 
@@ -22,20 +22,9 @@
 - [Thrift haul 🛍 Found gorgeous chiffon scarves for just 215 UAH (~$5.20)! All will be turned into fab](https://mastodon.social/@moreniia_tys/115005103080334408) — Mastodon
 - [Ready to make senior year unforgettable? From bold lettering and painted florals to rhinestones and ](https://mastodon.social/@latestfits/117296676441966574) — Mastodon
 
-## 3. Washed tailoring
-
-**emerging · score 39 · confidence 50% · youth 50%**
-
-5 public posts · 1 network · 7-day comparison
-
-- [Men’s Slim Fit Three Piece Suit – JF-0760 https:// novawholesale.store/product/me ns-slim-fit-three-](https://mastodon.social/@NovaB2BMarketplace/117841603687351559) — Mastodon
-- [Men’s Herringbone Suit Jacket – JF-0765 https:// novawholesale.store/product/me ns-herringbone-suit-](https://mastodon.social/@NovaB2BMarketplace/117841367087472854) — Mastodon
-- [Men’s Business Casual Suit – JF-0771 https:// novawholesale.store/product/me ns-business-casual-suit](https://mastodon.social/@NovaB2BMarketplace/117841129819995990) — Mastodon
-- [Men’s Long Sleeve Business Suit Jacket – JF-0772 https:// novawholesale.store/product/me ns-long-sle](https://mastodon.social/@NovaB2BMarketplace/117840894676107076) — Mastodon
-
 ## Network status
 
-- **mastodon:** ready — 22 observations
+- **mastodon:** ready — 17 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.
