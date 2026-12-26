@@ -5412,328 +5412,51 @@
           "stage": "emerging"
         }
       ]
+    },
+    {
+      "id": "2026-12-26",
+      "mode": "live",
+      "displayDate": "DEC 26, 2026, 12:32 PM EST",
+      "generatedAt": "2026-12-26T17:32:12.761Z",
+      "itemsCollected": 28,
+      "sourcesRead": 3,
+      "sourceResults": [
+        {
+          "source": "Vogue",
+          "status": "ok",
+          "count": 30
+        },
+        {
+          "source": "Highsnobiety",
+          "status": "ok",
+          "count": 3
+        },
+        {
+          "source": "Hypebeast",
+          "status": "ok",
+          "count": 20
+        }
+      ],
+      "signalScores": [
+        {
+          "id": "narrow-technical-footwear",
+          "score": 27,
+          "stage": "emerging"
+        },
+        {
+          "id": "quiet-performance",
+          "score": 27,
+          "stage": "emerging"
+        },
+        {
+          "id": "decorated-basics",
+          "score": 26,
+          "stage": "emerging"
+        }
+      ]
     }
   ],
   "items": [
-    {
-      "id": "7c0c33ad59a9e7e5",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "HUI Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/hui",
-      "publishedAt": "2026-09-27T16:38:36.000Z",
-      "collectedAt": "2026-09-27T16:43:25.294Z",
-      "text": "HUI Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "1f994a17324295fc",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Gianvito Rossi Marked 20 Years of Fabulous Footwear and a New Rizzoli Tome",
-      "url": "https://www.vogue.com/slideshow/gianvito-rossi-20-anniversary-new-rizzoli-book",
-      "publishedAt": "2026-09-27T14:03:09.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Gianvito Rossi Marked 20 Years of Fabulous Footwear and a New Rizzoli Tome For the brand’s 20th anniversary celebration at Palazzo Serbelloni during Milan Fashion Week, both Naomi Watts and Paloma Elsesser turned up in the Jessica—and told Vogue they were more than happy to spend the evening on their feet."
-    },
-    {
-      "id": "da0b00ddd794eaa0",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Cashmere Headphones and a Punk Rock Performance: Inside Thom Browne and Bose’s Bash at The Lotos Club",
-      "url": "https://www.vogue.com/slideshow/thom-brown-bose-headphones-collaboration-launch",
-      "publishedAt": "2026-09-27T13:12:45.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Cashmere Headphones and a Punk Rock Performance: Inside Thom Browne and Bose’s Bash at The Lotos Club Thom Browne celebrated his Bose launch with an experiential event in the Upper East Side gilded age mansion, featuring a performance by Danish group Iceage."
-    },
-    {
-      "id": "4e6170cbc0112bc6",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Rosalía and Loli Bahia Turn a Paris PDA Into a Couples Style Moment",
-      "url": "https://www.vogue.com/article/rosalia-and-loli-bahia-paris-couple-style",
-      "publishedAt": "2026-09-27T12:19:49.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Rosalía and Loli Bahia Turn a Paris PDA Into a Couples Style Moment The musician and model looked loved up on the streets of Paris, while very much sticking to their own codes of style."
-    },
-    {
-      "id": "88d32b045f02ff03",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "To Celebrate Their Collaboration, Old Navy x Altuzarra Brought Literary Romance to Life at McNally Jackson",
-      "url": "https://www.vogue.com/slideshow/old-navy-altuzarra-launch-party",
-      "publishedAt": "2026-09-27T12:09:23.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "To Celebrate Their Collaboration, Old Navy x Altuzarra Brought Literary Romance to Life at McNally Jackson Inside the Old Navy x Altuzarra launch party with Zac Posen, Joseph Altuzarra, and Alexa Chung at McNally Jackson Books Rockefeller Center."
-    },
-    {
-      "id": "f5540f9137b3c88e",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "From the Archives: Revisiting the Inception of Isaac Mizrahi’s Documentary, Unzipped",
-      "url": "https://www.vogue.com/article/from-the-archives-zippity-do-da",
-      "publishedAt": "2026-09-27T12:00:00.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "From the Archives: Revisiting the Inception of Isaac Mizrahi’s Documentary, Unzipped Unzipped, a delightful documentary about the life and times of Isaac Mizrahi, tells you everything you ever wanted to know about the fashion industry—and then some."
-    },
-    {
-      "id": "c70be4ec30b32589",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Marques'Almeida Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/marques-almeida",
-      "publishedAt": "2026-09-27T16:38:36.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Marques'Almeida Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "bb97f74cd9ffe797",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Exclusive: Gucci Got the Gang Together for a Late Night After-Party",
-      "url": "https://www.vogue.com/slideshow/gucci-after-show-dinner-milan-september-2026",
-      "publishedAt": "2026-09-27T11:06:37.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Exclusive: Gucci Got the Gang Together for a Late Night After-Party Hours after presenting his Spring 2027 show, Demna gathered his crew from the front row and runway for an intimate dinner that began in the courtyard of Il Bolognese over Negronis."
-    },
-    {
-      "id": "25e33414e39d1382",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "The 12 Best Airbnbs in Big Sur for Your West Coast Road Trip",
-      "url": "https://www.vogue.com/article/best-airbnbs-in-big-sur",
-      "publishedAt": "2026-09-27T10:00:00.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "The 12 Best Airbnbs in Big Sur for Your West Coast Road Trip Book one of the best Airbnbs in Big Sur ahead of your trip to the California Coast, from cozy cottages to sprawling residences."
-    },
-    {
-      "id": "37aa107dc6f3997b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "How to Wear the Art Deco Trend for Wedding Guest Dressing",
-      "url": "https://www.vogue.com/article/art-deco-wedding-guest-dress-trend",
-      "publishedAt": "2026-09-27T10:00:00.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "How to Wear the Art Deco Trend for Wedding Guest Dressing Want to incorporate one of fall's biggest trends into your occasionwear wardrobe? Here, we pulled together the best Art Deco dresses for wedding guests, from brands like Ulla Johnson, Bode, and more."
-    },
-    {
-      "id": "34251515592a335b",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Giorgio Armani Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/giorgio-armani",
-      "publishedAt": "2026-09-27T16:38:36.000Z",
-      "collectedAt": "2026-09-27T16:43:25.295Z",
-      "text": "Giorgio Armani Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "9a6bcc6bf7aaaa66",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Olivia Rodrigo’s Melting Dress Revives One of Fashion’s Great Runway Experiments",
-      "url": "https://www.vogue.com/article/olivia-rodrigo-melting-dress-unraveled-tour",
-      "publishedAt": "2026-09-26T21:47:46.000Z",
-      "collectedAt": "2026-09-27T16:43:25.296Z",
-      "text": "Olivia Rodrigo’s Melting Dress Revives One of Fashion’s Great Runway Experiments For the opening night of The Unraveled Tour, Rodrigo enlisted the iconic and innovative designer Hussein Chalayan to make a dress that dissolves under water."
-    },
-    {
-      "id": "7e558377085f96a3",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Philipp Plein Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/philipp-plein",
-      "publishedAt": "2026-09-27T16:38:36.000Z",
-      "collectedAt": "2026-09-27T16:43:25.296Z",
-      "text": "Philipp Plein Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "d962382b74641054",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Beauty Marks: The Best Beauty Looks of the Week",
-      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-september-26",
-      "publishedAt": "2026-09-26T18:43:21.000Z",
-      "collectedAt": "2026-09-27T16:43:25.296Z",
-      "text": "Beauty Marks: The Best Beauty Looks of the Week Fashion month is in full swing, and the best beauty looks of the week nodded to what’s in store: expect 3D nails, skin-forward glam, and blush, blush, blush!"
-    },
-    {
-      "id": "abeefba9ed1006e7",
-      "sourceId": "vogue",
-      "sourceName": "Vogue",
-      "sourceWeight": 0.8,
-      "title": "Bottega Veneta Spring 2027 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bottega-veneta",
-      "publishedAt": "2026-09-27T16:38:36.000Z",
-      "collectedAt": "2026-09-27T16:43:25.296Z",
-      "text": "Bottega Veneta Spring 2027 Ready-to-Wear "
-    },
-    {
-      "id": "737649eb19365104",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Salomon's Whimsical GORE-TEX XT-6 Sneaker Is Still Super Sturdy",
-      "url": "https://www.highsnobiety.com/p/salomon-gore-tex-xt-6-sneaker/",
-      "publishedAt": "2026-09-27T14:34:00.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Salomon's Whimsical GORE-TEX XT-6 Sneaker Is Still Super Sturdy OFFSPRING added a level of wearable whimsy to Salomon's GORE-TEX XT-6 sneaker."
-    },
-    {
-      "id": "22156a060a389c6c",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "A Humble Court Classic Becomes the Literal Jewel in the adidas Crown",
-      "url": "https://www.highsnobiety.com/p/adidas-superstar-jewel/",
-      "publishedAt": "2026-09-27T09:15:00.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "A Humble Court Classic Becomes the Literal Jewel in the adidas Crown Tapping into one of the most prevalent hardware trends in the scene right now, the Three Stripes elevates its shell-toe titan with the adidas Superstar Jewel."
-    },
-    {
-      "id": "aca7b363e46b9a85",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Colorful Retro Runner Is Screaming Serious Vintage Track Energy",
-      "url": "https://www.highsnobiety.com/p/nike-acg-ldv-hyper-royal/",
-      "publishedAt": "2026-09-27T05:08:01.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Nike’s Colorful Retro Runner Is Screaming Serious Vintage Track Energy Nike’s ACG LDV returns in a fresh blue and yellow colorway, bringing a retro running silhouette a more unexpected look with pops of color throughout."
-    },
-    {
-      "id": "cb82a3762b24b822",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Vans’ Waterproof Skate Boot Is Winter's Strongest Solider",
-      "url": "https://www.highsnobiety.com/p/vans-sk8-hi-gore-tex-insulated-mte-sneakers/",
-      "publishedAt": "2026-09-26T20:32:53.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Vans’ Waterproof Skate Boot Is Winter's Strongest Solider Vans' SK8-Hi GORE-TEX Insulated MTE \"Autumn Brown\" sneaker-boot can handle winter's worst with stylish ease."
-    },
-    {
-      "id": "526b4672604ba19f",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "This adidas Samba Mary Jane Is Doing the Most (Complimentary)",
-      "url": "https://www.highsnobiety.com/p/ttt-msw-adidas-samba-jane/",
-      "publishedAt": "2026-09-26T20:50:57.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "This adidas Samba Mary Jane Is Doing the Most (Complimentary) TTT MSW remixes the adidas Samba Jane sneaker with a variety of fabrics & prints for an absolutely extra 2026 collaboration."
-    },
-    {
-      "id": "3dabc755b35b658a",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Black Italian Air Max Dress Shoe Is Straight From 2002",
-      "url": "https://www.highsnobiety.com/p/nike-air-max-dolce-black/",
-      "publishedAt": "2026-09-26T20:49:39.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Nike’s Black Italian Air Max Dress Shoe Is Straight From 2002 Nike's dressy Air Max Dolce sneakers lands in the original \"Black/Sport Red\" colorway from 2002 for an upcoming release."
-    },
-    {
-      "id": "e8aa322e536cfe76",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Slick Air Force 1 Boot Is Ready for Alien Combat",
-      "url": "https://www.highsnobiety.com/p/nike-air-force-1-sage-hi-boots/",
-      "publishedAt": "2026-09-26T20:42:24.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Nike’s Slick Air Force 1 Boot Is Ready for Alien Combat Nike's futuristic Air Force 1 Sage Hi boots are back in all-black for the Fall 2026 season. It's ready for battle again."
-    },
-    {
-      "id": "a6f186c8842f6d2d",
-      "sourceId": "highsnobiety",
-      "sourceName": "Highsnobiety",
-      "sourceWeight": 0.9,
-      "title": "Nike’s Best-Looking Hiking Sneaker Brings Cookies & Cream to the Trails",
-      "url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-black-cream/",
-      "publishedAt": "2026-09-26T20:40:34.000Z",
-      "collectedAt": "2026-09-27T16:43:26.736Z",
-      "text": "Nike’s Best-Looking Hiking Sneaker Brings Cookies & Cream to the Trails Nike's ACG Zegama Hike sneaker goes cookies & cream mode with its newest \"Black/Cream II\" colorway. Here's everything on the simple, tasty release."
-    },
-    {
-      "id": "f43c5be3fb6a89a6",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Vincent Cassel Transforms Into Quasimodo for Netflix’s ‘The Hunchback, Soul of Paris’",
-      "url": "https://hypebeast.com/2026/9/netflix-jean-francois-richet-the-hunchback-soul-of-paris-film-first-look-images-release-info",
-      "publishedAt": "2026-09-27T09:00:12.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "Vincent Cassel Transforms Into Quasimodo for Netflix’s ‘The Hunchback, Soul of Paris’ Summary Netflix unveils first-look images of The Hunchback, Soul of Paris .Vincent Cassel leads Jean-François Richet’s 1830-set historical thriller.The film premieres globally on Netflix November 27, 2026. Netflix has unveiled the first-look images for The Hunchback, Soul of Paris, offering an early glimpse at Vincent Cassel’s transformation into the film’s central hunchback figure. The images were first revealed exclusively by Vanity Fair France, introducing the production’s grimy, period-driven vision of 1830s Paris alongside Cassel and fellow cast members Benjamin Voisin, Daphné Patakia and Karim Leklou.Voisin appears as a doctor intent on capturing the protagonist for medical experiments, while Leklou plays the Director of Security leading the pursuit through a city threatened by cholera and political unrest. Rather than leaning into the gothic fantasy or musical elements associated with some previous screen interpretations of Victor Hugo’s The Hunchback of Notre-Dame, the imagery points toward a grounded historical thriller shaped by disease, class tensions and a sustained manhunt.Directed by Jean-François Richet, The Hunchback, Soul of Paris reimagines the life of a man said to have partly inspired Hugo’s Quasimodo, relocating the story to the eve of the July Revolution in 1830 as its protagonist becomes caught between political upheaval, an impossible love and those seeking to experiment on him in pursuit of a cholera cure. The premise draws on archivist Adrian Glew’s theory that Hugo may have encountered a hunchbacked stone carver, though Richet has characterized that connection as a plausible starting point rather than established history. The film reunites Richet with Cassel following Mesrine and The Emperor of Paris, with the wider cast also including Noémie Lvovsky, Sébastien Pouderoux, Eli Nachmani and Alexis Rosenstiehl. Netflix will release The Hunchback, Soul of Paris globally on November 27, 2026. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "844f4782441a9a9f",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Breguet Introduces Anniversary “Quai de L’Horloge” Guilloché Dials Across the Marine Line",
-      "url": "https://hypebeast.com/2026/9/breguet-new-marine-collection-release-info",
-      "publishedAt": "2026-09-27T08:00:47.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "Breguet Introduces Anniversary “Quai de L’Horloge” Guilloché Dials Across the Marine Line Summary Breguet refreshes its Marine 5517 and Marine Chronographe 5527.New versions feature hand-guilloché “Quai de l’Horloge” dials.White gold, rose gold and titanium cases span three-hand and flyback chronograph formats. Breguet has unveiled new iterations of two flagship models within its iconic Marine collection: the Marine 5517 three-hand model and the Marine Chronographe 5527. Anchored in the house's historic appointment in 1815 as Watchmaker to the French Royal Navy under Abraham-Louis Breguet, the updated designs balance maritime heritage with modern luxury. Both models introduce subtle architectural updates, such as repositioning the date window to 6 o'clock to enhance dial symmetry, alongside a gold applique at 12 o'clock and signature maritime details like a wave-shaped crown guard and a seconds hand counterweight shaped like the nautical \"Bravo\" flag.The Marine 5517 keeps the collection at its most streamlined with a 40mm case, three-hand display and date window repositioned to 6 o’clock for greater symmetry. Its gold dial is decorated by hand with Breguet’s “Quai de l’Horloge” guilloché, a motif introduced for the Maison’s 250th anniversary and inspired by both the contours of Paris’ Île de la Cité and Île Saint-Louis and the movement of water. The white-gold edition receives an ice-blue dial, the rose-gold version is rendered in black, and the titanium model adopts blue, with Breguet numerals, “apple” hands and nautical cues including a seconds hand referencing the “Bravo” maritime flag. The 42.3mm Marine Chronographe 5527 develops the same visual language around a flyback chronograph, now using two counters at 3 and 9 o’clock for elapsed minutes and small seconds, alongside the date at 6. Its hand-guilloché dial appears in blue-gradient treatments for the white- and rose-gold models and a grey gradient for titanium.Powering the 5517 is Breguet’s self-winding Calibre 777A, running at 4 Hz with a 55-hour power reserve, while the 5527 uses the automatic Calibre 582QA, pairing its flyback chronograph with a 48-hour reserve. Both watches are water-resistant to 100 meters and expose their movements through sapphire casebacks, where a gold oscillating weight shaped in reference to a ship’s rudder continues the nautical theme.The new models are available through Breguet boutiques and authorized retailers, with prices for the the 5517 ranging from $26,400 USD in"
-    },
-    {
-      "id": "91f9b6312302e3ca",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "BAO Celebrates Mid-Autumn With a Guest Chef-Led Moon Festival Menu",
-      "url": "https://hypebeast.com/2026/9/bao-london-moon-festival-set-menu-info",
-      "publishedAt": "2026-09-27T07:00:37.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "BAO Celebrates Mid-Autumn With a Guest Chef-Led Moon Festival Menu Summary BAO celebrates the Mid-Autumn Festival with a special set menu running through October 25.The menu centers on communal platters and guest-chef BBQ skewers.Highlights include Sacha Wagyu BAO, Xinjiang Lamb, Khao Jee Sticky Rice and Moon Face BAO. BAO is extending its Mid-Autumn Festival celebrations into October with a dedicated Moon Festival Set Menu, following the one-day Moon Market held outside BAO Borough on September 24. Drawing on the festival’s traditions of gathering, abundance and communal dining, the menu will be served at BAO King’s Cross, City, Borough and Marylebone from September 29 through October 25, with generous sharing platters intended to be ordered by the whole table. The seasonal program builds on BAO’s Taiwanese-inspired approach to buns and small plates, which has shaped the London restaurant group since founders Shing Tat Chung, Erchen Chang and Wai Ting Chung opened its first permanent Soho location in 2015.Priced at £35 GBP (approx. $46 USD) per person, the set menu opens with an individual Westholme x BAO Grilled Sacha Wagyu BAO, combining North Australian wagyu striploin marinated in umami-rich shacha sauce with braised shallots and daikon pickle. From there, the meal shifts into a communal platter of guest-chef BBQ skewers created by several of BAO’s industry friends. Mambow’s Abby Lee contributes Malay Chipirones, pairing grilled baby squid with squid ink and kaffir lime curry sauce, while culinary artist Nil Mutluer, also known as Heal Goblin, serves Xinjiang Lamb seasoned with cumin, coriander and chilli. Miga’s Mr Ko adds a Korean BBQ Ribeye skewer with sake and pickled celery, and Singburi’s Sirichai Kularbwong looks to a childhood favorite for his Khao Jee Sticky Rice, coating egg-washed sticky rice cakes with Maggi sauce and finishing them with pork floss. Smacked cucumbers, kimchi and lard soy rice round out the shared spread. Dessert continues the lunar theme with BAO’s Moon Face BAO, a special-edition bun filled with salted egg custard.Several elements of the celebration will also be available separately across all BAO locations from September 29, including the Moon Face BAO for £6 GBP (approx. $8 USD), the Westholme collaboration bun for £7.50 GBP (approx. $10 USD) and a Suntory Toki Apple Highball for £10 GBP (approx. $13 USD), developed around citrus, spice and warming autumn flavors. As BAO co-founder and creative director Erchen Chang not"
-    },
-    {
-      "id": "987fd3616d52bc21",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Ulysse Nardin Gives the Freak [ONE] Blue Enamel and Guilloché Dial Finishes",
-      "url": "https://hypebeast.com/2026/9/ulysse-nardin-freak-one-blue-enamel-freak-one-guilloche-release-info",
-      "publishedAt": "2026-09-27T05:30:36.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "Ulysse Nardin Gives the Freak [ONE] Blue Enamel and Guilloché Dial Finishes Summary Ulysse Nardin expands Freak [ONE] with Blue Enamel and Guilloché editions.Both feature 44mm titanium cases and UN-240 movements.Limited to 99 pieces each, prices start at $80,000 USD. Ulysse Nardin is extending the Freak [ONE] with two limited-edition interpretations that bring traditional decorative crafts into one of the manufacture’s most unconventional mechanical platforms. The Freak [ONE BLUE ENAMEL] and Freak [ONE GUILLOCHÉ] arrive as Ulysse Nardin marks both its 180th anniversary and 25 years since the original Freak debuted in 2001.Of the pair, the Freak [ONE BLUE ENAMEL] places the emphasis on color and métiers d’art. For the first time, the Freak [ONE] is housed in a full 44mm titanium case, framing a white-gold hour disc engraved with a radiating sunray pattern and covered by hand in vivid blue enamel at Ulysse Nardin’s Donzé Cadrans atelier. The enamel is applied in successive layers and fired at approximately 800°C before being polished, creating a saturated surface that accentuates the movement’s rotating flying carousel. By comparison, the Freak [ONE GUILLOCHÉ] adopts a more restrained palette, with its hour disc decorated in a traditional diamond-pattern “maille” motif. The original pattern is created by hand before being transferred to the production discs using the traditional flinqué stamping process, then finished in a sand-toned CVD treatment that contrasts with the light-grey titanium case. The Blue Enamel is paired with a white ballistic-textured rubber strap, while the Guilloché receives a matching grey version.Both watches retain the Freak [ONE]’s UN-240 automatic calibre, whose flying carousel completes one revolution every 60 minutes to indicate the minutes, while the rotating hour disc makes one full turn every 12 hours. Approximately 95% of the movement’s components are designed to move, with its 229-part construction incorporating a silicon oversized balance wheel and hairspring, a DIAMonSIL escapement and Ulysse Nardin’s patented Grinder automatic winding system, delivering a 90-hour power reserve. Time is adjusted through the bidirectional bezel rather than a conventional crown, while the 2026 editions introduce a subtly softened bezel profile inspired by the [Super] Freak.Both models are limited to 99 pieces: the Freak [ONE BLUE ENAMEL] is priced at $89,800 USD, while the Freak [ONE GUILLOCHÉ] retails for $80,000 USD. For more information, v"
-    },
-    {
-      "id": "995f1fadd60448f4",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Margaret Qualley and Sabrina Carpenter Join Tom Holland in Sony Pictures’ Upcoming Fred Astaire Biopic",
-      "url": "https://hypebeast.com/2026/9/margaret-qualley-and-sabrina-carpenter-join-tom-holland-in-sony-pictures-upcoming-fred-astaire-biopic",
-      "publishedAt": "2026-09-27T04:27:07.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "Margaret Qualley and Sabrina Carpenter Join Tom Holland in Sony Pictures’ Upcoming Fred Astaire Biopic Summary Margaret Qualley and Sabrina Carpenter join Tom Holland in Sony’s Fred Astaire biopic.Qualley will play Adele Astaire, while Carpenter portrays Ginger Rogers.Paul King directs the long-developing film, which currently has no release date. Margaret Qualley and Sabrina Carpenter have joined Tom Holland in Sony Pictures’ long-developing Fred Astaire biopic, expanding the project’s central trio of performers. Holland remains set to portray the legendary dancer and actor, while Qualley will play his older sister and original stage partner Adele Astaire, and Carpenter will take on the role of Ginger Rogers, the screen partner with whom Astaire became one of Hollywood’s most enduring musical icons.Before his film career, Fred and Adele built a celebrated act together across Broadway and London’s West End, while his later collaborations with Rogers produced some of the defining dance sequences of Golden Age cinema. The casting also places three performers with extensive dance backgrounds at the center of the film, with Holland having previously starred in Billy Elliot the Musical on the West End.The currently untitled film has been in development for nearly five years, with Holland first revealing his involvement in 2021. Paddington and Wonka filmmaker Paul King is directing from a screenplay co-written with Steven Levenson, adapting Kathleen Riley’s book The Astaires: Fred & Adele. King has indicated that the story will place particular emphasis on Fred’s formative partnership with Adele - whose dancing survives in no known footage - before tracing his emergence as a Hollywood star alongside Rogers. Amy Pascal and Rachel O’Connor are producing through Pascal Pictures, with Holland also producing via his Billy17 banner; Fred Astaire’s daughter Ava Astaire McKenzie is supporting the project, while her son Tyler McKenzie serves as consultant and co-producer. Click here to view full gallery at Hypebeast"
-    },
-    {
-      "id": "54d016fed269b865",
-      "sourceId": "hypebeast",
-      "sourceName": "Hypebeast",
-      "sourceWeight": 0.85,
-      "title": "Vacheron Constantin Introduces a Lighter Shade of Blue to the Overseas",
-      "url": "https://hypebeast.com/2026/9/vacheron-constantin-overseas-perpetual-calendar-ultra-thin-azure-dial-limited-edition-4300v-220g-h119-release-info",
-      "publishedAt": "2026-09-27T02:00:32.000Z",
-      "collectedAt": "2026-09-27T16:43:28.215Z",
-      "text": "Vacheron Constantin Introduces a Lighter Shade of Blue to the Overseas Summary Vacheron Constantin celebrates 30 years of Overseas with a 200-piece perpetual calendar.The 41.5mm white gold watch debuts a lighter azure dial, powered by the ultra-thin Calibre 1120 QP/1, which measures 4.05mm and runs until 2100. Vacheron Constantin is marking the 30th anniversary of its Overseas collection with a new Overseas Perpetual Calendar Ultra-Thin, pairing an 18K white gold case with a newly developed azure dial for the first time. Limited to 200 pieces, the anniversary edition builds on a collection first introduced in 1996 as the successor to the Maison’s sport-chic 222, before evolving through subsequent generations in 2004 and 2016. The current Overseas design retains signatures including its Maltese cross-inspired notched bezel and integrated bracelet, while its tool-free interchangeable strap system reinforces the collection’s longstanding emphasis on travel and versatility.Spotlighted at the heart of its dial is a lighter interpretation of Vacheron Constantin’s signature blue. Described as less intense and less saturated than the azure tone first introduced to the collection in 2016, the lacquered dial shifts in appearance according to the light and is paired with a matching blue moon-phase display. White gold hands, markers and calendar indications add contrast without disrupting the monochromatic composition, while blue Super-LumiNova accents aid nighttime legibility. The 41.5mm white gold case measures just 8.1mm thick, and arrives on an integrated white gold bracelet alongside interchangeable white and denim-blue rubber straps, all of which can be changed without tools.Powering the watch is the Maison's self-winding Calibre 1120 QP/1, an ultra-thin 4.05mm movement comprising 276 components and offering approximately 40 hours of power reserve. Its perpetual calendar tracks the date, day, month and leap-year cycle alongside moon phases, automatically accounting for differing month lengths and leap years without requiring correction until 2100. Visible through the sapphire caseback, the Geneva Seal-certified movement features Côtes de Genève, bevelling, perlage and satin-finishing, complemented by a 22K gold rotor engraved with the Overseas compass rose.Priced at $132,000 USD, the new Overseas Perpetual Calendar Ultra-Thin Azure Dial is limited to 200 examples. For more information regarding its availability, head over to Vacheron Constantin's official websit"
-    },
     {
       "id": "d70db4871808506a",
       "sourceId": "vogue",
@@ -47896,6 +47619,314 @@
       "publishedAt": "2026-12-25T02:15:51.000Z",
       "collectedAt": "2026-12-25T18:33:43.367Z",
       "text": "New York Knicks Sign Karl-Anthony Towns to Four-Year, $220 Million USD Extension Summary Karl-Anthony Towns has agreed to a four-year, $220 million USD contract extension with the New York Knicks on Christmas EveTaking about $50 million USD less than the maximum gives the franchise financial flexibility moving forward and takes a potential trade off the tableThe NBA rebounding leader has opened the season with 28 consecutive double-doubles while averaging 21.4 points, 13.5 rebounds, and 4.1 assists The New York Knicks have locked up Karl-Anthony Towns with a four-year, $220 million USD contract extension, putting uncertainty over his future with the franchise to rest on Christmas Eve. Towns' agent, Jessica Holtz of CAA, told ESPN's Shams Charania of the agreement on Thursday after sources indicated contract talks had seen no movement until the past day or so.Towns agreed to about $50 million USD less than the maximum to give New York financial flexibility moving forward, taking a potential trade in the coming weeks off the table ahead of his $62 million USD player option for next season. Both sides entered the campaign at a stalemate after the team refused to budge from its offer and publicly halted talks, with owner James Dolan's repeated stance against exceeding the second apron appearing to be a sticking point. Expecting an offseason resolution, Towns recently told ESPN that \"the summer will be the summer.\"While the 15-15 Knicks have lost nine of their past 12 games entering a Christmas Day matchup against the San Antonio Spurs at Madison Square Garden, Towns has remained their most consistent player—averaging 21.4 points, an NBA-leading 13.5 rebounds, and 4.1 assists on 56% shooting from the field and 38% from 3-point range. His 28 straight double-doubles to open the season sit six shy of Bill Walton's 1976-77 record. Securing Towns could go a long way toward stabilizing New York, though Jalen Brunson continues dealing with the effects of wrist surgery and Josh Hart faces contract uncertainty with a team option for next season. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "177010bb691f49d0",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Ring In 2027 With A Champagne Manicure",
+      "url": "https://www.vogue.com/article/champagne-manicure",
+      "publishedAt": "2026-12-26T13:30:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.447Z",
+      "text": "Ring In 2027 With A Champagne Manicure For your final manicure of 2026, take inspiration from the drink that symbolizes celebration."
+    },
+    {
+      "id": "cf1e946a8dbef1df",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Is Your Hair Thinning—or Are You Just Losing More of It?",
+      "url": "https://www.vogue.com/article/hair-thinning-or-hair-loss",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "Is Your Hair Thinning—or Are You Just Losing More of It? What's the difference between hair loss and thinning hair? Experts explain the root causes, from aging and stress to hormones."
+    },
+    {
+      "id": "7a8c1789b0f3cc22",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "How Much to Spend on a Wedding Gift, According to Experts",
+      "url": "https://www.vogue.com/article/weddings-wedding-gift-buying-spending-giving-rules",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "How Much to Spend on a Wedding Gift, According to Experts Wondering how much to spend on a wedding gift? Before you start shopping find out the proper wedding gift amount based on various scenarios and budgets."
+    },
+    {
+      "id": "9016024ec0233e3f",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+      "url": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit How to be the brightest star in the room this NYE? Wear something that glitters."
+    },
+    {
+      "id": "6b04ec7166b56389",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "30+ Best After Christmas Sales of 2026 to Shop Right Now",
+      "url": "https://www.vogue.com/article/after-christmas-sales-2026",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "30+ Best After Christmas Sales of 2026 to Shop Right Now Looking for the best after Christmas sales? With discounts up to 70% off, we curated the best fashion sales—from Net-a-Porter to Nordstrom, Shopbop, and more."
+    },
+    {
+      "id": "25163f7cd6f50d9d",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Atelier Versace Fall 1995 Couture",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
+      "publishedAt": "2026-12-26T17:31:25.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "Atelier Versace Fall 1995 Couture "
+    },
+    {
+      "id": "2d40af0f84d5365e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "27 Heavenly Old Images of Stage and Screen Icon Judi Dench",
+      "url": "https://www.vogue.com/slideshow/judi-dench-heavenly-old-images",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "27 Heavenly Old Images of Stage and Screen Icon Judi Dench Her pixie crop has been almost as permanent a fixture as her trademark twinkle."
+    },
+    {
+      "id": "1bd4f4c9d669ff73",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "The Best TV Shows of 2026, According to Vogue Editors",
+      "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue",
+      "publishedAt": "2026-12-26T06:46:49.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "The Best TV Shows of 2026, According to Vogue Editors From the minting of new favorites to the return—or the swan song—of old faithfuls, we got a little of everything on TV in 2026."
+    },
+    {
+      "id": "92c38914db21410e",
+      "sourceId": "vogue",
+      "sourceName": "Vogue",
+      "sourceWeight": 0.8,
+      "title": "Here’s Your First Look at ‘Bridgerton’ Season 5",
+      "url": "https://www.vogue.com/article/first-look-bridgerton-season-5",
+      "publishedAt": "2026-12-25T19:56:32.000Z",
+      "collectedAt": "2026-12-26T17:32:08.448Z",
+      "text": "Here’s Your First Look at ‘Bridgerton’ Season 5 The next season’s eight glorious, new episodes can’t come soon enough."
+    },
+    {
+      "id": "ed6c1b38c09b17e6",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This Cruella-Coded 95 Hits the Spot",
+      "url": "https://www.highsnobiety.com/p/nike-air-max-95-black-dalmatian/",
+      "publishedAt": "2026-12-26T14:36:01.000Z",
+      "collectedAt": "2026-12-26T17:32:10.108Z",
+      "text": "This Cruella-Coded 95 Hits the Spot Looks like animal prints aren’t going anywhere, as the Nike Air Max 95 WMNS Black Dalmatian is the moodier anchor of a two-pair Spring 2027 drop."
+    },
+    {
+      "id": "cfbfb9d7198ebe1b",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "This Vomero Is Wearing a New CORDURA Winter Coat",
+      "url": "https://www.highsnobiety.com/p/nike-zoom-vomero-5-cordura/",
+      "publishedAt": "2026-12-26T10:00:01.000Z",
+      "collectedAt": "2026-12-26T17:32:10.108Z",
+      "text": "This Vomero Is Wearing a New CORDURA Winter Coat Marking the silhouette’s first CORDURA® build, the Nike Zoom Vomero 5 CORDURA® brings the year to an emphatic close."
+    },
+    {
+      "id": "d2600c14048a2c39",
+      "sourceId": "highsnobiety",
+      "sourceName": "Highsnobiety",
+      "sourceWeight": 0.9,
+      "title": "The Vintage Store With Grails for Everyone, Even Ballhogs",
+      "url": "https://www.highsnobiety.com/p/on-bond-store-interview/",
+      "publishedAt": "2026-12-25T15:27:00.000Z",
+      "collectedAt": "2026-12-26T17:32:10.108Z",
+      "text": "The Vintage Store With Grails for Everyone, Even Ballhogs According to On Bond’s Daniel “Dax” Galak, the problem with archive shopping is that everyone’s trying to be first."
+    },
+    {
+      "id": "9e88f79dc273c8ad",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "New Arrivals From HBX: Human Made",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
+      "publishedAt": "2026-12-26T15:01:49.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "New Arrivals From HBX: Human Made Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics. Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $1,165.00 USDWhere to Buy: Available now on HBX Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "98184ef6462a1a37",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary",
+      "url": "https://hypebeast.com/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date",
+      "publishedAt": "2026-12-26T11:48:51.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary Summary International Gallery BEAMS commissioned ssstein to rework a vintage flight jacket for BEAMS’ 50th anniversaryThe black calfskin jacket features concealed zipper teeth, forward-curving sleeves and suede inside the cuffsIt releases January 2, 2027, in Tokyo and online for ¥187,000 JPY including tax On a vintage leather flight jacket, the first thing to catch the light is often a row of metal teeth running up the front. On ssstein’s version for International Gallery BEAMS, it’s the leather itself.For BEAMS’ 50th anniversary, designer Kiichiro Asakawa concealed the teeth of every zipper on the jacket. With the front fastened all the way up to the wool-blend ribbed collar, the eye follows a single seam down the black calfskin.The sheen comes from a pull-up finish. After tanning and dyeing, the leather is worked with wax and polished. As the sleeves crease and the surface softens with wear, the black takes on a different luster at the folds. Asakawa cut the sleeves to curve slightly forward, following the natural bend of the arm. Turn back a cuff and there’s a strip of suede on the inside.As Hypebeast Japan reports, the ssstein x International Gallery BEAMS Calf Leather Flight Jacket arrives January 2, 2027, at International Gallery BEAMS, BEAMS Roppongi Hills and the BEAMS online store. It comes in black only, in sizes S and M, priced at ¥187,000 JPY including tax. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "94ecde4a51219498",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
+      "url": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
+      "publishedAt": "2026-12-26T11:48:51.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "What Actually Sold at Five Japanese Sneaker Shops in 2026 Summary Nike’s Air Max 95 “Comet” topped men’s sales at atmos, while the Air Jordan 1 Triple Stack led at atmos pinkmita sneakers named its own three-way collaboration with MAGIC STICK and Mizuno as its bestsellerBoth BILLY’S ENT and ABC-MART GRAND STAGE are watching the adidas Stan Smith for 2027 The two sides of Japan’s sneaker market were separated by a few inches of rubber this year. At BILLY’S ENT, a suede adidas Stan Smith cut low enough to pass for a dress shoe was a hit. Over at atmos pink, the best-selling sneaker was an Air Jordan 1 with a triple-stacked platform.The shops were among five retailers that spoke to FASHIONSNAP about what sold in 2026. Each reported on its own customers, so the results tell us more about who shops where than which sneaker sold the most pairs across Japan.For atmos pink, the appeal of the women’s Air Jordan 1 Triple Stack was precisely how hard it was to find another shoe that tall. Customers looking for the extra height often bought a pair on sight. The platform stays flat from heel to toe, making it easier to walk in than its profile suggests. BILLY’S ENT credited the success of its Stan Smith Lo Pro to the opposite quality: the slim shape and suede upper let it slip into outfits that might otherwise call for leather shoes.On the men’s side at atmos, the Nike Air Max 95 Big Bubble Premium “Comet” took the top spot. The store said the original ’90s colorway brought in both longtime collectors and a younger generation discovering the silhouette. At mita sneakers, the shop’s own MAGIC STICK x Mizuno Wave Prophecy LS held onto the lead it had at midyear, pairing a knit upper with Mizuno’s hollowed-out sole. ABC-MART GRAND STAGE’s women’s bestseller was the New Balance U880R, a mesh and suede runner that draws on the 2000s.Asked what comes next, BILLY’S ENT and ABC-MART GRAND STAGE both singled out the Stan Smith for 2027. The team at atmos pink is betting on another year of platforms. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "a9e8a05916e0e454",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+      "url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
+      "publishedAt": "2026-12-26T10:02:38.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe Summary Nike has confirmed a March 12, 2027 global release for the SHAI 002The molded upper takes its shape from work boots, while the lacing system borrows from soccer cleatsCushlon foam sits underfoot with an Air Zoom unit in the forefoot Name: Nike SHAI 002Release Date: March 12, 2027Where to Buy: Nike and select retailersUpdate (December 26, 2026): Shai Gilgeous-Alexander wanted his next basketball shoe to have what he calls “a steel-toe finish.” For the Nike SHAI 002, the Oklahoma City Thunder guard borrowed the rounded toe of a work boot and carried that shape through a one-piece molded upper.On the orange pair pictured above, ridges sweep back from the forefoot and wrap around the heel, where a dark red logo sits just above the outsole. The laces draw on a different kind of boot. An internal ghillie system modeled on the soccer cleats Gilgeous-Alexander wore growing up pulls the upper around the foot. Underneath, Cushlon foam pairs with a forefoot Air Zoom unit.Nike has confirmed a worldwide release on March 12, 2027, rather than the February window initially reported. The announcement did not specify a retail price.Original report (September 18, 2026): Following the Converse SHAI 001, Gilgeous-Alexander’s second signature model was tipped to move to Nike. @brandon1an reported a “Hot Curry/Dark Team Red/Orange Chalk” colorway under style code JU1175-800, with reported pricing of $145 USD for men and $120 USD for grade school sizes. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f823bbe564c8130e",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "“1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup",
+      "url": "https://hypebeast.com/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas",
+      "publishedAt": "2026-12-26T10:02:03.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "“1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup Summary LeBron and Bronny James became the first father and son to play against each other in an NBA gameBronny forced a miss on a fourth-quarter jumper in Los AngelesPhiladelphia beat the Lakers 126-104 in LeBron’s return to LA With 4:28 left on the clock, LeBron James pulled up from 15 feet against a defender who knew his game better than most. The shot missed. Afterward, the four-time NBA champion gave his son the verdict: “He definitely got the stop. 1-0 Bronny!”The NBA’s uncut footage captures a matchup two years in the making. The Christmas Day game between the Los Angeles Lakers and Philadelphia 76ers marked the first time a father and son had faced each other as opponents in the NBA. In 2024, the pair made league history in the same building as Lakers teammates.Bronny checked in with 5:48 remaining in the fourth quarter just as his father took a seat. LeBron returned at 4:44, giving the two 72 seconds on the floor together before he checked out for good.LeBron finished with 24 points and 12 rebounds in Philadelphia’s 126-104 win. Bronny scored all seven of his points after his dad left the floor, closing out his night with a 31-foot three. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "7a31d2310746d1a0",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Studio Ghibli Turns the Spinning Wheel From ‘Spirited Away’ Into a Working Tape Dispenser",
+      "url": "https://hypebeast.com/2026/12/studio-ghibli-spirited-away-boh-spinning-wheel-tape-dispenser-donguri-republic",
+      "publishedAt": "2026-12-26T10:02:03.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Studio Ghibli Turns the Spinning Wheel From ‘Spirited Away’ Into a Working Tape Dispenser One of the smallest jobs in Hayao Miyazaki’s Spirited Away has found its way onto the desktop. Studio Ghibli’s Donguri Republic has turned the spinning wheel at Zeniba’s cottage into a tape dispenser, complete with the tiny mouse who helps keep it moving.The roll sits behind the wood-grain wheel. Pull a strip toward the cutter and the spokes turn, rocking Boh back and forth as if he’s running inside. Perched above him is the little bird from the film, while a tiny cookie rests among the spools at the base.The dispenser launched December 26 at Donguri Republic stores across Japan for ¥12,100 JPY including tax. The official online store listed it as sold out at the time of writing. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "f3b8109c12331d6f",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026",
+      "url": "https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up",
+      "publishedAt": "2026-12-26T10:00:45.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026 30 years after Pokémon Red and Green first booted up on Japanese Game Boys in February 1996, The Pokémon Company turned 2026 into a showcase of cross-cultural reach. What kicked off in February with a star-packed Super Bowl LX campaign uniting Charles Leclerc, Lady Gaga, BLACKPINK’s Jisoo, and Lamine Yamal quickly snowballed into a year-long collaborative run spanning style, industrial design, architecture, and subculture.Even outside the top 10 below, the range of partners was staggering: Yoshida & Co.’s POTR crafted an outdoor-vest-inspired travel bag capsule, NIGO’s HUMAN MADE returned with a Magikarp- and Farfetch’d-heavy “Pokémon Made” Vol. 2, Billionaire Boys Club tapped first-generation anime art and Ash Ketchum’s cap, Santa Cruz hid 30 TCG-style skate decks inside blind bags, and Fender Japan built an 8-bit sound system into custom “Red” and “Green” electric guitars—while everyday lifestyle crossovers with Thermos, Starbucks Japan, GU, and New Era pulled massive reader numbers of their own. Weighing Hypebeast reader engagement alongside standout creative execution, these 10 collaborations defined Pokémon’s 30th-anniversary victory lap.Takara Tomy x Pokémon “Welcome Back! Pikachu” 1/1 Plush View this post on InstagramA post shared by Takaratomy ASIA (@takaratomyasia)No high-fashion co-sign came close to touching the viral gravitational pull of \"Fat Pikachu.\" Generating over 800K Hypes—making it the runaway most-engaged Pokémon story on Hypebeast this year—Japanese toy giant Takara Tomy reached back into its 1997 archive to revive the original life-sized, 40-centimeter Pikachu plush in all its wonderfully round, pre-redesign Gen 1 proportions. Shipped inside commemorative 30th-anniversary packaging and capped at one unit per customer when it dropped on February 28 for ¥7,480 JPY (approx. $50 USD), the reissue hit the sweet spot between archival toy history and pure millennial nostalgia.Pokémon x UNIQLO UT 1996 Game Boy Pixel & Watercolor CollectionsPulling in more than 46K Hypes—the highest single-story tally among this year’s apparel drops—UNIQLO UT showed that restraint often outperforms maximalist graphics. After opening its anniversary tribute with soft Pokémon Red and Green watercolor illustrations, UT stripped all color away for its late-July Spring/Summer 2026 second wave, rendering classic sprites across the original 1996 Game Boy monochrome pixel grid. Cut from all-cotto"
+    },
+    {
+      "id": "569f63ea1af7b5a2",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
+      "url": "https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info",
+      "publishedAt": "2026-12-26T08:00:51.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Barbour and EDWIN Revisit Three Decades of Vintage Denim Summary Barbour and EDWIN debut 505 Series denim sewn in Tohoku.Shuttle-loom selvedge features minimal processing, green accents, and cowhide patches.Wide, Loose, and Regular cuts launch December 26 at approx. $197 USD each. British lifestyle label Barbour is teaming up with Japanese denim staple EDWIN on an exclusive capsule. Styled to pair with Barbour’s jackets, the trio marks a clear departure from heavily processed jeans. Instead, both labels double down on a simple, enduring ethos, delivering pairs built to break in alongside waxed outerwear.Every pair builds on EDWIN's 505 Series, incorporating vintage details from over fifty years ago. Sewn entirely in-house at EDWIN's factories in Japan's Tohoku region, the jeans feature rare selvedge denim woven on traditional shuttle looms. That process gives the fabric an uneven texture. Minimal finishing lets unique fades emerge over time, matched by a natural cowhide leather waist patch built to age alongside the denim.Subtle branding elevates that canvas without overpowering it. Barbour's signature green marks the selvedge edge and back pocket W-stitching, complemented by engraved rivets and front buttons. Three distinct cuts pull from different eras round out the lineup. The Wide fit channels rugged 1940s workwear with a roomy profile. Drawing from the 1950s, the Loose model balances relaxed space with a natural straight leg. Finally, the Regular cut delivers a clean silhouette echoing refined 1960s style.Priced at ¥31,900 JPY (approx. $197 USD) each, the Barbour x EDWIN collection is available now via Barbour direct stores and online via their official webstore. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "5f40932459c94393",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+      "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
+      "publishedAt": "2026-12-26T06:00:36.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\" Name: Nike Air Foamposite One “Realtree Camo”Colorway: Pink Grapefruit/BlackSKU: JF4136-600MSRP: $250 USDRelease Date: March 12, 2027Where to Buy: NikeNike is taking one of its most recognizable basketball silhouettes deep into the woods with the Air Foamposite One \"Realtree Camo.\" Marking a first for the molded model, the upcoming drop trades traditional green and brown hunting hues for an eye-catching pink camouflage finish.The entire molded Foamposite upper is wrapped in a Pink Grapefruit Realtree camo graphic, complete with a small Realtree logo worked into the design near the heel. To keep the bold print grounded, the tongue, laces, collar lining, and fabric eyelets arrive in stark black.Additional hits of pink punctuate the small Swooshes and Penny Hardaway's signature 1 Cent emblem. Down below, a black outsole and exposed carbon fiber plate round out the sharp, high-contrast look.The Nike Air Foamposite One \"Realtree Camo\" is expected to drop March 12, 2027, via Nike and select retailers.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "6f60b365acbe8a18",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Harry Nuriev Covers Silence Please’s “Whisper” Speaker in Freehand Scribbles",
+      "url": "https://hypebeast.com/2026/12/harry-nuriev-crosby-studios-silence-please-whisper-speaker-info",
+      "publishedAt": "2026-12-26T04:00:35.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Harry Nuriev Covers Silence Please’s “Whisper” Speaker in Freehand Scribbles Summary Silence Please and Harry Nuriev’s Crosby Studios unveiled a custom Whisper speaker.Glossy black horns top a translucent cabinet covered in Nuriev’s white scribbles.The sculptural, made-to-order audio pair retails for $25,000 USD at silenceplease.com. New York-based sound design studio Silence Please has partnered with Harry Nuriev and his Paris- and New York-based creative practice, Crosby Studios, on a custom speaker. Reimagining Silence Please’s flagship Whisper loudspeaker, the collaboration examines how a high-fidelity sound system can transcend pure utility to become an integral part of an interior’s visual and tactile character.Aesthetically, the collaboration transforms the Whisper’s precise, sculptural silhouette into a three-dimensional canvas for Nuriev’s signature visual language. Glossy black horns sit atop a semi-transparent, high-gloss black cabinet covered across the front, sides and back in Nuriev’s spontaneous white scribbles, including hand-drawn symbols, sketches, and phrases like \"Transformism,\" \"Press Play,\" and \"Silence Please\". Given the nature of the cabinet's translucent base, light passes through the dark exterior to reveal elements of the internal wiring and construction beneath. As viewers move around the room, reflections shift across the smooth, reflective finish, continuously altering the interplay between the exterior markings and the hidden mechanics within while contrasting sharply against softer, matte room surfaces.Beneath its exterior, the Whisper is engineered for studios, dedicated listening rooms, and larger living spaces, bringing clarity and physical presence to attentive listening. Built as a passive three-way full-range loudspeaker, each unit pairs a 12-inch direct-radiating woofer in a vented enclosure with two horn-loaded compression drivers — utilizing a 5-inch diaphragm for the midrange and a 1.75-inch diaphragm for high frequencies. BFirst previewed at Crosby Reset during Paris Design Week, the custom-edition speakers are made to order and available exclusively through silenceplease.com at $25,000 USD per pair. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "010bc11d18a4c0ef",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar",
+      "url": "https://hypebeast.com/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info",
+      "publishedAt": "2026-12-26T02:00:32.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar Name: Bottega Veneta Snuggle Ankle BootsColorway: Light Cocoa/Bark/Bark, Obsidian Blue/Black/BlackSKU: A00J5RV7JE11687, A00J5RV7JE12481MSRP: $1,500 USDRelease Date: Available nowWhere to Buy: Bottega VenetaBottega Veneta's Snuggle Ankle Boot lives up to its name, putting feather padding inside a quilted upper of nylon and suede. The new style is made in Italy and tops its puffed-up shape with a cuff of Intrecciato leather.Quilting sets the tone for the design, giving the feather fill a visibly cushioned profile. Suede brings a softer, napped texture to the smooth nylon, so the boot reads as more than a down jacket for the feet.The collar is where the house makes itself known, folding down to put Intrecciato leather on full display. That weave has been a Bottega Veneta signature for decades, letting the boot announce its maker without a prominent logo.Comfort continues inside, where a technical fabric lining meets a padded insole with an ergonomic shape. Vibram supplies the rubber outsole, anchoring all that softness with a tougher base.Two color options take the boot in different directions. Light Cocoa/Bark/Bark keeps to warm, earthy browns, while Obsidian Blue/Black/Black goes darker and moodier.Set your reminders and get ahead of what’s dropping next on Hypebeast Drops. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "b7717091dc7a1f6d",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup",
+      "url": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
+      "publishedAt": "2026-12-26T00:33:17.000Z",
+      "collectedAt": "2026-12-26T17:32:11.499Z",
+      "text": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup Summary Nike is reportedly planning six apparel and footwear capsules for the 2027 FIFA Women’s World Cup in BrazilThe proposed pairings include Cactus Plant Flea Market for the US, CDG PLAY for France and POP MART for ChinaNike has yet to announce the collaborations or release dates Nike is reportedly teaming up with Cactus Plant Flea Market, COMME des GARÇONS PLAY and POP MART for the 2027 FIFA Women’s World Cup in Brazil. The three are among six names linked to a series of apparel and footwear collections, each tied to a national federation.According to Sneaker Market RO, Cactus Plant Flea Market would take on the US, CDG PLAY would represent France and Chinese collectible toy company POP MART would work on China’s collection. The report pairs London designer Martine Rose with England, Berlin label Ottolinger with Germany and São Paulo’s PIET with host nation Brazil. Sneaker insider Brandon1an also named all six collaborators.Three of those federations featured in Nike’s X2 project for the 2026 men’s World Cup. Palace designed for England, Jacquemus for France and Virgil Abloh Archive for the US. Alongside the jerseys, each partner put its own spin on a Nike football boot reworked for the street.Nike has yet to announce the 2027 collaborations, show the products or share release dates. The white jersey pictured above is Brazil’s special-edition women’s kit from December 2026, separate from the reported PIET collection. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "0311c0720617fd7c",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "HOMME PLISSÉ ISSEY MIYAKE Turns Paper Cutouts Into Pleats for SS27",
+      "url": "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+      "publishedAt": "2026-12-26T00:32:17.000Z",
+      "collectedAt": "2026-12-26T17:32:11.500Z",
+      "text": "HOMME PLISSÉ ISSEY MIYAKE Turns Paper Cutouts Into Pleats for SS27 Summary HOMME PLISSÉ ISSEY MIYAKE drew on paper cutouts and the colors of Nice for Spring/Summer 2027The collection includes a pleated coat with an overlapping collar and knits inspired by cactiThe first pieces arrive in Japan on January 5, with monthly drops through June On a cobalt blue coat in HOMME PLISSÉ ISSEY MIYAKE’s Spring/Summer 2027 collection, a single button holds one side of the collar across the chest. Above it, the pleats fan out under the chin like the corner of a page being turned.The Japanese label looked to layered paper cutouts to develop its latest collection, titled “Layering Paper, Layering Recollections.” The design team drew its palette from a trip to Nice, France. In the seasonal lookbook, broad bands of blue and ochre wrap around the back of a sleeveless top, then pick up again below the waist on a pair of white trousers.The collection follows the label’s study of Henri Matisse’s The Snail at Tate Modern. For March’s shirts and pants, the team experimented with paper itself, applying washi fibers to pleated jersey and embedding jersey fibers in sheets of washi.By April, the cacti the designers saw in Nice turn up in the knitwear. Reversing the yarn as the pieces are knit produces a different pattern on each one. In May, the label presses embroidered shirts after stitching them, folding the botanical motifs into the fabric.The first pieces arrive in Japan on January 5, 2027, according to HOUYHNHNM. The label’s Spring/Summer catalog covers the monthly releases through June. Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "81ca508e21875830",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "50 Cent Teases Floyd Mayweather Documentary ‘The GOAT’",
+      "url": "https://hypebeast.com/2026/12/50-cent-floyd-mayweather-the-goat-documentary-teaser-2027",
+      "publishedAt": "2026-12-25T23:06:33.000Z",
+      "collectedAt": "2026-12-26T17:32:11.500Z",
+      "text": "50 Cent Teases Floyd Mayweather Documentary ‘The GOAT’ Summary 50 Cent shared a teaser for The GOAT, a documentary about Floyd MayweatherThe producer says he has a decade of footage from the boxer’s life and career50 Cent pointed to 2027 but has yet to announce a premiere date 50 Cent says he has a decade of footage to draw from for The GOAT, his documentary about Floyd Mayweather. The rapper and producer shared a two-minute teaser on Christmas Day, pointing to 2027 for the project.The clip puts a childhood photograph of Mayweather behind the title GOAT: The Floyd Mayweather Story. In a follow-up announcement, 50’s G-Unit Film & Television promised previously unseen footage from the boxer’s life and career.Mayweather first outlined plans to tell his story in August 2025, when Hidden Empire Films announced a life-rights deal with the fighter and a docuseries also called The GOAT. At the time, Mayweather said he wanted viewers to see a side of him they hadn’t seen in the ring.50 Cent hasn’t named a distributor or given an exact premiere date.Watch the teaser for The GOAT on X&mdash; 50cent (@50cent) December 25, 2026 Click here to view full gallery at Hypebeast"
+    },
+    {
+      "id": "665f9f97a8c565a5",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Gandalf, Aragorn and Legolas Are Coming to ‘Fortnite’",
+      "url": "https://hypebeast.com/2026/12/fortnite-the-lord-of-the-rings-gandalf-aragorn-legolas-outfits-trailer",
+      "publishedAt": "2026-12-25T20:11:39.000Z",
+      "collectedAt": "2026-12-26T17:32:11.500Z",
+      "text": "Gandalf, Aragorn and Legolas Are Coming to ‘Fortnite’ Summary Epic Games unveiled its ‘Lord of the Rings’ crossover in a Christmas Day trailer for ‘Fortnite’The official fan club lists Aragorn, Gandalf the Grey and Legolas as outfitsEpic has yet to announce a shop date or V-Bucks prices Three members of the Fellowship are headed to the Fortnite Shop. Epic Games unveiled its The Lord of the Rings crossover on Christmas Day with a 46-second trailer featuring Aragorn, Gandalf the Grey and Legolas.The official Lord of the Rings fan club gives each outfit a closer look. Aragorn holds his sword upright, while Legolas wears a layered green tunic. Gandalf appears in his familiar pointed hat. It’s the grey-robed version of the wizard from The Fellowship of the Ring, before his return in white in The Two Towers.Sauron and Gollum appear alongside the trio in the trailer artwork, but neither has an outfit listed on the fan club’s page.Epic’s announcement says the collection is coming to the shop “soon.” There’s no release date, bundle breakdown or V-Bucks pricing yet. Read more at Hypebeast"
+    },
+    {
+      "id": "95b05c186d0e84d9",
+      "sourceId": "hypebeast",
+      "sourceName": "Hypebeast",
+      "sourceWeight": 0.85,
+      "title": "Ken Carson and Playboi Carti Reunite for the “deaf note” Video",
+      "url": "https://hypebeast.com/2026/12/ken-carson-playboi-carti-deaf-note-music-video-gunner-stahl",
+      "publishedAt": "2026-12-25T20:11:33.000Z",
+      "collectedAt": "2026-12-26T17:32:11.500Z",
+      "text": "Ken Carson and Playboi Carti Reunite for the “deaf note” Video Summary Ken Carson released the video for “deaf note” featuring Playboi Carti on Christmas DayGunner Stahl directed the warehouse shoot, cutting between grainy black-and-white footage and close-ups of Carson’s jewelryThe skai-produced track appeared on Carson’s fifth studio album, ‘xperiment,’ in July When Ken Carson joined Playboi Carti at Lyrical Lemonade’s Summer Smash, the two performed “deaf note” in front of a festival crowd. For the official video, released on Christmas Day, director Gunner Stahl puts them in a warehouse and brings the camera close enough to catch the light bouncing off Carson’s chains.Stahl leaves the mechanics of the shoot in plain sight. Cables snake through the space, screens glitch and studio lights flicker as the two rappers trade verses. The grainy black-and-white shots make the bursts of light from Carson’s jewelry stand out all the more.Produced by skai, “deaf note” appeared on xperiment, Carson’s fifth studio album, which arrived in July through Opium and Interscope Records. The track has since drawn nearly 25 million streams worldwide, according to Carson’s publicist.Watch Ken Carson and Playboi Carti’s “deaf note” on YouTube. Click here to view full gallery at Hypebeast"
     }
   ]
 }

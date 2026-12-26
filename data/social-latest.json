@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-25",
+    "id": "social-2026-12-26",
     "mode": "live",
-    "generatedAt": "2026-12-25T18:33:55.235Z",
-    "postsCollected": 17,
+    "generatedAt": "2026-12-26T17:32:28.508Z",
+    "postsCollected": 18,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -71,13 +71,30 @@
           "network": "Mastodon"
         }
       ]
+    },
+    {
+      "id": "washed-tailoring",
+      "name": "Washed tailoring",
+      "stage": "emerging",
+      "score": 19,
+      "confidence": 42,
+      "youthRelevance": 46,
+      "velocity": 0,
+      "evidence": "1 public posts · 1 network · 7-day comparison",
+      "citations": [
+        {
+          "title": "Men’s Plus-Size Full-Zip Running Suit https:// novawholesale.store/product/me ns-plus-size-full-zip-",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117851982612070133",
+          "network": "Mastodon"
+        }
+      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "17 observations"
+      "reason": "18 observations"
     },
     {
       "id": "bluesky",

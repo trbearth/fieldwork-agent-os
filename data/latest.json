@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-25",
+    "id": "2026-12-26",
     "mode": "live",
-    "displayDate": "DEC 25, 2026, 01:33 PM EST",
-    "generatedAt": "2026-12-25T18:33:44.622Z",
-    "itemsCollected": 34,
+    "displayDate": "DEC 26, 2026, 12:32 PM EST",
+    "generatedAt": "2026-12-26T17:32:12.761Z",
+    "itemsCollected": 28,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 5
+        "count": 3
       },
       {
         "source": "Hypebeast",
@@ -30,39 +30,19 @@
       "id": "narrow-technical-footwear",
       "name": "Narrow technical footwear",
       "stage": "emerging",
-      "score": 49,
-      "confidence": 24,
-      "youthRelevance": 65,
-      "direction": "up",
+      "score": 27,
+      "confidence": 20,
+      "youthRelevance": 54,
+      "direction": "flat",
       "thesis": "Narrow technical footwear is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 0 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · +100% seven-day velocity",
+      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
           "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
           "source": "Highsnobiety",
           "date": "Dec 19",
           "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
-        }
-      ]
-    },
-    {
-      "id": "decorated-basics",
-      "name": "Decorated basics",
-      "stage": "emerging",
-      "score": 32,
-      "confidence": 26,
-      "youthRelevance": 49,
-      "direction": "flat",
-      "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
-      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "POP MART Turns Sonic and Shadow Into Plush Bag Charms",
-          "source": "Hypebeast",
-          "date": "Dec 20",
-          "url": "https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info"
         }
       ]
     },
@@ -85,18 +65,38 @@
           "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
         }
       ]
+    },
+    {
+      "id": "decorated-basics",
+      "name": "Decorated basics",
+      "stage": "emerging",
+      "score": 26,
+      "confidence": 21,
+      "youthRelevance": 38,
+      "direction": "down",
+      "thesis": "Decorated basics is appearing across 1 independent public source.",
+      "whyNow": "1 mention this week versus 2 in the prior seven-day window.",
+      "evidence": "1 observation · 1 independent source · -50% seven-day velocity",
+      "citations": [
+        {
+          "title": "POP MART Turns Sonic and Shadow Into Plush Bag Charms",
+          "source": "Hypebeast",
+          "date": "Dec 20",
+          "url": "https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info"
+        }
+      ]
     }
   ],
   "cooling": {
-    "name": "Decorated basics",
-    "reason": "2 mentions this week versus 2 in the prior seven-day window."
+    "name": "Narrow technical footwear",
+    "reason": "1 mention this week versus 1 in the prior seven-day window."
   },
   "prediction": {
     "title": "Narrow technical footwear moves outward",
     "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1225",
+    "code": "AUTO 1226",
     "name": "Narrow technical footwear",
     "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
     "objects": [
