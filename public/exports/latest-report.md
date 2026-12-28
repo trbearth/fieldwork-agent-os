@@ -1,36 +1,16 @@
-# Fieldwork Daily Signal — 2026-12-26
+# Fieldwork Daily Signal — 2026-12-28
 
-Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
+Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
-## 1. Narrow technical footwear
+## 1. Decorated basics
 
-**emerging · score 27 · confidence 20% · youth 54%**
-
-Narrow technical footwear is appearing across 1 independent public source.
-
-1 observation · 1 independent source · +0% seven-day velocity
-
-- [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
-
-## 2. Quiet performance
-
-**emerging · score 27 · confidence 20% · youth 54%**
-
-Quiet performance is appearing across 1 independent public source.
-
-1 observation · 1 independent source · +0% seven-day velocity
-
-- [Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway](https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/) — Highsnobiety, Dec 19
-
-## 3. Decorated basics
-
-**emerging · score 26 · confidence 21% · youth 38%**
+**emerging · score 26 · confidence 21% · youth 46%**
 
 Decorated basics is appearing across 1 independent public source.
 
 1 observation · 1 independent source · -50% seven-day velocity
 
-- [POP MART Turns Sonic and Shadow Into Plush Bag Charms](https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info) — Hypebeast, Dec 20
+- [Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover](https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info) — Hypebeast, Dec 28
 
 ## Method note
 

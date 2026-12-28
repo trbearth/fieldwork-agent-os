@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-26",
+    "id": "2026-12-28",
     "mode": "live",
-    "displayDate": "DEC 26, 2026, 12:32 PM EST",
-    "generatedAt": "2026-12-26T17:32:12.761Z",
-    "itemsCollected": 28,
+    "displayDate": "DEC 28, 2026, 05:12 PM EST",
+    "generatedAt": "2026-12-28T22:12:15.086Z",
+    "itemsCollected": 55,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 3
+        "count": 9
       },
       {
         "source": "Hypebeast",
@@ -24,83 +24,43 @@
       }
     ]
   },
-  "summary": "Narrow technical footwear leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
+  "summary": "Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.",
   "signals": [
-    {
-      "id": "narrow-technical-footwear",
-      "name": "Narrow technical footwear",
-      "stage": "emerging",
-      "score": 27,
-      "confidence": 20,
-      "youthRelevance": 54,
-      "direction": "flat",
-      "thesis": "Narrow technical footwear is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
-          "source": "Highsnobiety",
-          "date": "Dec 19",
-          "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
-        }
-      ]
-    },
-    {
-      "id": "quiet-performance",
-      "name": "Quiet performance",
-      "stage": "emerging",
-      "score": 27,
-      "confidence": 20,
-      "youthRelevance": 54,
-      "direction": "flat",
-      "thesis": "Quiet performance is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 1 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · +0% seven-day velocity",
-      "citations": [
-        {
-          "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
-          "source": "Highsnobiety",
-          "date": "Dec 19",
-          "url": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/"
-        }
-      ]
-    },
     {
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
       "score": 26,
       "confidence": 21,
-      "youthRelevance": 38,
+      "youthRelevance": 46,
       "direction": "down",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
       "whyNow": "1 mention this week versus 2 in the prior seven-day window.",
       "evidence": "1 observation · 1 independent source · -50% seven-day velocity",
       "citations": [
         {
-          "title": "POP MART Turns Sonic and Shadow Into Plush Bag Charms",
+          "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
           "source": "Hypebeast",
-          "date": "Dec 20",
-          "url": "https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info"
+          "date": "Dec 28",
+          "url": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info"
         }
       ]
     }
   ],
   "cooling": {
-    "name": "Narrow technical footwear",
-    "reason": "1 mention this week versus 1 in the prior seven-day window."
+    "name": "Decorated basics",
+    "reason": "1 mention this week versus 2 in the prior seven-day window."
   },
   "prediction": {
-    "title": "Narrow technical footwear moves outward",
-    "body": "If source diversity and velocity persist for two more runs, test narrow technical footwear in a small experiment rather than treating it as a forecasted fact."
+    "title": "Decorated basics moves outward",
+    "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1226",
-    "name": "Narrow technical footwear",
-    "thesis": "A deliberately small, evidence-checking batch built around narrow technical footwear.",
+    "code": "AUTO 1228",
+    "name": "Decorated basics",
+    "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
-      "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway"
+      "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover"
     ]
   }
 }
