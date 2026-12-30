@@ -1,4 +1,4 @@
-# Fieldwork Synthesis Scout — 2026-12-29
+# Fieldwork Synthesis Scout — 2026-12-30
 
 ## Cross-source candidates
 

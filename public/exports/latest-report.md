@@ -1,4 +1,4 @@
-# Fieldwork Daily Signal — 2026-12-29
+# Fieldwork Daily Signal — 2026-12-30
 
 Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 

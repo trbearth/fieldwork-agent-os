@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-29",
+    "id": "2026-12-30",
     "mode": "live",
-    "displayDate": "DEC 29, 2026, 02:47 PM EST",
-    "generatedAt": "2026-12-29T19:47:45.277Z",
-    "itemsCollected": 36,
+    "displayDate": "DEC 30, 2026, 06:35 PM EST",
+    "generatedAt": "2026-12-30T23:35:27.424Z",
+    "itemsCollected": 37,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,12 +15,12 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 8
+        "count": 4
       },
       {
         "source": "Hypebeast",
         "status": "ok",
-        "count": 20
+        "count": 19
       }
     ]
   },
@@ -56,7 +56,7 @@
     "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1229",
+    "code": "AUTO 1230",
     "name": "Decorated basics",
     "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
