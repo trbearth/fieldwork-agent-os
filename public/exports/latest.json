@@ -1,10 +1,10 @@
 {
   "run": {
-    "id": "2026-12-30",
+    "id": "2026-12-31",
     "mode": "live",
-    "displayDate": "DEC 30, 2026, 06:35 PM EST",
-    "generatedAt": "2026-12-30T23:35:27.424Z",
-    "itemsCollected": 37,
+    "displayDate": "DEC 31, 2026, 02:42 PM EST",
+    "generatedAt": "2026-12-31T19:42:04.578Z",
+    "itemsCollected": 31,
     "sourcesRead": 3,
     "sourceResults": [
       {
@@ -15,7 +15,7 @@
       {
         "source": "Highsnobiety",
         "status": "ok",
-        "count": 4
+        "count": 2
       },
       {
         "source": "Hypebeast",
@@ -30,37 +30,37 @@
       "id": "decorated-basics",
       "name": "Decorated basics",
       "stage": "emerging",
-      "score": 26,
-      "confidence": 21,
-      "youthRelevance": 46,
-      "direction": "down",
+      "score": 32,
+      "confidence": 26,
+      "youthRelevance": 65,
+      "direction": "flat",
       "thesis": "Decorated basics is appearing across 1 independent public source.",
-      "whyNow": "1 mention this week versus 2 in the prior seven-day window.",
-      "evidence": "1 observation · 1 independent source · -50% seven-day velocity",
+      "whyNow": "2 mentions this week versus 2 in the prior seven-day window.",
+      "evidence": "2 observations · 1 independent source · +0% seven-day velocity",
       "citations": [
         {
-          "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
+          "title": "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion",
           "source": "Hypebeast",
-          "date": "Dec 28",
-          "url": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info"
+          "date": "Dec 31",
+          "url": "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion"
         }
       ]
     }
   ],
   "cooling": {
     "name": "Decorated basics",
-    "reason": "1 mention this week versus 2 in the prior seven-day window."
+    "reason": "2 mentions this week versus 2 in the prior seven-day window."
   },
   "prediction": {
     "title": "Decorated basics moves outward",
     "body": "If source diversity and velocity persist for two more runs, test decorated basics in a small experiment rather than treating it as a forecasted fact."
   },
   "batch": {
-    "code": "AUTO 1230",
+    "code": "AUTO 1231",
     "name": "Decorated basics",
     "thesis": "A deliberately small, evidence-checking batch built around decorated basics.",
     "objects": [
-      "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover"
+      "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion"
     ]
   }
 }

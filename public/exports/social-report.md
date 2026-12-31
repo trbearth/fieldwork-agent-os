@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-30
+# Fieldwork Public Pulse — 2026-12-31
 
 ## 1. Quiet performance
 
@@ -22,9 +22,18 @@
 - [Thrift haul 🛍 Found gorgeous chiffon scarves for just 215 UAH (~$5.20)! All will be turned into fab](https://mastodon.social/@moreniia_tys/115005103080334408) — Mastodon
 - [Ready to make senior year unforgettable? From bold lettering and painted florals to rhinestones and ](https://mastodon.social/@latestfits/117296676441966574) — Mastodon
 
+## 3. Washed tailoring
+
+**emerging · score 33 · confidence 44% · youth 68%**
+
+2 public posts · 1 network · 7-day comparison
+
+- [Blank Zip-up Hoodies, Unisex Pullovers, Men's Oversized Wool Acid-Washed Zip-up Hoodies https:// nov](https://mastodon.social/@NovaB2BMarketplace/117880769017960857) — Mastodon
+- [Fashion Sport Hoodies: Men's Distressed Hoodies – Oversized Vintage Washed Hoodies https:// novawhol](https://mastodon.social/@NovaB2BMarketplace/117880293953595661) — Mastodon
+
 ## Network status
 
-- **mastodon:** ready — 17 observations
+- **mastodon:** ready — 19 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.

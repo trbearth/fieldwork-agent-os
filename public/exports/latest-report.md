@@ -1,16 +1,16 @@
-# Fieldwork Daily Signal — 2026-12-30
+# Fieldwork Daily Signal — 2026-12-31
 
 Decorated basics leads today’s evidence-weighted register. Treat the result as a research prompt: inspect the citations before making a curation decision.
 
 ## 1. Decorated basics
 
-**emerging · score 26 · confidence 21% · youth 46%**
+**emerging · score 32 · confidence 26% · youth 65%**
 
 Decorated basics is appearing across 1 independent public source.
 
-1 observation · 1 independent source · -50% seven-day velocity
+2 observations · 1 independent source · +0% seven-day velocity
 
-- [Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover](https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info) — Hypebeast, Dec 28
+- [BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion](https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion) — Hypebeast, Dec 31
 
 ## Method note
 

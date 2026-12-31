@@ -1,9 +1,9 @@
 {
   "run": {
-    "id": "social-2026-12-30",
+    "id": "social-2026-12-31",
     "mode": "live",
-    "generatedAt": "2026-12-30T23:35:38.285Z",
-    "postsCollected": 17,
+    "generatedAt": "2026-12-31T19:42:19.006Z",
+    "postsCollected": 19,
     "networksReady": 1,
     "usedPreviousReport": false
   },
@@ -71,13 +71,35 @@
           "network": "Mastodon"
         }
       ]
+    },
+    {
+      "id": "washed-tailoring",
+      "name": "Washed tailoring",
+      "stage": "emerging",
+      "score": 33,
+      "confidence": 44,
+      "youthRelevance": 68,
+      "velocity": 100,
+      "evidence": "2 public posts · 1 network · 7-day comparison",
+      "citations": [
+        {
+          "title": "Blank Zip-up Hoodies, Unisex Pullovers, Men's Oversized Wool Acid-Washed Zip-up Hoodies https:// nov",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117880769017960857",
+          "network": "Mastodon"
+        },
+        {
+          "title": "Fashion Sport Hoodies: Men's Distressed Hoodies – Oversized Vintage Washed Hoodies https:// novawhol",
+          "url": "https://mastodon.social/@NovaB2BMarketplace/117880293953595661",
+          "network": "Mastodon"
+        }
+      ]
     }
   ],
   "networkStatus": [
     {
       "id": "mastodon",
       "status": "ready",
-      "reason": "17 observations"
+      "reason": "19 observations"
     },
     {
       "id": "bluesky",
