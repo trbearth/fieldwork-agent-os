@@ -1,4 +1,4 @@
-# Fieldwork Public Pulse — 2026-12-31
+# Fieldwork Public Pulse — 2027-01-01
 
 ## 1. Quiet performance
 
@@ -24,16 +24,15 @@
 
 ## 3. Washed tailoring
 
-**emerging · score 33 · confidence 44% · youth 68%**
+**emerging · score 22 · confidence 42% · youth 53%**
 
-2 public posts · 1 network · 7-day comparison
+1 public posts · 1 network · 7-day comparison
 
-- [Blank Zip-up Hoodies, Unisex Pullovers, Men's Oversized Wool Acid-Washed Zip-up Hoodies https:// nov](https://mastodon.social/@NovaB2BMarketplace/117880769017960857) — Mastodon
-- [Fashion Sport Hoodies: Men's Distressed Hoodies – Oversized Vintage Washed Hoodies https:// novawhol](https://mastodon.social/@NovaB2BMarketplace/117880293953595661) — Mastodon
+- [Clothing Factory Men's Sunscreen Sexy Tight Swimsuit Swimsuit One-Piece Beach Swimming Surf https://](https://mastodon.social/@NovaB2BMarketplace/117884303138797611) — Mastodon
 
 ## Network status
 
-- **mastodon:** ready — 19 observations
+- **mastodon:** ready — 18 observations
 - **bluesky:** optional — Add BLUESKY_HANDLE + BLUESKY_APP_PASSWORD for extra coverage
 - **youtube:** optional — Add YOUTUBE_API_KEY for extra coverage
 - **tiktok:** gated — Disabled by default. TikTok Research access requires approval and is generally not available for commercial use.
